@@ -1,10 +1,11 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { buildCalendar } from "@/lib/calendar";
-import { formatNumber, formatPt, fromDatetimeLocal, toDatetimeLocal } from "@/lib/format";
+import { formatNumber, formatPt, formatWatchTime, fromDatetimeLocal, toDatetimeLocal } from "@/lib/format";
 import { computeInsights, rankGroups, rankedMetricText } from "@/lib/insights";
-import { FORMATS, type DashboardPayload, type SourceReel, type Variation, type ViewerInfo, type WinnerMetric } from "@/lib/types";
+import { POSTING_STATUS_LABELS } from "@/lib/status";
+import { FORMATS, type DashboardPayload, type PostingStatus, type SourceReel, type Variation, type ViewerInfo, type WinnerMetric } from "@/lib/types";
 import { TOPIC_ANGLES } from "@/lib/topics";
 import { isSafeHttpUrl } from "@/lib/urls";
 
@@ -29,7 +30,19 @@ async function api<T>(path: string, init?: RequestInit): Promise<T> {
 }
 
 function postedAt(variation: Variation): string | null {
-  return variation.mainPostedAt || variation.trialPostedAt || variation.linkedinPostedAt;
+  if (variation.postingStatus === "main") return variation.mainPostedAt || variation.trialPostedAt;
+  if (variation.postingStatus === "trial") return variation.trialPostedAt;
+  return variation.scheduledAt;
+}
+
+function postingDateLabel(variation: Variation): string {
+  const when = postedAt(variation);
+  if (when) return formatPt(when, false);
+  return variation.postingStatus === "unposted" ? "Not posted" : "—";
+}
+
+function metricText(variation: Variation, value: number): string {
+  return variation.metricsPending ? "Pending" : formatNumber(value);
 }
 
 export function Dashboard() {
@@ -48,7 +61,7 @@ export function Dashboard() {
   const [formatFilter, setFormatFilter] = useState("all");
   const [statusFilter, setStatusFilter] = useState("all");
   const [musicFilter, setMusicFilter] = useState("all");
-  const [sortKey, setSortKey] = useState<SortKey>("winnerScore");
+  const [sortKey, setSortKey] = useState<SortKey>("label");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
   const [winnerMetric, setWinnerMetric] = useState<WinnerMetric>("views");
 
@@ -89,16 +102,17 @@ export function Dashboard() {
     return data.reels
       .filter((reel) => formatFilter === "all" || reel.format === formatFilter)
       .map((reel) => {
-        if (!needle) return reel;
-        const reelHit = `${reel.title} ${reel.code} ${reel.coreIdea} ${reel.caption} ${reel.format}`.toLowerCase().includes(needle);
-        const variations = reel.variations.filter((variation) =>
-          `${variation.label} ${variation.overlayHook} ${variation.caption} ${variation.musicTrack} ${variation.coreIdea} ${variation.whyItWorked} ${variation.topicAngle}`.toLowerCase().includes(needle),
-        );
-        if (reelHit) return reel;
+        const variations = reel.variations.filter((variation) => {
+          if (statusFilter !== "all" && variation.postingStatus !== statusFilter) return false;
+          if (!needle) return true;
+          const reelHit = `${reel.title} ${reel.code} ${reel.coreIdea} ${reel.caption} ${reel.format}`.toLowerCase().includes(needle);
+          if (reelHit) return true;
+          return `${variation.label} ${variation.overlayHook} ${variation.caption} ${variation.musicTrack} ${variation.coreIdea} ${variation.whyItWorked} ${variation.topicAngle}`.toLowerCase().includes(needle);
+        });
         return { ...reel, variations };
       })
       .filter((reel) => reel.variations.length > 0);
-  }, [data.reels, query, formatFilter]);
+  }, [data.reels, query, formatFilter, statusFilter]);
 
   const flatRows = useMemo(() => {
     const rows = data.reels.flatMap((reel) => reel.variations.map((variation) => ({ reel, variation })));
@@ -107,15 +121,15 @@ export function Dashboard() {
       if (query && !hay.includes(query.toLowerCase())) return false;
       if (formatFilter !== "all" && (variation.format || reel.format) !== formatFilter) return false;
       if (musicFilter !== "all" && variation.musicTrack !== musicFilter) return false;
-      if (statusFilter === "trial" && !variation.statusTrial) return false;
-      if (statusFilter === "main" && !variation.statusMain) return false;
-      if (statusFilter === "linkedin" && !variation.statusLinkedin) return false;
-      if (statusFilter === "unposted" && (variation.statusTrial || variation.statusMain || variation.statusLinkedin)) return false;
+      if (statusFilter !== "all" && variation.postingStatus !== statusFilter) return false;
       return true;
     });
+    const parentOrder = new Map(data.reels.map((reel, index) => [reel.id, index]));
     return filtered.sort((a, b) => {
+      const parent = (parentOrder.get(a.reel.id) ?? 0) - (parentOrder.get(b.reel.id) ?? 0);
+      if (parent !== 0) return parent;
       const dir = sortDir === "asc" ? 1 : -1;
-      if (sortKey === "label") return a.variation.label.localeCompare(b.variation.label) * dir;
+      if (sortKey === "label") return a.variation.sortOrder - b.variation.sortOrder || a.variation.label.localeCompare(b.variation.label);
       if (sortKey === "posted") {
         return ((Date.parse(postedAt(a.variation) || "") || 0) - (Date.parse(postedAt(b.variation) || "") || 0)) * dir;
       }
@@ -253,6 +267,15 @@ export function Dashboard() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
+          <label className="status-filter">
+            <span>Status</span>
+            <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} aria-label="Filter by status">
+              <option value="all">All</option>
+              <option value="trial">Trial Reels</option>
+              <option value="main">Main Grid</option>
+              <option value="unposted">Not Posted</option>
+            </select>
+          </label>
         </section>
 
         {view === "grouped" ? (
@@ -265,12 +288,9 @@ export function Dashboard() {
                     <h3>{reel.title}</h3>
                     <div className="meta">
                       {reel.format}
+                      {` · ${reel.variations.length} variation${reel.variations.length === 1 ? "" : "s"}`}
                       {reel.sourceFile ? ` · ${reel.sourceFile}` : ""}
-                      {reel.clientName ? ` · Client: ${reel.clientName}` : ""}
-                      <br />
-                      {reel.coreIdea}
-                      <br />
-                      {reel.caption}
+                      {reel.coreIdea ? ` · ${reel.coreIdea}` : ""}
                     </div>
                   </div>
                   <div className="row-actions">
@@ -306,9 +326,7 @@ export function Dashboard() {
                       reel={reel}
                       variation={variation}
                       onOpen={() => setEditing(variation)}
-                      onToggle={async (field) => {
-                        await patchVariation(variation.id, { [field]: !variation[field] }, "Status updated");
-                      }}
+                      onStatus={(postingStatus) => patchVariation(variation.id, { postingStatus }, "Status updated")}
                       onPromote={() => promote(variation.id)}
                       onWhyItWorked={(value) => patchVariation(variation.id, { whyItWorked: value }, "Why it worked saved")}
                     />
@@ -329,12 +347,11 @@ export function Dashboard() {
                 <option value="all">All formats</option>
                 {FORMATS.map((format) => <option key={format}>{format}</option>)}
               </select>
-              <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)}>
-                <option value="all">All statuses</option>
-                <option value="trial">Trial</option>
+              <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} aria-label="Filter by status">
+                <option value="all">All</option>
+                <option value="trial">Trial Reels</option>
                 <option value="main">Main Grid</option>
-                <option value="linkedin">LinkedIn</option>
-                <option value="unposted">Unposted</option>
+                <option value="unposted">Not Posted</option>
               </select>
               <select value={musicFilter} onChange={(e) => setMusicFilter(e.target.value)}>
                 <option value="all">All music</option>
@@ -346,38 +363,56 @@ export function Dashboard() {
                 <thead>
                   <tr>
                     <th onClick={() => toggleSort("label")}>Variation</th>
-                    <th>Format</th>
                     <th>Status</th>
-                    <th>Hook</th>
-                    <th>Music</th>
-                    <th>Why it worked</th>
                     <th onClick={() => toggleSort("views")}>Views</th>
-                    <th onClick={() => toggleSort("shares")}>Shares</th>
+                    <th>Watch Time</th>
                     <th onClick={() => toggleSort("saves")}>Saves</th>
-                    <th onClick={() => toggleSort("retentionPct")}>Retention</th>
-                    <th onClick={() => toggleSort("winnerScore")}>Score</th>
-                    <th onClick={() => toggleSort("posted")}>Posted</th>
+                    <th onClick={() => toggleSort("posted")}>Posting Date</th>
+                    <th>Why it worked</th>
+                    <th>Frame.io</th>
+                    <th>Main Grid</th>
                   </tr>
                 </thead>
                 <tbody>
                   {flatRows.length === 0 ? (
-                    <tr><td colSpan={12} className="empty">No variations match these filters.</td></tr>
+                    <tr><td colSpan={9} className="empty">No variations match these filters.</td></tr>
                   ) : null}
-                  {flatRows.map(({ reel, variation }) => (
-                    <tr key={variation.id} onClick={() => setEditing(variation)}>
-                      <td>{reel.title} · {variation.label}</td>
-                      <td>{variation.format || reel.format}</td>
-                      <td>{statusLabel(variation)}</td>
-                      <td>{variation.overlayHook || "—"}</td>
-                      <td>{variation.musicTrack || "—"}</td>
+                  {flatRows.map(({ reel, variation }, index) => (
+                    <Fragment key={variation.id}>
+                    {index === 0 || flatRows[index - 1]?.reel.id !== reel.id ? (
+                      <tr className="parent-row">
+                        <td colSpan={9}>{reel.title} · {flatRows.filter((row) => row.reel.id === reel.id).length} variations</td>
+                      </tr>
+                    ) : null}
+                    <tr onClick={() => setEditing(variation)}>
+                      <td>{variation.label}</td>
+                      <td onClick={(event) => event.stopPropagation()}>
+                        <StatusSelect
+                          value={variation.postingStatus}
+                          onChange={(postingStatus) => patchVariation(variation.id, { postingStatus }, "Status updated")}
+                        />
+                      </td>
+                      <td>{metricText(variation, variation.views)}</td>
+                      <td>{formatWatchTime(variation.avgWatchTimeSec)}</td>
+                      <td>{metricText(variation, variation.saves)}</td>
+                      <td>{postingDateLabel(variation)}</td>
                       <td>{variation.whyItWorked || "—"}</td>
-                      <td>{variation.metricsPending ? "Pending" : formatNumber(variation.views)}</td>
-                      <td>{variation.metricsPending ? "Pending" : formatNumber(variation.shares)}</td>
-                      <td>{variation.metricsPending ? "Pending" : formatNumber(variation.saves)}</td>
-                      <td>{variation.retentionPct ? `${variation.retentionPct}%` : "Pending"}</td>
-                      <td>{variation.winnerScore}</td>
-                      <td>{formatPt(postedAt(variation))}</td>
+                      <td onClick={(event) => event.stopPropagation()}>
+                        {isSafeHttpUrl(variation.frameioUrl || reel.frameioUrl) ? (
+                          <a href={variation.frameioUrl || reel.frameioUrl} target="_blank" rel="noreferrer">Frame.io</a>
+                        ) : "—"}
+                      </td>
+                      <td onClick={(event) => event.stopPropagation()}>
+                        <MainGridButton
+                          status={variation.mainGridStatus}
+                          requested={variation.mainGridRequested}
+                          posted={variation.postingStatus === "main"}
+                          frameIoSynced={variation.frameIoSynced}
+                          onPost={() => promote(variation.id)}
+                        />
+                      </td>
                     </tr>
+                    </Fragment>
                   ))}
                 </tbody>
               </table>
@@ -526,26 +561,40 @@ function MainGridButton({
   );
 }
 
-function statusLabel(variation: Variation): string {
-  const parts = [];
-  if (variation.statusTrial) parts.push("Trial");
-  if (variation.statusMain) parts.push("Main Grid");
-  if (variation.statusLinkedin) parts.push("LinkedIn");
-  return parts.join(" · ") || "Unposted / Queue";
+function StatusSelect({
+  value,
+  onChange,
+}: {
+  value: PostingStatus;
+  onChange: (status: PostingStatus) => void;
+}) {
+  return (
+    <select
+      className={`status-select ${value}`}
+      value={value}
+      aria-label="Posting status"
+      onClick={(event) => event.stopPropagation()}
+      onChange={(event) => onChange(event.target.value as PostingStatus)}
+    >
+      <option value="trial">{POSTING_STATUS_LABELS.trial}</option>
+      <option value="main">{POSTING_STATUS_LABELS.main}</option>
+      <option value="unposted">{POSTING_STATUS_LABELS.unposted}</option>
+    </select>
+  );
 }
 
 function VariationCard({
   reel,
   variation,
   onOpen,
-  onToggle,
+  onStatus,
   onPromote,
   onWhyItWorked,
 }: {
   reel: SourceReel;
   variation: Variation;
   onOpen: () => void;
-  onToggle: (field: "statusTrial" | "statusMain" | "statusLinkedin") => void;
+  onStatus: (status: PostingStatus) => void;
   onPromote: () => void;
   onWhyItWorked: (value: string) => void;
 }) {
@@ -570,21 +619,13 @@ function VariationCard({
       <div className="card-body">
         <div className="card-top">
           <strong>{variation.label}</strong>
-          <span className="muted">Score {variation.winnerScore}</span>
+          <StatusSelect value={variation.postingStatus} onChange={onStatus} />
         </div>
-        <div className="pills">
-          <button className={`pill ${!variation.statusTrial && !variation.statusMain && !variation.statusLinkedin ? "on queue" : ""}`}>Unposted / Queue</button>
-          <button className={`pill ${variation.statusTrial ? "on trial" : ""}`} onClick={() => onToggle("statusTrial")}>Trial Reel</button>
-          <button className={`pill ${variation.statusMain ? "on main" : ""}`} onClick={() => onToggle("statusMain")}>Main Grid</button>
-          <button className={`pill ${variation.statusLinkedin ? "on linkedin" : ""}`} onClick={() => onToggle("statusLinkedin")}>LinkedIn</button>
-        </div>
-        <div className="meta">
-          {variation.format || reel.format}
-          {variation.topicAngle ? ` · ${variation.topicAngle}` : ""}
-          {variation.musicTrack ? ` · ${variation.musicTrack}` : ""}
-          {variation.speed ? ` · ${variation.speed}` : ""}
-          <br />
-          {variation.caption || reel.caption}
+        <div className="metrics">
+          <div><b>{metricText(variation, variation.views)}</b><span>Views</span></div>
+          <div><b className={variation.avgWatchTimeSec == null ? "pending-metric" : ""}>{formatWatchTime(variation.avgWatchTimeSec)}</b><span>Watch Time</span></div>
+          <div><b>{metricText(variation, variation.saves)}</b><span>Saves</span></div>
+          <div><b>{postingDateLabel(variation)}</b><span>Posting Date</span></div>
         </div>
         <label className="why-field">
           <span>Why it worked</span>
@@ -597,21 +638,12 @@ function VariationCard({
             }}
           />
         </label>
-        {variation.metricsPending ? <div className="pending">Pending vidIQ sync</div> : null}
-        <div className="metrics">
-          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.views)}</b><span>Views</span></div>
-          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.likes)}</b><span>Likes</span></div>
-          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.comments)}</b><span>Comments</span></div>
-          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.shares)}</b><span>Shares</span></div>
-          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.saves)}</b><span>Saves</span></div>
-          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.reach)}</b><span>Reach</span></div>
-        </div>
         <div className="row-actions">
           <button className="btn" onClick={onOpen}>Edit</button>
           <MainGridButton
             status={variation.mainGridStatus}
             requested={variation.mainGridRequested}
-            posted={variation.statusMain}
+            posted={variation.postingStatus === "main"}
             frameIoSynced={variation.frameIoSynced}
             onPost={onPromote}
           />
@@ -658,11 +690,20 @@ function VariationEditor({
             </select>
           </Field>
         </div>
-        <div className="pills" style={{ marginBottom: 12 }}>
-          <button className={`pill ${form.statusTrial ? "on trial" : ""}`} onClick={() => set("statusTrial", !form.statusTrial)}>Trial Reel</button>
-          <button className={`pill ${form.statusMain ? "on main" : ""}`} onClick={() => set("statusMain", !form.statusMain)}>Main Grid</button>
-          <button className={`pill ${form.statusLinkedin ? "on linkedin" : ""}`} onClick={() => set("statusLinkedin", !form.statusLinkedin)}>LinkedIn</button>
-        </div>
+        <Field label="Status">
+          <StatusSelect
+            value={form.postingStatus}
+            onChange={(postingStatus) => {
+              setForm((current) => ({
+                ...current,
+                postingStatus,
+                statusTrial: postingStatus === "trial",
+                statusMain: postingStatus === "main",
+                statusQueue: postingStatus === "unposted",
+              }));
+            }}
+          />
+        </Field>
         <div className="grid-2">
           <Field label="Trial posted (PT)"><input type="datetime-local" value={toDatetimeLocal(form.trialPostedAt)} onChange={(e) => set("trialPostedAt", fromDatetimeLocal(e.target.value))} /></Field>
           <Field label="Main Grid posted (PT)"><input type="datetime-local" value={toDatetimeLocal(form.mainPostedAt)} onChange={(e) => set("mainPostedAt", fromDatetimeLocal(e.target.value))} /></Field>
@@ -720,8 +761,7 @@ function VariationEditor({
                   title: form.title,
                   label: form.label,
                   format: form.format,
-                  statusTrial: form.statusTrial,
-                  statusMain: form.statusMain,
+                  postingStatus: form.postingStatus,
                   statusLinkedin: form.statusLinkedin,
                   trialPostedAt: form.trialPostedAt,
                   mainPostedAt: form.mainPostedAt,
@@ -832,7 +872,7 @@ function SyncModal({ onClose, onImported }: { onClose: () => void; onImported: (
         </div>
         <p className="meta">
           Carina can push vidIQ metrics through the REST API or paste JSON here. Use variation ids such as <code>var-42-v3</code>.
-          Metrics that are still 0 stay labeled Pending vidIQ sync.
+          Frame.io uploads can include <code>parentReel</code> and <code>internalStatus</code>. Metrics that are still unsynced stay labeled Pending vidIQ sync.
         </p>
         <pre className="meta" style={{ whiteSpace: "pre-wrap" }}>{`GET  /api/reels
 POST /api/reels

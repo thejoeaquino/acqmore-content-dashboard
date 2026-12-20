@@ -88,10 +88,10 @@ export function computeKpis(reels: SourceReel[]): Kpis {
   return {
     sourceReels: reels.length,
     variations: variations.length,
-    activeTrial: variations.filter((v) => v.statusTrial).length,
-    mainGrid: variations.filter((v) => v.statusMain).length,
+    activeTrial: variations.filter((v) => v.postingStatus === "trial").length,
+    mainGrid: variations.filter((v) => v.postingStatus === "main").length,
     linkedin: variations.filter((v) => v.statusLinkedin).length,
-    unposted: variations.filter((v) => !v.statusTrial && !v.statusMain && !v.statusLinkedin).length,
+    unposted: variations.filter((v) => v.postingStatus === "unposted").length,
   };
 }
 

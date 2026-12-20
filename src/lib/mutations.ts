@@ -1,6 +1,7 @@
 import { sql } from "./db";
 import { newId } from "./ids";
 import { getReel, getVariation, readyDb } from "./queries";
+import { flagsFromPostingStatus, postingStatusFromBody } from "./status";
 import { classifyTopic } from "./topics";
 import type { SourceReel, Variation } from "./types";
 import { safeHttpUrl } from "./urls";
@@ -44,11 +45,11 @@ export async function createReel(body: Record<string, unknown>): Promise<SourceR
       asString(body.notes) ?? "",
     ],
   );
-  const variations = Array.isArray(body.variations) ? body.variations : [];
-  if (variations.length === 0) {
+  const variations = Array.isArray(body.variations) ? body.variations : null;
+  if (variations == null) {
     await createVariation(id, { label: "V1" });
   } else {
-    for (const item of variations.slice(0, 20)) {
+    for (const item of variations.slice(0, 40)) {
       if (isRecord(item)) await createVariation(id, item);
     }
   }
@@ -94,10 +95,12 @@ export async function createVariation(reelId: string, body: Record<string, unkno
   if (!reel) throw new Error("reel_not_found");
   const id = asShort(body.id)?.trim() || newId("var");
   const label = asShort(body.label)?.trim() || `V${reel.variations.length + 1}`;
-  const trial = asBool(body.statusTrial) ?? false;
-  const main = asBool(body.statusMain) ?? false;
+  const mapped = postingStatusFromBody(body);
+  const mappedFlags = mapped ? flagsFromPostingStatus(mapped) : null;
+  const trial = mappedFlags ? mappedFlags.statusTrial : (asBool(body.statusTrial) ?? false);
+  const main = mappedFlags ? mappedFlags.statusMain : (asBool(body.statusMain) ?? false);
   const linkedin = asBool(body.statusLinkedin) ?? false;
-  const queue = queueFromStatuses(trial, main, linkedin, asBool(body.statusQueue));
+  const queue = mappedFlags ? mappedFlags.statusQueue && !linkedin : queueFromStatuses(trial, main, linkedin, asBool(body.statusQueue));
   const sortOrder =
     asInt(body.sortOrder, 0, 1000) ??
     (reel.variations.reduce((max, v) => Math.max(max, v.sortOrder), 0) + 1);
@@ -153,6 +156,12 @@ export async function createVariation(reelId: string, body: Record<string, unkno
       asTimestamp(body.scheduledAt) ?? null,
     ],
   );
+  if (mapped === "main") {
+    await sql(
+      `update variations set main_grid_requested = true, main_grid_status = 'published', updated_at = now() where id = $1`,
+      [id],
+    );
+  }
   const created = await getVariation(id);
   if (!created) throw new Error("create_failed");
   return created;
@@ -163,10 +172,14 @@ export async function updateVariation(id: string, body: Record<string, unknown>)
   const current = await getVariation(id);
   if (!current) return null;
 
-  const trial = asBool(body.statusTrial) ?? current.statusTrial;
-  const main = asBool(body.statusMain) ?? current.statusMain;
+  const mapped = postingStatusFromBody(body);
+  const mappedFlags = mapped ? flagsFromPostingStatus(mapped) : null;
+  const trial = mappedFlags ? mappedFlags.statusTrial : (asBool(body.statusTrial) ?? current.statusTrial);
+  const main = mappedFlags ? mappedFlags.statusMain : (asBool(body.statusMain) ?? current.statusMain);
   const linkedin = asBool(body.statusLinkedin) ?? current.statusLinkedin;
-  const queue = queueFromStatuses(trial, main, linkedin, asBool(body.statusQueue) ?? current.statusQueue);
+  const queue = mappedFlags
+    ? mappedFlags.statusQueue && !linkedin
+    : queueFromStatuses(trial, main, linkedin, asBool(body.statusQueue) ?? current.statusQueue);
 
   let trialPostedAt = body.trialPostedAt === undefined ? current.trialPostedAt : (asTimestamp(body.trialPostedAt) ?? null);
   let mainPostedAt = body.mainPostedAt === undefined ? current.mainPostedAt : (asTimestamp(body.mainPostedAt) ?? null);
@@ -176,6 +189,26 @@ export async function updateVariation(id: string, body: Record<string, unknown>)
   if (trial && !trialPostedAt) trialPostedAt = new Date().toISOString();
   if (main && !mainPostedAt) mainPostedAt = new Date().toISOString();
   if (linkedin && !linkedinPostedAt) linkedinPostedAt = new Date().toISOString();
+
+  if (mapped === "main") {
+    await sql(
+      `update variations set
+         main_grid_requested = true,
+         main_grid_status = 'published',
+         updated_at = now()
+       where id = $1`,
+      [id],
+    );
+  } else if (mapped === "trial" || mapped === "unposted") {
+    await sql(
+      `update variations set
+         main_grid_requested = case when main_grid_status = 'queued_for_publish' then main_grid_requested else false end,
+         main_grid_status = case when main_grid_status = 'queued_for_publish' then main_grid_status else '' end,
+         updated_at = now()
+       where id = $1`,
+      [id],
+    );
+  }
 
   const thumbnailUrl =
     body.thumbnailUrl === undefined
@@ -280,6 +313,7 @@ export async function completeMainGrid(
   await sql(
     `update variations set
        status_main = true,
+       status_trial = false,
        status_queue = false,
        main_grid_requested = true,
        main_grid_status = 'published',

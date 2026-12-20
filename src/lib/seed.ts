@@ -1,9 +1,11 @@
 import catalog from "../data/reels_master.json";
 import { sql } from "./db";
+import { flagsFromPostingStatus, postingStatusFromCatalog } from "./status";
 import { classifyTopic } from "./topics";
 
 const CATALOG_VERSION = "2026-12-20-catalog-v2";
 const TOPICS_VERSION = "2026-12-20-topics-v2";
+const POSTING_STATUS_VERSION = "2026-12-20-posting-status-v1";
 
 type CatalogMetrics = {
   views?: number | null;
@@ -101,6 +103,7 @@ export async function ensureSeed(): Promise<void> {
   if (await catalogLoaded()) {
     await preserveMainGrid();
     await refreshTopics();
+    await syncPostingStatuses();
     return;
   }
 
@@ -130,11 +133,12 @@ export async function ensureSeed(): Promise<void> {
     let sort = 0;
     for (const variation of reel.variations) {
       sort += 1;
-      const statuses = variation.statuses ?? [];
-      const trial = statuses.includes("Trial Reel") || statuses.includes("Scheduled Trial Reel");
-      const main = statuses.includes("Main Grid");
-      const linkedin = statuses.includes("LinkedIn");
-      const queue = !trial && !main && !linkedin;
+      const posting = postingStatusFromCatalog(variation.statuses);
+      const flags = flagsFromPostingStatus(posting);
+      const trial = flags.statusTrial;
+      const main = flags.statusMain;
+      const linkedin = (variation.statuses ?? []).includes("LinkedIn");
+      const queue = flags.statusQueue && !linkedin;
       const synced = metricsSynced(variation.metrics);
       const postedAt = variation.postedAt ?? null;
       const scheduledAt =
@@ -201,6 +205,37 @@ export async function ensureSeed(): Promise<void> {
     ["version", CATALOG_VERSION],
   );
   await refreshTopics();
+  await sql(
+    `insert into catalog_meta (key, value) values ($1, $2)
+     on conflict (key) do update set value = excluded.value`,
+    ["posting_status_version", POSTING_STATUS_VERSION],
+  );
+}
+
+async function syncPostingStatuses(): Promise<void> {
+  const current = await sql<{ value: string }>("select value from catalog_meta where key = $1", ["posting_status_version"]);
+  if (current[0]?.value === POSTING_STATUS_VERSION) return;
+  const reels = (catalog as { reels: CatalogReel[] }).reels;
+  for (const reel of reels) {
+    for (const variation of reel.variations) {
+      const flags = flagsFromPostingStatus(postingStatusFromCatalog(variation.statuses));
+      await sql(
+        `update variations set
+           status_trial = $2,
+           status_main = $3,
+           status_queue = $4,
+           updated_at = now()
+         where id = $1`,
+        [variationIdFor(reel.id, variation.label), flags.statusTrial, flags.statusMain, flags.statusQueue],
+      );
+    }
+  }
+  await preserveMainGrid();
+  await sql(
+    `insert into catalog_meta (key, value) values ($1, $2)
+     on conflict (key) do update set value = excluded.value`,
+    ["posting_status_version", POSTING_STATUS_VERSION],
+  );
 }
 
 async function refreshTopics(): Promise<void> {

@@ -7,6 +7,8 @@ export const FORMATS = [
 
 export type MainGridStatus = "" | "queued_for_publish" | "published";
 
+export type PostingStatus = "trial" | "main" | "unposted";
+
 export type FormatName = (typeof FORMATS)[number] | string;
 
 export type SourceReel = {
@@ -35,6 +37,7 @@ export type Variation = {
   statusTrial: boolean;
   statusMain: boolean;
   statusLinkedin: boolean;
+  postingStatus: PostingStatus;
   trialPostedAt: string | null;
   mainPostedAt: string | null;
   linkedinPostedAt: string | null;
