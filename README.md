@@ -80,4 +80,4 @@ If the parent reel is new, the import creates it and groups the variation under 
 
 ## Seeded reels
 
-On startup the app upserts the full `@thejoeaquino` catalog: 65 source reels and 247 variations, with real vidIQ lifetime metrics for the 50 completed Instagram posts. Thumbnails are served from `/thumbs/`. Main Grid status is preserved on Reel 43 V5 Final Copy, Reel 44 V5 Final Copy, Reel 49 V3 Final Copy, and Fathom 26 With Music.
+On startup the app loads the `@thejoeaquino` catalog: 75 parent reels and 277 variations, including the 10 Ads parents. Thumbnails are served from `/thumbs/`. Each variation’s `postingStatus` is Trial Reels, Main Grid, or Not Posted. Synced rows carry real vidIQ views, saves, average watch time, and posting date. Main Grid in this catalog is Reel 49 V3 Final Copy and Fathom 26 With Music. Reel 44 V2 is the Dec 20 3:02 PM PT Trial Reel.

@@ -20,7 +20,7 @@ export async function listDashboard(): Promise<DashboardPayload> {
     `select id, code, title, format, source_file, core_idea, caption, frameio_url, client_name, notes, created_at, updated_at
      from source_reels
      order by
-       case when code like 'Reel %' then 0 when code like 'Fathom %' then 1 else 2 end,
+       case when code like 'Reel %' then 0 when code like 'Fathom %' then 1 when code like 'Ad %' then 2 else 3 end,
        case when code ~ '[0-9]+' then substring(code from '[0-9]+')::int else 1000 end,
        code`,
   );

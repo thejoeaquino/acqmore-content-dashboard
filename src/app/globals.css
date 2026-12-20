@@ -318,7 +318,7 @@ html[data-theme="light"] .thumb {
 .status-select.main { color: var(--main); border-color: color-mix(in srgb, var(--main) 55%, var(--line)); }
 .status-select.unposted { color: var(--queue); }
 
-.metrics b { font-size: 12px; line-height: 1.25; }
+.metrics b { font-size: 12px; line-height: 1.25; white-space: normal; }
 .metrics .pending-metric { font-size: 11px; font-weight: 650; }
 .parent-row td {
   background: var(--bg-elev);

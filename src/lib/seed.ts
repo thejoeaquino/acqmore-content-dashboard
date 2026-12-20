@@ -3,9 +3,9 @@ import { sql } from "./db";
 import { flagsFromPostingStatus, postingStatusFromCatalog } from "./status";
 import { classifyTopic } from "./topics";
 
-const CATALOG_VERSION = "2026-12-20-catalog-v2";
-const TOPICS_VERSION = "2026-12-20-topics-v2";
-const POSTING_STATUS_VERSION = "2026-12-20-posting-status-v1";
+const CATALOG_VERSION = "2026-12-20-catalog-v3";
+const TOPICS_VERSION = "2026-12-20-topics-v3";
+const POSTING_STATUS_VERSION = "2026-12-20-posting-status-v2";
 
 type CatalogMetrics = {
   views?: number | null;
@@ -14,6 +14,8 @@ type CatalogMetrics = {
   shares?: number | null;
   saves?: number | null;
   reach?: number | null;
+  avgWatchTimeSec?: number | null;
+  avgWatchedPct?: number | null;
 };
 
 type CatalogVariation = {
@@ -23,11 +25,16 @@ type CatalogVariation = {
   plannedCaption?: string | null;
   musicTrack?: string | null;
   statuses?: string[];
+  postingStatus?: string | null;
   postedAt?: string | null;
+  postingDate?: string | null;
   instagramUrl?: string | null;
   frameIoUrl?: string | null;
   thumbnailFile?: string | null;
   metrics?: CatalogMetrics | null;
+  views?: number | null;
+  saves?: number | null;
+  avgWatchTimeSec?: number | null;
   notes?: string | null;
   filename?: string | null;
   vidiqUnpublished?: Array<{ state?: string; plannedFor?: string | null }>;
@@ -46,13 +53,6 @@ type CatalogReel = {
   frameIoFolderUrl?: string | null;
   variations: CatalogVariation[];
 };
-
-const PRESERVE_MAIN_GRID: Array<{ reelId: string; label: string }> = [
-  { reelId: "Reel 43", label: "V5 Final Copy" },
-  { reelId: "Reel 44", label: "V5 Final Copy" },
-  { reelId: "Reel 49", label: "V3 Final Copy" },
-  { reelId: "Fathom 26", label: "With Music" },
-];
 
 function slug(value: string): string {
   return value
@@ -79,11 +79,32 @@ function metricNumber(value: number | null | undefined): number {
   return typeof value === "number" && Number.isFinite(value) ? value : 0;
 }
 
-function metricsSynced(metrics: CatalogMetrics | null | undefined): boolean {
-  if (!metrics) return false;
-  return [metrics.views, metrics.likes, metrics.comments, metrics.shares, metrics.saves, metrics.reach].some(
-    (value) => typeof value === "number",
-  );
+function metricOrNull(value: number | null | undefined): number | null {
+  return typeof value === "number" && Number.isFinite(value) ? value : null;
+}
+
+function firstNumber(...values: Array<number | null | undefined>): number | null {
+  for (const value of values) {
+    if (typeof value === "number" && Number.isFinite(value)) return value;
+  }
+  return null;
+}
+
+function metricsSynced(variation: CatalogVariation): boolean {
+  const metrics = variation.metrics;
+  return [
+    variation.views,
+    variation.saves,
+    variation.avgWatchTimeSec,
+    metrics?.views,
+    metrics?.likes,
+    metrics?.comments,
+    metrics?.shares,
+    metrics?.saves,
+    metrics?.reach,
+    metrics?.avgWatchTimeSec,
+    metrics?.avgWatchedPct,
+  ].some((value) => typeof value === "number");
 }
 
 function sourceLabel(reel: CatalogReel): string {
@@ -101,7 +122,6 @@ async function catalogLoaded(): Promise<boolean> {
 export async function ensureSeed(): Promise<void> {
   await sql(`create table if not exists catalog_meta (key text primary key, value text not null)`);
   if (await catalogLoaded()) {
-    await preserveMainGrid();
     await refreshTopics();
     await syncPostingStatuses();
     return;
@@ -133,14 +153,18 @@ export async function ensureSeed(): Promise<void> {
     let sort = 0;
     for (const variation of reel.variations) {
       sort += 1;
-      const posting = postingStatusFromCatalog(variation.statuses);
+      const posting = postingStatusFromCatalog(variation.statuses, variation.postingStatus);
       const flags = flagsFromPostingStatus(posting);
       const trial = flags.statusTrial;
       const main = flags.statusMain;
       const linkedin = (variation.statuses ?? []).includes("LinkedIn");
       const queue = flags.statusQueue && !linkedin;
-      const synced = metricsSynced(variation.metrics);
-      const postedAt = variation.postedAt ?? null;
+      const synced = metricsSynced(variation);
+      const postedAt = variation.postingDate ?? variation.postedAt ?? null;
+      const views = firstNumber(variation.views, variation.metrics?.views);
+      const saves = firstNumber(variation.saves, variation.metrics?.saves);
+      const watch = firstNumber(variation.avgWatchTimeSec, variation.metrics?.avgWatchTimeSec);
+      const retention = metricOrNull(variation.metrics?.avgWatchedPct);
       const scheduledAt =
         variation.vidiqUnpublished?.find((item) => item.state === "scheduled" && item.plannedFor)?.plannedFor ?? null;
       const topic = classifyTopic(
@@ -153,13 +177,13 @@ export async function ensureSeed(): Promise<void> {
            trial_posted_at, main_posted_at, overlay_hook, caption, music_track, core_idea, speed,
            frameio_url, instagram_url, thumbnail_url, views, likes, comments, shares, saves, reach,
            metrics_synced, notes, sort_order, main_grid_requested, main_grid_status, frame_io_synced,
-           why_it_worked, topic_angle, scheduled_at
+           why_it_worked, topic_angle, scheduled_at, avg_watch_time_sec, retention_pct
          ) values (
            $1,$2,$3,$4,$5,$6,$7,$8,$9,
            $10,$11,$12,$13,$14,$15,'',
            $16,$17,$18,$19,$20,$21,$22,$23,$24,
            $25,$26,$27,$28,$29,false,
-           '',$30,$31
+           '',$30,$31,$32,$33
          )`,
         [
           variationIdFor(reel.id, variation.label),
@@ -180,11 +204,11 @@ export async function ensureSeed(): Promise<void> {
           variation.frameIoUrl || reel.frameIoFolderUrl || "",
           variation.instagramUrl ?? "",
           thumbUrl(variation.thumbnailFile || reel.thumbnailFile),
-          metricNumber(variation.metrics?.views),
+          metricNumber(views),
           metricNumber(variation.metrics?.likes),
           metricNumber(variation.metrics?.comments),
           metricNumber(variation.metrics?.shares),
-          metricNumber(variation.metrics?.saves),
+          metricNumber(saves),
           metricNumber(variation.metrics?.reach),
           synced,
           variation.notes ?? "",
@@ -193,12 +217,13 @@ export async function ensureSeed(): Promise<void> {
           main ? "published" : "",
           topic,
           scheduledAt,
+          watch,
+          retention,
         ],
       );
     }
   }
 
-  await preserveMainGrid();
   await sql(
     `insert into catalog_meta (key, value) values ($1, $2)
      on conflict (key) do update set value = excluded.value`,
@@ -218,7 +243,7 @@ async function syncPostingStatuses(): Promise<void> {
   const reels = (catalog as { reels: CatalogReel[] }).reels;
   for (const reel of reels) {
     for (const variation of reel.variations) {
-      const flags = flagsFromPostingStatus(postingStatusFromCatalog(variation.statuses));
+      const flags = flagsFromPostingStatus(postingStatusFromCatalog(variation.statuses, variation.postingStatus));
       await sql(
         `update variations set
            status_trial = $2,
@@ -230,7 +255,6 @@ async function syncPostingStatuses(): Promise<void> {
       );
     }
   }
-  await preserveMainGrid();
   await sql(
     `insert into catalog_meta (key, value) values ($1, $2)
      on conflict (key) do update set value = excluded.value`,
@@ -265,21 +289,4 @@ async function refreshTopics(): Promise<void> {
      on conflict (key) do update set value = excluded.value`,
     ["topics_version", TOPICS_VERSION],
   );
-}
-
-async function preserveMainGrid(): Promise<void> {
-  for (const item of PRESERVE_MAIN_GRID) {
-    const id = variationIdFor(item.reelId, item.label);
-    await sql(
-      `update variations set
-         status_main = true,
-         status_queue = false,
-         main_grid_requested = true,
-         main_grid_status = case when main_grid_status = 'queued_for_publish' then main_grid_status else 'published' end,
-         main_posted_at = coalesce(main_posted_at, trial_posted_at, now()),
-         updated_at = now()
-       where id = $1`,
-      [id],
-    );
-  }
 }

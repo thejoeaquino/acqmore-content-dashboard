@@ -3,6 +3,7 @@ export const FORMATS = [
   "Fathom",
   "Miro Split Screen",
   "Zach Format",
+  "Ads",
 ] as const;
 
 export type MainGridStatus = "" | "queued_for_publish" | "published";

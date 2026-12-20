@@ -63,7 +63,12 @@ export function postingStatusFromBody(body: Record<string, unknown>): PostingSta
   return postingStatusFromInternal(internal);
 }
 
-export function postingStatusFromCatalog(statuses: string[] | undefined): PostingStatus {
+export function postingStatusFromCatalog(
+  statuses: string[] | undefined,
+  postingStatus?: string | null,
+): PostingStatus {
+  const explicit = postingStatusFromInternal(postingStatus);
+  if (explicit) return explicit;
   const list = statuses ?? [];
   if (list.some((status) => postingStatusFromInternal(status) === "main")) return "main";
   if (list.some((status) => postingStatusFromInternal(status) === "trial")) return "trial";

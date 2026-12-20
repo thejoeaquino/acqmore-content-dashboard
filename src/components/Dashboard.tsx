@@ -37,7 +37,7 @@ function postedAt(variation: Variation): string | null {
 
 function postingDateLabel(variation: Variation): string {
   const when = postedAt(variation);
-  if (when) return formatPt(when, false);
+  if (when) return formatPt(when, true);
   return variation.postingStatus === "unposted" ? "Not posted" : "—";
 }
 
