@@ -13,9 +13,14 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
     const postedAt = isRecord(body) && typeof body.postedAt === "string" ? body.postedAt : null;
     const variation = await promoteVariation(id, postedAt);
     if (!variation) return json({ error: "Variation not found" }, 404);
-    return json({ variation });
+    return json({
+      variation,
+      mainGridRequested: variation.mainGridRequested,
+      mainGridStatus: variation.mainGridStatus,
+      mainGridRequestedAt: variation.mainGridRequestedAt,
+    });
   } catch (error) {
     console.error("POST promote failed", error instanceof Error ? error.message : "error");
-    return json({ error: "Could not promote variation" }, 500);
+    return json({ error: "Could not queue variation for Main Grid" }, 500);
   }
 }

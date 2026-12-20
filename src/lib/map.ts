@@ -45,10 +45,19 @@ export type VariationRow = {
   comments: number;
   shares: number;
   saves: number;
+  reach: number;
+  metrics_synced: boolean;
   avg_watch_time_sec: string | number | null;
   retention_pct: string | number | null;
   notes: string;
+  why_it_worked: string;
+  topic_angle: string;
+  scheduled_at: Date | string | null;
   sort_order: number;
+  main_grid_requested: boolean;
+  main_grid_status: string;
+  main_grid_requested_at: Date | string | null;
+  frame_io_synced: boolean;
   created_at: Date | string;
   updated_at: Date | string;
 };
@@ -98,10 +107,24 @@ export function mapVariation(row: VariationRow): Variation {
     comments: Number(row.comments) || 0,
     shares: Number(row.shares) || 0,
     saves: Number(row.saves) || 0,
+    reach: Number(row.reach) || 0,
+    metricsSynced: Boolean(row.metrics_synced),
     avgWatchTimeSec: num(row.avg_watch_time_sec),
     retentionPct: num(row.retention_pct),
     notes: row.notes,
+    whyItWorked: row.why_it_worked ?? "",
+    topicAngle: row.topic_angle ?? "",
+    scheduledAt: iso(row.scheduled_at),
     sortOrder: Number(row.sort_order) || 0,
+    mainGridRequested: Boolean(row.main_grid_requested),
+    mainGridStatus:
+      row.main_grid_status === "queued_for_publish" || row.main_grid_status === "published"
+        ? row.main_grid_status
+        : row.status_main
+          ? "published"
+          : "",
+    mainGridRequestedAt: iso(row.main_grid_requested_at),
+    frameIoSynced: Boolean(row.frame_io_synced),
     createdAt: iso(row.created_at) ?? new Date().toISOString(),
     updatedAt: iso(row.updated_at) ?? new Date().toISOString(),
   });
@@ -132,6 +155,7 @@ export const VARIATION_SELECT = `
   overlay_hook, caption, music_track, core_idea, speed,
   frameio_url, instagram_url, linkedin_url, thumbnail_url, thumbnail_mime,
   (thumbnail_bytes is not null) as has_thumbnail,
-  views, likes, comments, shares, saves, avg_watch_time_sec, retention_pct,
-  notes, sort_order, created_at, updated_at
+  views, likes, comments, shares, saves, reach, metrics_synced, avg_watch_time_sec, retention_pct,
+  notes, why_it_worked, topic_angle, scheduled_at, sort_order, main_grid_requested, main_grid_status, main_grid_requested_at, frame_io_synced,
+  created_at, updated_at
 `;

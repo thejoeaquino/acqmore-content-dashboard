@@ -1,351 +1,250 @@
+import catalog from "../data/reels_master.json";
 import { sql } from "./db";
+import { classifyTopic } from "./topics";
 
-type SeedVariation = {
-  id: string;
-  label: string;
-  sortOrder: number;
-  statusQueue?: boolean;
-  statusTrial?: boolean;
-  statusMain?: boolean;
-  trialPostedAt?: string | null;
-  mainPostedAt?: string | null;
-  overlayHook?: string;
-  musicTrack?: string;
-  speed?: string;
-  instagramUrl?: string;
-  notes?: string;
+const CATALOG_VERSION = "2026-12-20-catalog-v2";
+const TOPICS_VERSION = "2026-12-20-topics-v2";
+
+type CatalogMetrics = {
+  views?: number | null;
+  likes?: number | null;
+  comments?: number | null;
+  shares?: number | null;
+  saves?: number | null;
+  reach?: number | null;
 };
 
-type SeedReel = {
+type CatalogVariation = {
+  label: string;
+  overlayHook?: string | null;
+  caption?: string | null;
+  plannedCaption?: string | null;
+  musicTrack?: string | null;
+  statuses?: string[];
+  postedAt?: string | null;
+  instagramUrl?: string | null;
+  frameIoUrl?: string | null;
+  thumbnailFile?: string | null;
+  metrics?: CatalogMetrics | null;
+  notes?: string | null;
+  filename?: string | null;
+  vidiqUnpublished?: Array<{ state?: string; plannedFor?: string | null }>;
+};
+
+type CatalogReel = {
   id: string;
-  code: string;
+  reelNumber?: number;
   title: string;
   format: string;
-  sourceFile?: string;
-  coreIdea: string;
-  caption: string;
-  frameioUrl?: string;
-  clientName?: string;
-  instagramUrl?: string;
-  variations: SeedVariation[];
+  sourceFile?: string | null;
+  sourceClipName?: string | null;
+  coreIdea?: string | null;
+  defaultCaption?: string | null;
+  thumbnailFile?: string | null;
+  frameIoFolderUrl?: string | null;
+  variations: CatalogVariation[];
 };
 
-const REELS: SeedReel[] = [
-  {
-    id: "reel-42",
-    code: "42",
-    title: "Reel 42",
-    format: "Sit-Down / Walk Value",
-    sourceFile: "IMG_9056",
-    coreIdea: "Closer problem vs. lead-quality problem inside ads",
-    caption:
-      "Every founder who tells me they have a closer problem almost always has a lead-quality problem inside their ads.",
-    frameioUrl:
-      "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233/c2a085d2-7e9a-40f6-9bcf-ec349eacba18",
-    variations: [
-      { id: "var-42-v1", label: "V1", sortOrder: 1, statusQueue: true },
-      { id: "var-42-v2", label: "V2", sortOrder: 2, statusQueue: true },
-      {
-        id: "var-42-v3",
-        label: "V3",
-        sortOrder: 3,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T13:30:00-08:00",
-      },
-      { id: "var-42-v4", label: "V4", sortOrder: 4, statusQueue: true },
-    ],
-  },
-  {
-    id: "reel-43",
-    code: "43",
-    title: "Reel 43",
-    format: "Sit-Down / Walk Value",
-    sourceFile: "IMG_9066",
-    coreIdea: "Better Closers / Stopped selling -> greatest year in profit",
-    caption: "The moment we stopped selling, my business had the greatest year in profit.",
-    variations: [
-      { id: "var-43-v1", label: "V1", sortOrder: 1, statusQueue: true },
-      {
-        id: "var-43-v2",
-        label: "V2",
-        sortOrder: 2,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T15:30:00-08:00",
-      },
-      { id: "var-43-v3", label: "V3", sortOrder: 3, statusQueue: true },
-      {
-        id: "var-43-v4",
-        label: "V4",
-        sortOrder: 4,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T14:00:00-08:00",
-      },
-      {
-        id: "var-43-v5",
-        label: "V5 - Final Copy",
-        sortOrder: 5,
-        statusQueue: false,
-        statusMain: true,
-        mainPostedAt: "2026-12-19T11:00:00-08:00",
-        musicTrack: "V2 music",
-        speed: "1.15x",
-      },
-    ],
-  },
-  {
-    id: "reel-44",
-    code: "44",
-    title: "Reel 44",
-    format: "Sit-Down / Walk Value",
-    sourceFile: "M.MOV",
-    coreIdea: "Handing off ads",
-    caption:
-      "Every founder I watch hand off their ads says the exact same thing... I should have done this a year ago.",
-    variations: [
-      { id: "var-44-v1", label: "V1", sortOrder: 1, statusQueue: true },
-      {
-        id: "var-44-v2",
-        label: "V2",
-        sortOrder: 2,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T15:00:00-08:00",
-      },
-      { id: "var-44-v3", label: "V3", sortOrder: 3, statusQueue: true },
-      { id: "var-44-v4", label: "V4", sortOrder: 4, statusQueue: true },
-      {
-        id: "var-44-v5",
-        label: "V5 - Final Copy",
-        sortOrder: 5,
-        statusQueue: false,
-        statusMain: true,
-        mainPostedAt: "2026-12-19T14:00:00-08:00",
-        musicTrack: "V2 music",
-        speed: "1.15x",
-      },
-    ],
-  },
-  {
-    id: "reel-45",
-    code: "45",
-    title: "Reel 45",
-    format: "Sit-Down / Walk Value",
-    coreIdea: "Solid high-ticket fulfillment doesn't need thousands of pieces of content",
-    caption:
-      "If your high-ticket fulfillment is solid, you don't need thousands of pieces of content to bring in the right people.",
-    variations: [
-      {
-        id: "var-45-v5",
-        label: "V5 - Final Copy",
-        sortOrder: 5,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T12:00:00-08:00",
-        overlayHook: "You don't need more content to sell high-ticket.",
-        musicTrack: "V2 music",
-        speed: "1.15x",
-      },
-    ],
-  },
-  {
-    id: "reel-46",
-    code: "46",
-    title: "Reel 46",
-    format: "Sit-Down / Walk Value",
-    sourceFile: "DJI 0007",
-    coreIdea: "Choosing mentors who fear the Lord",
-    caption:
-      "I used to think a mentor's results were enough, but I learned to check whether they actually fear the Lord.",
-    variations: [
-      {
-        id: "var-46-v1",
-        label: "V1",
-        sortOrder: 1,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-18T12:00:00-08:00",
-        notes: "Posted Fri Dec 18. Exact time was not logged.",
-      },
-      {
-        id: "var-46-v2",
-        label: "V2",
-        sortOrder: 2,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T14:30:00-08:00",
-      },
-    ],
-  },
-  {
-    id: "reel-48",
-    code: "48",
-    title: "Reel 48",
-    format: "Sit-Down / Walk Value",
-    coreIdea: "Building a business as a man of God",
-    caption:
-      "For a long time, I didn't know who to talk to about building a business while still being a man of God.",
-    variations: [
-      {
-        id: "var-48-v3",
-        label: "V3",
-        sortOrder: 3,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T11:00:00-08:00",
-        instagramUrl: "https://www.instagram.com/reel/DhLm-ssIdRk/",
-      },
-      {
-        id: "var-48-v4",
-        label: "V4",
-        sortOrder: 4,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T12:30:00-08:00",
-      },
-    ],
-  },
-  {
-    id: "reel-49",
-    code: "49",
-    title: "Reel 49",
-    format: "Sit-Down / Walk Value",
-    sourceFile: "DJI 0049",
-    coreIdea: "Talking about Jesus in business",
-    caption:
-      "I used to feel like business wasn't the place to talk about Christ, but it's always the right place to talk about Him.",
-    variations: [
-      {
-        id: "var-49-v3",
-        label: "V3 - Final Copy",
-        sortOrder: 3,
-        statusQueue: false,
-        statusMain: true,
-        mainPostedAt: "2026-12-20T11:00:00-08:00",
-        overlayHook: "Should you not be talking about Jesus in business?",
-        musicTrack: "Emotional Track 12",
-        speed: "1.15x",
-        instagramUrl: "https://www.instagram.com/reel/DhLm-xYBsXd/",
-      },
-    ],
-  },
-  {
-    id: "reel-51",
-    code: "51",
-    title: "Reel 51",
-    format: "Sit-Down / Walk Value",
-    sourceFile: "DJI 0054",
-    coreIdea: "Organic content vs paid ads in front of exact buyers",
-    caption:
-      "I used to watch founders post organic every day wondering why nobody booked... until they put paid ads in front of the exact buyers they wanted.",
-    variations: [
-      {
-        id: "var-51-v3",
-        label: "V3",
-        sortOrder: 3,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T11:30:00-08:00",
-        instagramUrl: "https://www.instagram.com/reel/DhLqHxdCPR0/",
-      },
-      {
-        id: "var-51-v4",
-        label: "V4",
-        sortOrder: 4,
-        statusQueue: false,
-        statusTrial: true,
-        trialPostedAt: "2026-12-20T13:00:00-08:00",
-      },
-    ],
-  },
-  {
-    id: "reel-fathom-26",
-    code: "Fathom 26",
-    title: "Fathom 26",
-    format: "Fathom",
-    clientName: "Rambod",
-    coreIdea: "How Retargeting Actually Works",
-    caption:
-      "I used to think cold ads did the selling, but retargeting is where people actually get to know you.",
-    instagramUrl: "https://www.instagram.com/reel/DhJSbvNBKFb/",
-    variations: [
-      {
-        id: "var-fathom-26-v1",
-        label: "V1",
-        sortOrder: 1,
-        statusQueue: false,
-        statusTrial: true,
-        statusMain: true,
-        trialPostedAt: "2026-12-20T14:15:00-08:00",
-        mainPostedAt: "2026-12-20T14:15:00-08:00",
-        instagramUrl: "https://www.instagram.com/reel/DhJSbvNBKFb/",
-        notes: "Graduated from Trial Reel to Main Grid on Sun Dec 20, 2:15 PM PT.",
-      },
-    ],
-  },
+const PRESERVE_MAIN_GRID: Array<{ reelId: string; label: string }> = [
+  { reelId: "Reel 43", label: "V5 Final Copy" },
+  { reelId: "Reel 44", label: "V5 Final Copy" },
+  { reelId: "Reel 49", label: "V3 Final Copy" },
+  { reelId: "Fathom 26", label: "With Music" },
 ];
 
-export async function ensureSeed(): Promise<void> {
-  const rows = await sql<{ count: string | number }>("select count(*)::int as count from source_reels");
-  if (Number(rows[0]?.count ?? 0) > 0) return;
+function slug(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
 
-  for (const reel of REELS) {
+export function reelIdFor(catalogId: string): string {
+  return slug(catalogId);
+}
+
+export function variationIdFor(catalogId: string, label: string): string {
+  return `var-${slug(catalogId)}-${slug(label)}`;
+}
+
+function thumbUrl(file: string | null | undefined): string {
+  if (!file) return "";
+  const name = file.replace(/^thumbs\//, "");
+  return name ? `/thumbs/${name}` : "";
+}
+
+function metricNumber(value: number | null | undefined): number {
+  return typeof value === "number" && Number.isFinite(value) ? value : 0;
+}
+
+function metricsSynced(metrics: CatalogMetrics | null | undefined): boolean {
+  if (!metrics) return false;
+  return [metrics.views, metrics.likes, metrics.comments, metrics.shares, metrics.saves, metrics.reach].some(
+    (value) => typeof value === "number",
+  );
+}
+
+function sourceLabel(reel: CatalogReel): string {
+  if (reel.sourceClipName) return reel.sourceClipName;
+  const path = reel.sourceFile ?? "";
+  const parts = path.split("/");
+  return parts[parts.length - 1] || "";
+}
+
+async function catalogLoaded(): Promise<boolean> {
+  const rows = await sql<{ value: string }>("select value from catalog_meta where key = $1", ["version"]);
+  return rows[0]?.value === CATALOG_VERSION;
+}
+
+export async function ensureSeed(): Promise<void> {
+  await sql(`create table if not exists catalog_meta (key text primary key, value text not null)`);
+  if (await catalogLoaded()) {
+    await preserveMainGrid();
+    await refreshTopics();
+    return;
+  }
+
+  await sql("delete from source_reels");
+
+  const reels = (catalog as { reels: CatalogReel[] }).reels;
+  for (const reel of reels) {
+    const id = reelIdFor(reel.id);
     await sql(
       `insert into source_reels
-        (id, code, title, format, source_file, core_idea, caption, frameio_url, client_name)
-       values ($1,$2,$3,$4,$5,$6,$7,$8,$9)
-       on conflict (id) do nothing`,
+        (id, code, title, format, source_file, core_idea, caption, frameio_url, client_name, notes)
+       values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)`,
       [
+        id,
         reel.id,
-        reel.code,
         reel.title,
         reel.format,
-        reel.sourceFile ?? "",
-        reel.coreIdea,
-        reel.caption,
-        reel.frameioUrl ?? "",
-        reel.clientName ?? "",
+        sourceLabel(reel),
+        reel.coreIdea ?? "",
+        reel.defaultCaption ?? "",
+        reel.frameIoFolderUrl ?? "",
+        "",
+        "",
       ],
     );
+
+    let sort = 0;
     for (const variation of reel.variations) {
-      const trial = Boolean(variation.statusTrial);
-      const main = Boolean(variation.statusMain);
-      const queue = variation.statusQueue ?? !(trial || main);
+      sort += 1;
+      const statuses = variation.statuses ?? [];
+      const trial = statuses.includes("Trial Reel") || statuses.includes("Scheduled Trial Reel");
+      const main = statuses.includes("Main Grid");
+      const linkedin = statuses.includes("LinkedIn");
+      const queue = !trial && !main && !linkedin;
+      const synced = metricsSynced(variation.metrics);
+      const postedAt = variation.postedAt ?? null;
+      const scheduledAt =
+        variation.vidiqUnpublished?.find((item) => item.state === "scheduled" && item.plannedFor)?.plannedFor ?? null;
+      const topic = classifyTopic(
+        [reel.title, reel.coreIdea, variation.overlayHook],
+        [variation.caption || variation.plannedCaption || reel.defaultCaption],
+      );
       await sql(
         `insert into variations (
            id, reel_id, label, title, format, status_queue, status_trial, status_main, status_linkedin,
            trial_posted_at, main_posted_at, overlay_hook, caption, music_track, core_idea, speed,
-           frameio_url, instagram_url, notes, sort_order
+           frameio_url, instagram_url, thumbnail_url, views, likes, comments, shares, saves, reach,
+           metrics_synced, notes, sort_order, main_grid_requested, main_grid_status, frame_io_synced,
+           why_it_worked, topic_angle, scheduled_at
          ) values (
-           $1,$2,$3,$4,$5,$6,$7,$8,false,
-           $9,$10,$11,$12,$13,$14,$15,
-           $16,$17,$18,$19
-         )
-         on conflict (id) do nothing`,
+           $1,$2,$3,$4,$5,$6,$7,$8,$9,
+           $10,$11,$12,$13,$14,$15,'',
+           $16,$17,$18,$19,$20,$21,$22,$23,$24,
+           $25,$26,$27,$28,$29,false,
+           '',$30,$31
+         )`,
         [
-          variation.id,
-          reel.id,
+          variationIdFor(reel.id, variation.label),
+          id,
           variation.label,
-          `${reel.title} ${variation.label}`,
+          `${reel.id} ${variation.label}`,
           reel.format,
           queue,
           trial,
           main,
-          variation.trialPostedAt ?? null,
-          variation.mainPostedAt ?? null,
+          linkedin,
+          trial ? postedAt : null,
+          main ? postedAt : null,
           variation.overlayHook ?? "",
-          reel.caption,
+          variation.caption || variation.plannedCaption || reel.defaultCaption || "",
           variation.musicTrack ?? "",
-          reel.coreIdea,
-          variation.speed ?? "",
-          reel.frameioUrl ?? "",
-          variation.instagramUrl ?? reel.instagramUrl ?? "",
+          reel.coreIdea ?? "",
+          variation.frameIoUrl || reel.frameIoFolderUrl || "",
+          variation.instagramUrl ?? "",
+          thumbUrl(variation.thumbnailFile || reel.thumbnailFile),
+          metricNumber(variation.metrics?.views),
+          metricNumber(variation.metrics?.likes),
+          metricNumber(variation.metrics?.comments),
+          metricNumber(variation.metrics?.shares),
+          metricNumber(variation.metrics?.saves),
+          metricNumber(variation.metrics?.reach),
+          synced,
           variation.notes ?? "",
-          variation.sortOrder,
+          sort,
+          main,
+          main ? "published" : "",
+          topic,
+          scheduledAt,
         ],
       );
     }
+  }
+
+  await preserveMainGrid();
+  await sql(
+    `insert into catalog_meta (key, value) values ($1, $2)
+     on conflict (key) do update set value = excluded.value`,
+    ["version", CATALOG_VERSION],
+  );
+  await refreshTopics();
+}
+
+async function refreshTopics(): Promise<void> {
+  const current = await sql<{ value: string }>("select value from catalog_meta where key = $1", ["topics_version"]);
+  if (current[0]?.value === TOPICS_VERSION) return;
+  const rows = await sql<{
+    id: string;
+    reel_title: string;
+    reel_idea: string;
+    overlay_hook: string;
+    caption: string;
+    core_idea: string;
+  }>(
+    `select v.id, r.title as reel_title, r.core_idea as reel_idea, v.overlay_hook, v.caption, v.core_idea
+     from variations v
+     join source_reels r on r.id = v.reel_id`,
+  );
+  for (const row of rows) {
+    const topic = classifyTopic(
+      [row.reel_title, row.reel_idea, row.core_idea, row.overlay_hook],
+      [row.caption],
+    );
+    await sql(`update variations set topic_angle = $2 where id = $1`, [row.id, topic]);
+  }
+  await sql(
+    `insert into catalog_meta (key, value) values ($1, $2)
+     on conflict (key) do update set value = excluded.value`,
+    ["topics_version", TOPICS_VERSION],
+  );
+}
+
+async function preserveMainGrid(): Promise<void> {
+  for (const item of PRESERVE_MAIN_GRID) {
+    const id = variationIdFor(item.reelId, item.label);
+    await sql(
+      `update variations set
+         status_main = true,
+         status_queue = false,
+         main_grid_requested = true,
+         main_grid_status = case when main_grid_status = 'queued_for_publish' then main_grid_status else 'published' end,
+         main_posted_at = coalesce(main_posted_at, trial_posted_at, now()),
+         updated_at = now()
+       where id = $1`,
+      [id],
+    );
   }
 }

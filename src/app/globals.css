@@ -307,6 +307,50 @@ tr:hover td { background: var(--bg-hover); }
   margin-bottom: 10px;
 }
 
+.browse {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.format-tabs { flex-wrap: wrap; }
+
+.search {
+  min-width: min(320px, 100%);
+  flex: 1;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+
+.main-grid-state {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 2px;
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.main-grid-state.queued {
+  color: var(--trial);
+  border: 1px solid color-mix(in srgb, var(--trial) 50%, var(--line));
+}
+
+.main-grid-state.posted {
+  color: var(--main);
+  border: 1px solid color-mix(in srgb, var(--main) 50%, var(--line));
+}
+
+.main-grid-state small {
+  font-weight: 500;
+  color: var(--muted);
+}
+
 .filters input, .filters select, .field input, .field textarea, .field select {
   width: 100%;
   min-width: 0;
@@ -374,6 +418,35 @@ tr:hover td { background: var(--bg-hover); }
 }
 
 .empty { color: var(--muted); font-size: 13px; padding: 8px 0; }
+
+.why-field { display: grid; gap: 4px; }
+.why-field span {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.why-field textarea {
+  width: 100%;
+  min-height: 54px;
+  resize: vertical;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px;
+}
+.calendar { display: grid; gap: 12px; }
+.calendar-warnings { display: grid; gap: 6px; }
+.calendar-alert { border-color: color-mix(in srgb, var(--trial) 55%, var(--line)); }
+.calendar-slot {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+.calendar-events { display: flex; flex-wrap: wrap; gap: 6px; }
+.calendar-hit { outline: 2px solid var(--danger); outline-offset: 1px; }
 
 @media (max-width: 1100px) {
   .kpis, .winners { grid-template-columns: 1fr 1fr; }

@@ -1,6 +1,7 @@
 import { sql } from "./db";
 import { newId } from "./ids";
 import { getReel, getVariation, readyDb } from "./queries";
+import { classifyTopic } from "./topics";
 import type { SourceReel, Variation } from "./types";
 import { safeHttpUrl } from "./urls";
 import {
@@ -25,7 +26,7 @@ export async function createReel(body: Record<string, unknown>): Promise<SourceR
   if (!code) throw new Error("code_required");
   const id = asShort(body.id)?.trim() || newId("reel");
   const title = asShort(body.title)?.trim() || (code.toLowerCase().startsWith("fathom") ? code : `Reel ${code}`);
-  const format = asShort(body.format)?.trim() || "Sit-Down / Walk Value";
+  const format = asShort(body.format)?.trim() || "Sit-Down Walk Value";
   await sql(
     `insert into source_reels
       (id, code, title, format, source_file, core_idea, caption, frameio_url, client_name, notes)
@@ -105,12 +106,12 @@ export async function createVariation(reelId: string, body: Record<string, unkno
        id, reel_id, label, title, format, status_queue, status_trial, status_main, status_linkedin,
        trial_posted_at, main_posted_at, linkedin_posted_at, overlay_hook, caption, music_track, core_idea,
        speed, frameio_url, instagram_url, linkedin_url, thumbnail_url, views, likes, comments, shares, saves,
-       avg_watch_time_sec, retention_pct, notes, sort_order
+       avg_watch_time_sec, retention_pct, notes, sort_order, why_it_worked, topic_angle, scheduled_at
      ) values (
        $1,$2,$3,$4,$5,$6,$7,$8,$9,
        $10,$11,$12,$13,$14,$15,$16,
        $17,$18,$19,$20,$21,$22,$23,$24,$25,$26,
-       $27,$28,$29,$30
+       $27,$28,$29,$30,$31,$32,$33
      )`,
     [
       id,
@@ -143,6 +144,13 @@ export async function createVariation(reelId: string, body: Record<string, unkno
       asNullableNumber(body.retentionPct, 0, 100) ?? null,
       asString(body.notes) ?? "",
       sortOrder,
+      asString(body.whyItWorked) ?? "",
+      asShort(body.topicAngle)?.trim() ||
+        classifyTopic(
+          [reel.title, reel.coreIdea, asString(body.coreIdea), asString(body.overlayHook)],
+          [asString(body.caption) ?? reel.caption],
+        ),
+      asTimestamp(body.scheduledAt) ?? null,
     ],
   );
   const created = await getVariation(id);
@@ -185,6 +193,7 @@ export async function updateVariation(id: string, body: Record<string, unknown>)
        frameio_url = $17, instagram_url = $18, linkedin_url = $19, thumbnail_url = $20,
        views = $21, likes = $22, comments = $23, shares = $24, saves = $25,
        avg_watch_time_sec = $26, retention_pct = $27, notes = $28, sort_order = $29,
+       why_it_worked = $30, topic_angle = $31, scheduled_at = $32,
        updated_at = now()
      where id = $1`,
     [
@@ -217,6 +226,9 @@ export async function updateVariation(id: string, body: Record<string, unknown>)
       body.retentionPct === undefined ? current.retentionPct : (asNullableNumber(body.retentionPct, 0, 100) ?? null),
       asString(body.notes) ?? current.notes,
       asInt(body.sortOrder, 0, 1000) ?? current.sortOrder,
+      asString(body.whyItWorked) ?? current.whyItWorked,
+      asShort(body.topicAngle) ?? current.topicAngle,
+      body.scheduledAt === undefined ? current.scheduledAt : (asTimestamp(body.scheduledAt) ?? null),
     ],
   );
 
@@ -234,23 +246,49 @@ export async function deleteVariation(id: string): Promise<boolean> {
 }
 
 export async function promoteVariation(id: string, postedAt?: string | null): Promise<Variation | null> {
+  return queueMainGrid(id, postedAt);
+}
+
+export async function queueMainGrid(id: string, requestedAt?: string | null): Promise<Variation | null> {
   await readyDb();
   const current = await getVariation(id);
   if (!current) return null;
-  const when = postedAt ? asTimestamp(postedAt) : new Date().toISOString();
+  if (current.mainGridStatus === "published" || current.statusMain) return current;
+  const when = requestedAt ? asTimestamp(requestedAt) : new Date().toISOString();
+  await sql(
+    `update variations set
+       main_grid_requested = true,
+       main_grid_status = 'queued_for_publish',
+       main_grid_requested_at = coalesce(main_grid_requested_at, $2::timestamptz),
+       status_queue = false,
+       updated_at = now()
+     where id = $1`,
+    [id, when ?? new Date().toISOString()],
+  );
+  return getVariation(id);
+}
+
+export async function completeMainGrid(
+  id: string,
+  input: { instagramUrl?: string; frameIoSynced?: boolean; postedAt?: string | null },
+): Promise<Variation | null> {
+  await readyDb();
+  const current = await getVariation(id);
+  if (!current) return null;
+  const instagramUrl = input.instagramUrl ? (asUrl(input.instagramUrl) ?? current.instagramUrl) : current.instagramUrl;
+  const when = input.postedAt ? asTimestamp(input.postedAt) : new Date().toISOString();
   await sql(
     `update variations set
        status_main = true,
        status_queue = false,
-       main_posted_at = coalesce(main_posted_at, $2::timestamptz),
-       notes = case
-         when notes = '' then $3
-         when notes like '%Promoted to Main Grid%' then notes
-         else notes || E'\n' || $3
-       end,
+       main_grid_requested = true,
+       main_grid_status = 'published',
+       frame_io_synced = $2,
+       instagram_url = $3,
+       main_posted_at = coalesce(main_posted_at, $4::timestamptz),
        updated_at = now()
      where id = $1`,
-    [id, when ?? new Date().toISOString(), `Promoted to Main Grid on ${new Date().toISOString()}.`],
+    [id, input.frameIoSynced !== false, instagramUrl, when ?? new Date().toISOString()],
   );
   return getVariation(id);
 }

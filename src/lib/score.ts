@@ -4,26 +4,6 @@ export function engagementOf(v: Pick<Variation, "likes" | "comments" | "shares" 
   return v.likes + v.comments * 2 + v.shares * 3 + v.saves * 3;
 }
 
-export function metricsPending(v: {
-  views: number;
-  likes: number;
-  comments: number;
-  shares: number;
-  saves: number;
-  avgWatchTimeSec: number | null;
-  retentionPct: number | null;
-}): boolean {
-  return (
-    v.views === 0 &&
-    v.likes === 0 &&
-    v.comments === 0 &&
-    v.shares === 0 &&
-    v.saves === 0 &&
-    (v.avgWatchTimeSec == null || v.avgWatchTimeSec === 0) &&
-    (v.retentionPct == null || v.retentionPct === 0)
-  );
-}
-
 /** Higher is better. Views dominate; shares and saves weigh more than likes. */
 export function winnerScore(v: {
   views: number;
@@ -47,6 +27,6 @@ export function withComputed<T extends Omit<Variation, "winnerScore" | "engageme
     ...v,
     engagement: engagementOf(v),
     winnerScore: winnerScore(v),
-    metricsPending: metricsPending(v),
+    metricsPending: !v.metricsSynced,
   };
 }

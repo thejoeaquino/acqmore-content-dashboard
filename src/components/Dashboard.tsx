@@ -1,17 +1,21 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { buildCalendar } from "@/lib/calendar";
 import { formatNumber, formatPt, fromDatetimeLocal, toDatetimeLocal } from "@/lib/format";
-import { FORMATS, type DashboardPayload, type SourceReel, type Variation, type ViewerInfo } from "@/lib/types";
+import { computeInsights, rankGroups, rankedMetricText } from "@/lib/insights";
+import { FORMATS, type DashboardPayload, type SourceReel, type Variation, type ViewerInfo, type WinnerMetric } from "@/lib/types";
+import { TOPIC_ANGLES } from "@/lib/topics";
 import { isSafeHttpUrl } from "@/lib/urls";
 
-type ViewMode = "grouped" | "table";
+type ViewMode = "grouped" | "table" | "music" | "calendar";
+const WINNER_METRICS: WinnerMetric[] = ["views", "retention", "saves", "shares", "likes"];
 type SortKey = "views" | "shares" | "saves" | "retentionPct" | "posted" | "winnerScore" | "label";
 
 const emptyPayload: DashboardPayload = {
   reels: [],
   kpis: { sourceReels: 0, variations: 0, activeTrial: 0, mainGrid: 0, linkedin: 0, unposted: 0 },
-  insights: { topHooks: [], topMusic: [], topFormats: [], readyToPromote: [] },
+  insights: { topHooks: [], topMusic: [], topFormats: [], topTopics: [], readyToPromote: [] },
 };
 
 async function api<T>(path: string, init?: RequestInit): Promise<T> {
@@ -46,6 +50,7 @@ export function Dashboard() {
   const [musicFilter, setMusicFilter] = useState("all");
   const [sortKey, setSortKey] = useState<SortKey>("winnerScore");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
+  const [winnerMetric, setWinnerMetric] = useState<WinnerMetric>("views");
 
   async function refresh() {
     const [payload, me] = await Promise.all([
@@ -79,10 +84,26 @@ export function Dashboard() {
     return [...new Set(data.reels.flatMap((reel) => reel.variations.map((v) => v.musicTrack).filter(Boolean)))].sort();
   }, [data.reels]);
 
+  const visibleReels = useMemo(() => {
+    const needle = query.trim().toLowerCase();
+    return data.reels
+      .filter((reel) => formatFilter === "all" || reel.format === formatFilter)
+      .map((reel) => {
+        if (!needle) return reel;
+        const reelHit = `${reel.title} ${reel.code} ${reel.coreIdea} ${reel.caption} ${reel.format}`.toLowerCase().includes(needle);
+        const variations = reel.variations.filter((variation) =>
+          `${variation.label} ${variation.overlayHook} ${variation.caption} ${variation.musicTrack} ${variation.coreIdea} ${variation.whyItWorked} ${variation.topicAngle}`.toLowerCase().includes(needle),
+        );
+        if (reelHit) return reel;
+        return { ...reel, variations };
+      })
+      .filter((reel) => reel.variations.length > 0);
+  }, [data.reels, query, formatFilter]);
+
   const flatRows = useMemo(() => {
     const rows = data.reels.flatMap((reel) => reel.variations.map((variation) => ({ reel, variation })));
     const filtered = rows.filter(({ reel, variation }) => {
-      const hay = `${reel.title} ${reel.coreIdea} ${variation.overlayHook} ${variation.caption} ${variation.label}`.toLowerCase();
+      const hay = `${reel.title} ${reel.coreIdea} ${variation.overlayHook} ${variation.caption} ${variation.label} ${variation.whyItWorked} ${variation.topicAngle} ${variation.musicTrack}`.toLowerCase();
       if (query && !hay.includes(query.toLowerCase())) return false;
       if (formatFilter !== "all" && (variation.format || reel.format) !== formatFilter) return false;
       if (musicFilter !== "all" && variation.musicTrack !== musicFilter) return false;
@@ -104,6 +125,13 @@ export function Dashboard() {
     });
   }, [data.reels, query, formatFilter, statusFilter, musicFilter, sortKey, sortDir]);
 
+  const insights = useMemo(() => computeInsights(data.reels, winnerMetric), [data.reels, winnerMetric]);
+  const musicRows = useMemo(
+    () => rankGroups(data.reels.flatMap((reel) => reel.variations), (variation) => variation.musicTrack, 40, winnerMetric),
+    [data.reels, winnerMetric],
+  );
+  const calendar = useMemo(() => buildCalendar(data.reels), [data.reels]);
+
   function flash(message: string) {
     setToast(message);
   }
@@ -120,7 +148,7 @@ export function Dashboard() {
 
   async function promote(id: string) {
     await api(`/api/variations/${id}/promote`, { method: "POST", body: JSON.stringify({}) });
-    await reload("Promoted to Main Grid");
+    await reload("Queued for Main Grid (Approved)");
   }
 
   function toggleSort(key: SortKey) {
@@ -143,6 +171,8 @@ export function Dashboard() {
           <div className="seg">
             <button className={view === "grouped" ? "active" : ""} onClick={() => setView("grouped")}>Grouped</button>
             <button className={view === "table" ? "active" : ""} onClick={() => setView("table")}>Table</button>
+            <button className={view === "music" ? "active" : ""} onClick={() => setView("music")}>Music</button>
+            <button className={view === "calendar" ? "active" : ""} onClick={() => setView("calendar")}>Calendar</button>
           </div>
           <button className="btn primary" onClick={() => setAddingReel(true)}>+ Add Source Reel</button>
           <button className="btn" onClick={() => setSyncOpen(true)}>JSON Sync</button>
@@ -169,30 +199,66 @@ export function Dashboard() {
           <Kpi label="Unposted / Queue" value={data.kpis.unposted} />
         </section>
 
+        <section className="browse">
+          <div>
+            <div className="muted" style={{ marginBottom: 6 }}>Rank winners by</div>
+            <div className="seg">
+              {WINNER_METRICS.map((metric) => (
+                <button key={metric} className={winnerMetric === metric ? "active" : ""} onClick={() => setWinnerMetric(metric)}>
+                  {metric === "retention" ? "Watch Time / Retention" : metric[0].toUpperCase() + metric.slice(1)}
+                </button>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="winners">
-          <WinnerCard title="Top Overlay Hooks" items={data.insights.topHooks} metric="engagement" />
-          <WinnerCard title="Top Music Tracks" items={data.insights.topMusic} metric="retention" />
-          <WinnerCard title="Top Formats" items={data.insights.topFormats} metric="engagement" />
+          <WinnerCard title="Top Overlay Hooks" items={insights.topHooks} metric={winnerMetric} empty="Add overlay hooks to rank them." />
+          <WinnerCard title="Top Topic Angles" items={insights.topTopics} metric={winnerMetric} empty="Topic angles appear once variations are classified." />
+          <WinnerCard title="Top Music Tracks" items={insights.topMusic} metric={winnerMetric} empty="Add music tracks to rank them." />
           <article className="winner">
             <h2>Ready to Promote</h2>
-            {data.insights.readyToPromote.length === 0 ? <p className="empty">No Trial Reels waiting on Main Grid.</p> : null}
-            <p className="muted" style={{ marginTop: 0 }}>{data.insights.readyToPromote.length} Trial Reel{data.insights.readyToPromote.length === 1 ? "" : "s"} not yet on Main Grid</p>
-            {data.insights.readyToPromote.map((item) => (
+            {insights.readyToPromote.length === 0 ? <p className="empty">No Trial Reels waiting on Main Grid.</p> : null}
+            <p className="muted" style={{ marginTop: 0 }}>Top Trial Reels by views, not yet on Main Grid</p>
+            {insights.readyToPromote.map((item) => (
               <div className="rank" key={item.variationId}>
                 <div>
                   <div>{item.reelTitle} · {item.label}</div>
                   <small>{item.overlayHook}</small>
                   <div className="pending">{item.metricsPending ? "Pending vidIQ sync" : `${formatNumber(item.views)} views · score ${item.winnerScore}`}</div>
                 </div>
-                <button className="btn primary" onClick={() => promote(item.variationId)}>Promote to Main Grid</button>
+                <MainGridButton
+                  status={item.mainGridStatus}
+                  requested={item.mainGridRequested}
+                  frameIoSynced={item.frameIoSynced}
+                  onPost={() => promote(item.variationId)}
+                />
               </div>
             ))}
           </article>
         </section>
 
+        <section className="browse">
+          <div className="seg format-tabs">
+            <button className={formatFilter === "all" ? "active" : ""} onClick={() => setFormatFilter("all")}>All</button>
+            {FORMATS.map((format) => (
+              <button key={format} className={formatFilter === format ? "active" : ""} onClick={() => setFormatFilter(format)}>
+                {format}
+              </button>
+            ))}
+          </div>
+          <input
+            className="search"
+            placeholder="Search reels, hooks, captions, music, why it worked"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+        </section>
+
         {view === "grouped" ? (
           <section style={{ display: "grid", gap: 14 }}>
-            {data.reels.map((reel) => (
+            {visibleReels.length === 0 ? <p className="empty">No reels match these filters.</p> : null}
+            {visibleReels.map((reel) => (
               <article className="reel" key={reel.id}>
                 <div className="reel-head">
                   <div>
@@ -244,12 +310,17 @@ export function Dashboard() {
                         await patchVariation(variation.id, { [field]: !variation[field] }, "Status updated");
                       }}
                       onPromote={() => promote(variation.id)}
+                      onWhyItWorked={(value) => patchVariation(variation.id, { whyItWorked: value }, "Why it worked saved")}
                     />
                   ))}
                 </div>
               </article>
             ))}
           </section>
+        ) : view === "music" ? (
+          <MusicPanel rows={musicRows} metric={winnerMetric} />
+        ) : view === "calendar" ? (
+          <CalendarPanel events={calendar.events} warnings={calendar.warnings} />
         ) : (
           <section>
             <div className="filters">
@@ -279,6 +350,7 @@ export function Dashboard() {
                     <th>Status</th>
                     <th>Hook</th>
                     <th>Music</th>
+                    <th>Why it worked</th>
                     <th onClick={() => toggleSort("views")}>Views</th>
                     <th onClick={() => toggleSort("shares")}>Shares</th>
                     <th onClick={() => toggleSort("saves")}>Saves</th>
@@ -289,7 +361,7 @@ export function Dashboard() {
                 </thead>
                 <tbody>
                   {flatRows.length === 0 ? (
-                    <tr><td colSpan={11} className="empty">No variations match these filters.</td></tr>
+                    <tr><td colSpan={12} className="empty">No variations match these filters.</td></tr>
                   ) : null}
                   {flatRows.map(({ reel, variation }) => (
                     <tr key={variation.id} onClick={() => setEditing(variation)}>
@@ -298,6 +370,7 @@ export function Dashboard() {
                       <td>{statusLabel(variation)}</td>
                       <td>{variation.overlayHook || "—"}</td>
                       <td>{variation.musicTrack || "—"}</td>
+                      <td>{variation.whyItWorked || "—"}</td>
                       <td>{variation.metricsPending ? "Pending" : formatNumber(variation.views)}</td>
                       <td>{variation.metricsPending ? "Pending" : formatNumber(variation.shares)}</td>
                       <td>{variation.metricsPending ? "Pending" : formatNumber(variation.saves)}</td>
@@ -391,15 +464,17 @@ function WinnerCard({
   title,
   items,
   metric,
+  empty,
 }: {
   title: string;
   items: DashboardPayload["insights"]["topHooks"];
-  metric: "engagement" | "retention";
+  metric: WinnerMetric;
+  empty: string;
 }) {
   return (
     <article className="winner">
       <h2>{title}</h2>
-      {items.length === 0 ? <p className="empty">Add hooks or music on variations to rank them.</p> : null}
+      {items.length === 0 ? <p className="empty">{empty}</p> : null}
       {items.map((item) => (
         <div className="rank" key={item.key}>
           <div>
@@ -407,20 +482,47 @@ function WinnerCard({
             <small>{item.count} variation{item.count === 1 ? "" : "s"}</small>
           </div>
           <div style={{ textAlign: "right" }}>
-            {item.pending ? <div className="pending">Pending vidIQ sync</div> : (
+            {item.pending || item.metricPending ? <div className="pending">{rankedMetricText(item, metric)}</div> : (
               <>
-                <div>{formatNumber(item.avgViews)} avg views</div>
-                <small>
-                  {metric === "retention"
-                    ? item.avgRetention != null ? `${item.avgRetention}% retention` : "Retention pending"
-                    : `${item.avgEngagement} avg engagement`}
-                </small>
+                <div>{rankedMetricText(item, metric)}</div>
+                <small>{formatNumber(item.avgViews)} avg views · {item.avgSaves} saves · {item.avgShares} shares</small>
               </>
             )}
           </div>
         </div>
       ))}
     </article>
+  );
+}
+
+function MainGridButton({
+  status,
+  requested,
+  posted,
+  frameIoSynced,
+  onPost,
+}: {
+  status: Variation["mainGridStatus"];
+  requested: boolean;
+  posted?: boolean;
+  frameIoSynced: boolean;
+  onPost: () => void;
+}) {
+  if (status === "published" || posted) {
+    return (
+      <span className="main-grid-state posted">
+        Posted on Main Grid ✓
+        {frameIoSynced ? <small>Frame.io synced</small> : null}
+      </span>
+    );
+  }
+  if (status === "queued_for_publish" || requested) {
+    return <span className="main-grid-state queued">Queued for Main Grid (Approved)</span>;
+  }
+  return (
+    <button className="btn primary" onClick={onPost}>
+      Post to Main Grid
+    </button>
   );
 }
 
@@ -438,21 +540,25 @@ function VariationCard({
   onOpen,
   onToggle,
   onPromote,
+  onWhyItWorked,
 }: {
   reel: SourceReel;
   variation: Variation;
   onOpen: () => void;
   onToggle: (field: "statusTrial" | "statusMain" | "statusLinkedin") => void;
   onPromote: () => void;
+  onWhyItWorked: (value: string) => void;
 }) {
+  const [why, setWhy] = useState(variation.whyItWorked);
+  useEffect(() => setWhy(variation.whyItWorked), [variation.whyItWorked]);
   const frame = variation.frameioUrl || reel.frameioUrl;
   return (
     <article className="card">
       <div className="thumb" onClick={onOpen}>
         {variation.thumbnailUrl ? (
-          // User-supplied and uploaded thumbnails are served as-is.
+          // Catalog and uploaded thumbnails are served as-is.
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={variation.thumbnailUrl} alt="" />
+          <img src={variation.thumbnailUrl} alt="" loading="lazy" />
         ) : null}
         <div className="hook">{variation.overlayHook || variation.coreIdea || reel.coreIdea}</div>
         <div className="thumb-links" onClick={(event) => event.stopPropagation()}>
@@ -474,25 +580,41 @@ function VariationCard({
         </div>
         <div className="meta">
           {variation.format || reel.format}
+          {variation.topicAngle ? ` · ${variation.topicAngle}` : ""}
           {variation.musicTrack ? ` · ${variation.musicTrack}` : ""}
           {variation.speed ? ` · ${variation.speed}` : ""}
           <br />
           {variation.caption || reel.caption}
         </div>
+        <label className="why-field">
+          <span>Why it worked</span>
+          <textarea
+            value={why}
+            placeholder="gold text on dark background doubled saves"
+            onChange={(e) => setWhy(e.target.value)}
+            onBlur={() => {
+              if (why !== variation.whyItWorked) onWhyItWorked(why);
+            }}
+          />
+        </label>
         {variation.metricsPending ? <div className="pending">Pending vidIQ sync</div> : null}
         <div className="metrics">
-          <div><b>{formatNumber(variation.views)}</b><span>Views</span></div>
-          <div><b>{formatNumber(variation.likes)}</b><span>Likes</span></div>
-          <div><b>{formatNumber(variation.comments)}</b><span>Comments</span></div>
-          <div><b>{formatNumber(variation.shares)}</b><span>Shares</span></div>
-          <div><b>{formatNumber(variation.saves)}</b><span>Saves</span></div>
-          <div><b>{variation.retentionPct != null ? `${variation.retentionPct}%` : "—"}</b><span>Retention</span></div>
+          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.views)}</b><span>Views</span></div>
+          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.likes)}</b><span>Likes</span></div>
+          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.comments)}</b><span>Comments</span></div>
+          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.shares)}</b><span>Shares</span></div>
+          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.saves)}</b><span>Saves</span></div>
+          <div><b>{variation.metricsPending ? "—" : formatNumber(variation.reach)}</b><span>Reach</span></div>
         </div>
         <div className="row-actions">
           <button className="btn" onClick={onOpen}>Edit</button>
-          {variation.statusTrial && !variation.statusMain ? (
-            <button className="btn primary" onClick={onPromote}>Promote to Main Grid</button>
-          ) : null}
+          <MainGridButton
+            status={variation.mainGridStatus}
+            requested={variation.mainGridRequested}
+            posted={variation.statusMain}
+            frameIoSynced={variation.frameIoSynced}
+            onPost={onPromote}
+          />
         </div>
       </div>
     </article>
@@ -546,6 +668,7 @@ function VariationEditor({
           <Field label="Main Grid posted (PT)"><input type="datetime-local" value={toDatetimeLocal(form.mainPostedAt)} onChange={(e) => set("mainPostedAt", fromDatetimeLocal(e.target.value))} /></Field>
         </div>
         <Field label="LinkedIn posted (PT)"><input type="datetime-local" value={toDatetimeLocal(form.linkedinPostedAt)} onChange={(e) => set("linkedinPostedAt", fromDatetimeLocal(e.target.value))} /></Field>
+        <Field label="Scheduled slot (PT)"><input type="datetime-local" value={toDatetimeLocal(form.scheduledAt)} onChange={(e) => set("scheduledAt", fromDatetimeLocal(e.target.value))} /></Field>
         <Field label="Overlay Hook"><textarea value={form.overlayHook} onChange={(e) => set("overlayHook", e.target.value)} /></Field>
         <Field label="One-liner Caption (Zero CTA)"><textarea value={form.caption} onChange={(e) => set("caption", e.target.value)} /></Field>
         <div className="grid-2">
@@ -553,6 +676,13 @@ function VariationEditor({
           <Field label="Speed"><input value={form.speed} onChange={(e) => set("speed", e.target.value)} /></Field>
         </div>
         <Field label="Core Idea / Topic"><textarea value={form.coreIdea} onChange={(e) => set("coreIdea", e.target.value)} /></Field>
+        <Field label="Topic angle">
+          <select value={form.topicAngle} onChange={(e) => set("topicAngle", e.target.value)}>
+            <option value="">Unassigned</option>
+            {TOPIC_ANGLES.map((angle) => <option key={angle}>{angle}</option>)}
+          </select>
+        </Field>
+        <Field label="Why it worked"><textarea value={form.whyItWorked} onChange={(e) => set("whyItWorked", e.target.value)} placeholder="gold text on dark background doubled saves" /></Field>
         <Field label="Frame.io URL"><input value={form.frameioUrl} onChange={(e) => set("frameioUrl", e.target.value)} /></Field>
         <Field label="Instagram URL"><input value={form.instagramUrl} onChange={(e) => set("instagramUrl", e.target.value)} /></Field>
         <Field label="LinkedIn URL"><input value={form.linkedinUrl} onChange={(e) => set("linkedinUrl", e.target.value)} /></Field>
@@ -596,11 +726,14 @@ function VariationEditor({
                   trialPostedAt: form.trialPostedAt,
                   mainPostedAt: form.mainPostedAt,
                   linkedinPostedAt: form.linkedinPostedAt,
+                  scheduledAt: form.scheduledAt,
                   overlayHook: form.overlayHook,
                   caption: form.caption,
                   musicTrack: form.musicTrack,
                   speed: form.speed,
                   coreIdea: form.coreIdea,
+                  topicAngle: form.topicAngle,
+                  whyItWorked: form.whyItWorked,
                   frameioUrl: form.frameioUrl,
                   instagramUrl: form.instagramUrl,
                   linkedinUrl: form.linkedinUrl,
@@ -642,7 +775,7 @@ function ReelEditor({
   const [form, setForm] = useState({
     code: reel?.code ?? "",
     title: reel?.title ?? "",
-    format: reel?.format ?? "Sit-Down / Walk Value",
+    format: reel?.format ?? "Sit-Down Walk Value",
     sourceFile: reel?.sourceFile ?? "",
     coreIdea: reel?.coreIdea ?? "",
     caption: reel?.caption ?? "",
@@ -759,6 +892,127 @@ function Field({ label, children }: { label: string; children: React.ReactNode }
       <label>{label}</label>
       {children}
     </div>
+  );
+}
+
+function MusicPanel({
+  rows,
+  metric,
+}: {
+  rows: DashboardPayload["insights"]["topMusic"];
+  metric: WinnerMetric;
+}) {
+  const [sort, setSort] = useState<"views" | "saves" | "shares" | "watch" | "count">("views");
+  const sorted = [...rows].sort((a, b) => {
+    if (a.pending !== b.pending) return a.pending ? 1 : -1;
+    const value = (row: (typeof rows)[number]) => {
+      if (sort === "saves") return row.avgSaves;
+      if (sort === "shares") return row.avgShares;
+      if (sort === "watch") return row.avgWatchTime ?? row.avgRetention ?? -1;
+      if (sort === "count") return row.count;
+      return row.avgViews;
+    };
+    return value(b) - value(a) || b.avgViews - a.avgViews;
+  });
+  return (
+    <section>
+      <div className="browse" style={{ marginBottom: 10 }}>
+        <p className="muted" style={{ margin: 0 }}>Average views, saves, shares, and watch time for each recorded track.</p>
+        <div className="seg">
+          {([
+            ["views", "Views"],
+            ["saves", "Saves"],
+            ["shares", "Shares"],
+            ["watch", "Watch Time"],
+            ["count", "Reel count"],
+          ] as const).map(([key, label]) => (
+            <button key={key} className={sort === key ? "active" : ""} onClick={() => setSort(key)}>{label}</button>
+          ))}
+        </div>
+      </div>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Music track</th>
+              <th>Reels</th>
+              <th>Avg views</th>
+              <th>Avg saves</th>
+              <th>Avg shares</th>
+              <th>Avg likes</th>
+              <th>Watch time</th>
+              <th>Winners rank</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sorted.length === 0 ? <tr><td colSpan={8} className="empty">No music tracks recorded yet.</td></tr> : null}
+            {sorted.map((row) => (
+              <tr key={row.key}>
+                <td>{row.label}</td>
+                <td>{row.count}</td>
+                <td>{row.pending ? "Pending" : formatNumber(row.avgViews)}</td>
+                <td>{row.pending ? "Pending" : row.avgSaves}</td>
+                <td>{row.pending ? "Pending" : row.avgShares}</td>
+                <td>{row.pending ? "Pending" : row.avgLikes}</td>
+                <td>{row.avgWatchTime != null ? `${row.avgWatchTime}s` : row.avgRetention != null ? `${row.avgRetention}%` : "Pending vidIQ sync"}</td>
+                <td>{rankedMetricText(row, metric)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
+function CalendarPanel({
+  events,
+  warnings,
+}: {
+  events: ReturnType<typeof buildCalendar>["events"];
+  warnings: ReturnType<typeof buildCalendar>["warnings"];
+}) {
+  const days = [...new Set(events.map((event) => event.day))];
+  const warned = new Set(warnings.flatMap((warning) => warning.eventIds));
+  return (
+    <section className="calendar">
+      <p className="muted" style={{ margin: 0 }}>Trial-to-Main-Grid pipeline by day and 30-minute slot, Pacific Time.</p>
+      {warnings.length ? (
+        <div className="calendar-warnings">
+          {warnings.map((warning) => (
+            <p key={warning.id} className="pending">{warning.day} · {warning.message}</p>
+          ))}
+        </div>
+      ) : (
+        <p className="muted">No same-day Trial + Main Grid overlaps or tight same-reel spacing.</p>
+      )}
+      {days.length === 0 ? <p className="empty">No Trial, Main Grid, LinkedIn, or scheduled slots yet.</p> : null}
+      {days.map((day) => {
+        const dayEvents = events.filter((event) => event.day === day);
+        const slots = [...new Set(dayEvents.map((event) => event.slot))];
+        const dayWarnings = warnings.filter((warning) => warning.day === day || warning.eventIds.some((id) => dayEvents.some((event) => event.id === id)));
+        return (
+          <article className={`reel ${dayWarnings.length ? "calendar-alert" : ""}`} key={day}>
+            <h3>{day}</h3>
+            {slots.map((slot) => (
+              <div className="calendar-slot" key={slot}>
+                <strong>{slot} PT</strong>
+                <div className="calendar-events">
+                  {dayEvents.filter((event) => event.slot === slot).map((event) => (
+                    <span
+                      className={`pill on ${event.kind === "Main Grid" ? "main" : event.kind === "LinkedIn" ? "linkedin" : event.kind === "Scheduled" ? "queue" : "trial"} ${warned.has(event.id) ? "calendar-hit" : ""}`}
+                      key={event.id}
+                    >
+                      {event.reelTitle} · {event.label} · {event.kind}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </article>
+        );
+      })}
+    </section>
   );
 }
 
