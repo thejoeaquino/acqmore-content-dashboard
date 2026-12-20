@@ -1,0 +1,116 @@
+export const FORMATS = [
+  "Sit-Down / Walk Value",
+  "Fathom",
+  "Miro Split Screen",
+  "Zach Format",
+] as const;
+
+export type FormatName = (typeof FORMATS)[number] | string;
+
+export type SourceReel = {
+  id: string;
+  code: string;
+  title: string;
+  format: string;
+  sourceFile: string;
+  coreIdea: string;
+  caption: string;
+  frameioUrl: string;
+  clientName: string;
+  notes: string;
+  createdAt: string;
+  updatedAt: string;
+  variations: Variation[];
+};
+
+export type Variation = {
+  id: string;
+  reelId: string;
+  label: string;
+  title: string;
+  format: string;
+  statusQueue: boolean;
+  statusTrial: boolean;
+  statusMain: boolean;
+  statusLinkedin: boolean;
+  trialPostedAt: string | null;
+  mainPostedAt: string | null;
+  linkedinPostedAt: string | null;
+  overlayHook: string;
+  caption: string;
+  musicTrack: string;
+  coreIdea: string;
+  speed: string;
+  frameioUrl: string;
+  instagramUrl: string;
+  linkedinUrl: string;
+  thumbnailUrl: string;
+  hasUploadedThumbnail: boolean;
+  views: number;
+  likes: number;
+  comments: number;
+  shares: number;
+  saves: number;
+  avgWatchTimeSec: number | null;
+  retentionPct: number | null;
+  notes: string;
+  sortOrder: number;
+  winnerScore: number;
+  engagement: number;
+  metricsPending: boolean;
+  createdAt: string;
+  updatedAt: string;
+};
+
+export type Kpis = {
+  sourceReels: number;
+  variations: number;
+  activeTrial: number;
+  mainGrid: number;
+  linkedin: number;
+  unposted: number;
+};
+
+export type RankedItem = {
+  key: string;
+  label: string;
+  count: number;
+  avgViews: number;
+  avgEngagement: number;
+  avgRetention: number | null;
+  avgScore: number;
+  pending: boolean;
+};
+
+export type PromoteCandidate = {
+  variationId: string;
+  reelId: string;
+  reelTitle: string;
+  label: string;
+  overlayHook: string;
+  format: string;
+  views: number;
+  winnerScore: number;
+  metricsPending: boolean;
+  trialPostedAt: string | null;
+};
+
+export type Insights = {
+  topHooks: RankedItem[];
+  topMusic: RankedItem[];
+  topFormats: RankedItem[];
+  readyToPromote: PromoteCandidate[];
+};
+
+export type DashboardPayload = {
+  reels: SourceReel[];
+  kpis: Kpis;
+  insights: Insights;
+};
+
+export type ViewerInfo = {
+  name: string;
+  email: string;
+  kind: "person" | "key";
+  simulated: boolean;
+};
