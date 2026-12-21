@@ -3,9 +3,9 @@ import { sql } from "./db";
 import { flagsFromPostingStatus, postingStatusFromCatalog } from "./status";
 import { classifyTopic } from "./topics";
 
-const CATALOG_VERSION = "2026-12-20-catalog-v3";
-const TOPICS_VERSION = "2026-12-20-topics-v3";
-const POSTING_STATUS_VERSION = "2026-12-20-posting-status-v2";
+const CATALOG_VERSION = "2026-12-21-catalog-v4";
+const TOPICS_VERSION = "2026-12-21-topics-v4";
+const POSTING_STATUS_VERSION = "2026-12-21-posting-status-v3";
 
 type CatalogMetrics = {
   views?: number | null;
@@ -127,6 +127,17 @@ export async function ensureSeed(): Promise<void> {
     return;
   }
 
+  const savedStudio = await sql<{
+    id: string;
+    why_it_worked: string;
+    main_grid_requested: boolean;
+    main_grid_status: string;
+    main_grid_requested_at: Date | string | null;
+  }>(
+    `select id, why_it_worked, main_grid_requested, main_grid_status, main_grid_requested_at
+     from variations`,
+  ).catch(() => []);
+
   await sql("delete from source_reels");
 
   const reels = (catalog as { reels: CatalogReel[] }).reels;
@@ -220,6 +231,24 @@ export async function ensureSeed(): Promise<void> {
           watch,
           retention,
         ],
+      );
+    }
+  }
+
+  for (const row of savedStudio) {
+    if (row.why_it_worked) {
+      await sql(`update variations set why_it_worked = $2 where id = $1`, [row.id, row.why_it_worked]);
+    }
+    if (row.main_grid_status === "queued_for_publish") {
+      await sql(
+        `update variations set
+           main_grid_requested = true,
+           main_grid_status = 'queued_for_publish',
+           main_grid_requested_at = $2,
+           status_queue = false,
+           updated_at = now()
+         where id = $1 and status_main = false`,
+        [row.id, row.main_grid_requested_at],
       );
     }
   }
