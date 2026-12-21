@@ -16,6 +16,15 @@ export function formatNumber(value: number | null | undefined): string {
   return new Intl.NumberFormat("en-US").format(value);
 }
 
+export function formatWatchTime(seconds: number | null | undefined): string {
+  if (seconds == null) return "Pending vidIQ sync";
+  const rounded = Math.round(Math.max(0, seconds) * 10) / 10;
+  const minutes = Math.floor(rounded / 60);
+  const rest = Math.round((rounded - minutes * 60) * 10) / 10;
+  if (minutes === 0) return `${rest}s`;
+  return `${minutes}m ${rest}s`;
+}
+
 export function toDatetimeLocal(iso: string | null | undefined): string {
   if (!iso) return "";
   const date = new Date(iso);

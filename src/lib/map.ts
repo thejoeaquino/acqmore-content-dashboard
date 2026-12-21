@@ -1,4 +1,5 @@
 import { withComputed } from "./score";
+import { postingStatusOf } from "./status";
 import type { SourceReel, Variation } from "./types";
 
 export type ReelRow = {
@@ -89,6 +90,7 @@ export function mapVariation(row: VariationRow): Variation {
     statusTrial: row.status_trial,
     statusMain: row.status_main,
     statusLinkedin: row.status_linkedin,
+    postingStatus: postingStatusOf({ statusTrial: row.status_trial, statusMain: row.status_main }),
     trialPostedAt: iso(row.trial_posted_at),
     mainPostedAt: iso(row.main_posted_at),
     linkedinPostedAt: iso(row.linkedin_posted_at),

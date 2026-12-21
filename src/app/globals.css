@@ -212,7 +212,7 @@ a { color: inherit; }
 
 .thumb {
   position: relative;
-  height: 148px;
+  height: 168px;
   background:
     linear-gradient(160deg, rgba(224, 177, 90, 0.18), transparent 55%),
     #0d1117;
@@ -232,16 +232,28 @@ html[data-theme="light"] .thumb {
   inset: 0;
   width: 100%;
   height: 100%;
+  max-width: none;
   object-fit: cover;
+  object-position: center top;
+}
+
+.thumb::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 72px;
+  background: linear-gradient(transparent, rgba(9, 11, 15, 0.82));
+  pointer-events: none;
 }
 
 .thumb .hook {
   position: relative;
   z-index: 1;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 650;
   line-height: 1.25;
-  text-shadow: 0 1px 8px rgba(0,0,0,0.45);
+  color: white;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.7);
 }
 
 .thumb-links {
@@ -281,9 +293,43 @@ html[data-theme="light"] .thumb {
 
 .metrics {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 6px;
 }
+
+.status-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.status-filter select,
+.status-select {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.status-select.trial { color: var(--trial); border-color: color-mix(in srgb, var(--trial) 55%, var(--line)); }
+.status-select.main { color: var(--main); border-color: color-mix(in srgb, var(--main) 55%, var(--line)); }
+.status-select.unposted { color: var(--queue); }
+
+.metrics b { font-size: 12px; line-height: 1.25; white-space: normal; }
+.metrics .pending-metric { font-size: 11px; font-weight: 650; }
+.parent-row td {
+  background: var(--bg-elev);
+  color: var(--gold-2);
+  font-weight: 650;
+  white-space: normal;
+}
+.table-wrap a { color: var(--gold-2); text-decoration: underline; }
+.table-wrap .main-grid-state,
+.table-wrap .btn { white-space: nowrap; }
+.table-wrap td:nth-child(7) { white-space: normal; max-width: 180px; }
 
 .metrics div {
   background: var(--bg-card);
