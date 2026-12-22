@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 PT (daily sync ~9:20 AM PT)",
+  "generatedAt": "2026-12-22 PT (daily sync ~9:15 AM PT)",
   "account": "@thejoeaquino",
   "platformAccountId": "29386880224302718",
   "notes": [
@@ -15,7 +15,8 @@
     "Added the Ads folder: Ad 1-7, Ad 8 A, Ad 8 B, Ad 9, each with V1-V3 (30 files).",
     "Added Dec 20 3:02 PM PT post DhMCW0VuV5R as Reel 44 V2 (frame match).",
     "Metrics refreshed from vidIQ Dec 20 ~3:25 PM PT; avgWatchTimeSec is vidIQ avg watch time.",
-    "Daily sync Dec 21, 2026 morning: vidIQ metrics refreshed; added Frame.io uploads Reel 52-58, Fathom 36-40 (MUSIC, VOICE, and two V2s each), and Miro Reel 19-23 V2 Night Strategy 1.15x; attached previously unmatched posts Dg95FO6Bqpe, Dg-iyb-PTND, and DhMFkA0heue; set Main Grid from live Frame.io Internal Status for Reel 43 V5 Final Copy, Reel 44 V5 Final Copy, Reel 49 V3 Final Copy, and Fathom 26 With Music."
+    "Daily sync Dec 21, 2026 morning: vidIQ metrics refreshed; added Frame.io uploads Reel 52-58, Fathom 36-40 (MUSIC, VOICE, and two V2s each), and Miro Reel 19-23 V2 Night Strategy 1.15x; attached previously unmatched posts Dg95FO6Bqpe, Dg-iyb-PTND, and DhMFkA0heue; set Main Grid from live Frame.io Internal Status for Reel 43 V5 Final Copy, Reel 44 V5 Final Copy, Reel 49 V3 Final Copy, and Fathom 26 With Music.",
+    "Daily sync Dec 22, 2026 morning: vidIQ metrics refreshed; added Frame.io uploads Fathom 41-56, Patrick Fathom 6 v2 / 7 / 9, and Split screen Reels 59-78; marked the 10 Monday Dec 21 Trial Reels (Fathom 36-40 V2 Night Strategy and Miro Reels 19-23 V2 Night Strategy) as Trial Reels from the published Instagram posts."
   ],
   "reels": [
     {
@@ -169,7 +170,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 4.28,
-            "avgWatchedPct": 6.6
+            "avgWatchedPct": 6.58
           },
           "posts": [
             {
@@ -188,7 +189,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 4.28,
-                "avgWatchedPct": 6.6
+                "avgWatchedPct": 6.58
               }
             }
           ],
@@ -411,7 +412,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.13,
-            "avgWatchedPct": 5.6
+            "avgWatchedPct": 5.58
           },
           "posts": [
             {
@@ -430,7 +431,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.13,
-                "avgWatchedPct": 5.6
+                "avgWatchedPct": 5.58
               }
             }
           ],
@@ -1562,7 +1563,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.08,
-            "avgWatchedPct": 4.9
+            "avgWatchedPct": 4.94
           },
           "posts": [
             {
@@ -1581,7 +1582,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.08,
-                "avgWatchedPct": 4.9
+                "avgWatchedPct": 4.94
               }
             }
           ],
@@ -1642,14 +1643,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-7-v3.jpg",
           "metrics": {
-            "views": 193,
+            "views": 198,
             "reach": null,
             "likes": 3,
             "comments": 2,
             "shares": 0,
             "saves": 1,
-            "avgWatchTimeSec": 7.97,
-            "avgWatchedPct": 19.0
+            "avgWatchTimeSec": 7.79,
+            "avgWatchedPct": 18.54
           },
           "posts": [
             {
@@ -1661,14 +1662,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 193,
+                "views": 198,
                 "reach": null,
                 "likes": 3,
                 "comments": 2,
                 "shares": 0,
                 "saves": 1,
-                "avgWatchTimeSec": 7.97,
-                "avgWatchedPct": 19.0
+                "avgWatchTimeSec": 7.79,
+                "avgWatchedPct": 18.54
               }
             }
           ],
@@ -1676,9 +1677,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ Dec 21, 2026); previously unmatched post attached from Dec 20 audio/frame match",
           "postingDate": "2026-12-15T17:16:40Z",
-          "views": 193,
+          "views": 198,
           "saves": 1,
-          "avgWatchTimeSec": 7.97
+          "avgWatchTimeSec": 7.79
         },
         {
           "label": "V4",
@@ -2226,7 +2227,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.01,
-            "avgWatchedPct": 6.3
+            "avgWatchedPct": 6.27
           },
           "posts": [
             {
@@ -2245,7 +2246,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.01,
-                "avgWatchedPct": 6.3
+                "avgWatchedPct": 6.27
               }
             }
           ],
@@ -2483,7 +2484,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 2.4,
-            "avgWatchedPct": 4.5
+            "avgWatchedPct": 4.52
           },
           "posts": [
             {
@@ -2502,7 +2503,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 2.4,
-                "avgWatchedPct": 4.5
+                "avgWatchedPct": 4.52
               }
             }
           ],
@@ -3231,7 +3232,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 1.45,
-            "avgWatchedPct": 3.1
+            "avgWatchedPct": 3.09
           },
           "posts": [
             {
@@ -3250,7 +3251,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 1.45,
-                "avgWatchedPct": 3.1
+                "avgWatchedPct": 3.09
               }
             }
           ],
@@ -3453,42 +3454,64 @@
           "filePath": "/workspace/miro-19-23-v2/Miro board split screen - Reel 19 High Views - V2 - Night Strategy 1.15x.mp4",
           "durationSec": 39.27,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I've watched accounts pull huge views on Reels while bringing in zero qualified buyers, because reach without buyer intent just fills your page with the wrong people.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-21T21:30:31.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOcnkiBIDy/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-19-v2-night-strategy.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 25,
+            "reach": null,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 3.04,
+            "avgWatchedPct": 7.78
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhOcnkiBIDy",
+              "instagramUrl": "https://www.instagram.com/reel/DhOcnkiBIDy/",
+              "postedAt": "2026-12-21T21:30:31.000Z",
+              "caption": "I've watched accounts pull huge views on Reels while bringing in zero qualified buyers, because reach without buyer intent just fills your page with the wrong people.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 25,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 3.04,
+                "avgWatchedPct": 7.78
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Miro board split screen With Music on Dec 21, 2026 1:24 AM PT. Internal Status = Scheduled on Trial Reels for Dec 21, 2026 1:30 PM PT. Not yet published.",
           "frameIoFolder": "Carina > Miro board split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status = Scheduled on Trial Reels (Dec 21, 2026 1:30 PM PT); not published yet",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null,
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOcnkiBIDy on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T21:30:31.000Z",
+          "views": 25,
+          "saves": 0,
+          "avgWatchTimeSec": 3.04,
           "scheduledAt": null,
           "frameIoScheduled": "Scheduled on Trial Reels, Dec 21, 2026 1:30 PM PT"
         }
       ],
       "variationCount": 4,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 3,
+        "Trial Reels": 1
       }
     },
     {
@@ -3607,42 +3630,64 @@
           "filePath": "/workspace/miro-19-23-v2/Miro board split screen - Reel 20 Awareness - V2 - Night Strategy 1.15x.mp4",
           "durationSec": 62.5,
           "overlayHook": null,
-          "caption": null,
+          "caption": "Most of the time when I look inside an ad account pulling unqualified leads, the targeting isn't broken\u2014the messaging is talking to people who aren't ready to invest yet.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-21T22:03:32.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOgOKEhkix/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-20-v2-night-strategy.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 25,
+            "reach": null,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 2.51,
+            "avgWatchedPct": 4.05
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhOgOKEhkix",
+              "instagramUrl": "https://www.instagram.com/reel/DhOgOKEhkix/",
+              "postedAt": "2026-12-21T22:03:32.000Z",
+              "caption": "Most of the time when I look inside an ad account pulling unqualified leads, the targeting isn't broken\u2014the messaging is talking to people who aren't ready to invest yet.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 25,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 2.51,
+                "avgWatchedPct": 4.05
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Miro board split screen With Music on Dec 21, 2026 1:24 AM PT. Internal Status = Scheduled on Trial Reels for Dec 21, 2026 2:00 PM PT. Not yet published.",
           "frameIoFolder": "Carina > Miro board split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status = Scheduled on Trial Reels (Dec 21, 2026 2:00 PM PT); not published yet",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null,
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOgOKEhkix on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T22:03:32.000Z",
+          "views": 25,
+          "saves": 0,
+          "avgWatchTimeSec": 2.51,
           "scheduledAt": null,
           "frameIoScheduled": "Scheduled on Trial Reels, Dec 21, 2026 2:00 PM PT"
         }
       ],
       "variationCount": 4,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 3,
+        "Trial Reels": 1
       }
     },
     {
@@ -3761,42 +3806,64 @@
           "filePath": "/workspace/miro-19-23-v2/Miro board split screen - Reel 21 Ready to Buy - V2 - Night Strategy 1.15x.mp4",
           "durationSec": 46.97,
           "overlayHook": null,
-          "caption": null,
+          "caption": "When I build an ad strategy for a client, I focus on speaking straight to the small slice of buyers already looking for a solution instead of trying to convince cold traffic.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-21T22:31:09.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOjjeOBcvI/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-21-v2-night-strategy.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 42,
+            "reach": null,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 5.84,
+            "avgWatchedPct": 12.7
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhOjjeOBcvI",
+              "instagramUrl": "https://www.instagram.com/reel/DhOjjeOBcvI/",
+              "postedAt": "2026-12-21T22:31:09.000Z",
+              "caption": "When I build an ad strategy for a client, I focus on speaking straight to the small slice of buyers already looking for a solution instead of trying to convince cold traffic.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 42,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 5.84,
+                "avgWatchedPct": 12.7
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Miro board split screen With Music on Dec 21, 2026 1:24 AM PT. Internal Status = Scheduled on Trial Reels for Dec 21, 2026 2:30 PM PT. Not yet published.",
           "frameIoFolder": "Carina > Miro board split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status = Scheduled on Trial Reels (Dec 21, 2026 2:30 PM PT); not published yet",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null,
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOjjeOBcvI on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T22:31:09.000Z",
+          "views": 42,
+          "saves": 0,
+          "avgWatchTimeSec": 5.84,
           "scheduledAt": null,
           "frameIoScheduled": "Scheduled on Trial Reels, Dec 21, 2026 2:30 PM PT"
         }
       ],
       "variationCount": 4,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 3,
+        "Trial Reels": 1
       }
     },
     {
@@ -3915,42 +3982,64 @@
           "filePath": "/workspace/miro-19-23-v2/Miro board split screen - Reel 22 Ad Copy - V2 - Night Strategy 1.15x.mp4",
           "durationSec": 34.9,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I treat ad copy like a filter first, because calling out the exact person you want to work with does more heavy lifting than any targeting setting in Ads Manager.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-21T23:02:20.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOnHyYSKJB/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-22-v2-night-strategy.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 35,
+            "reach": null,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 2.48,
+            "avgWatchedPct": 7.28
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhOnHyYSKJB",
+              "instagramUrl": "https://www.instagram.com/reel/DhOnHyYSKJB/",
+              "postedAt": "2026-12-21T23:02:20.000Z",
+              "caption": "I treat ad copy like a filter first, because calling out the exact person you want to work with does more heavy lifting than any targeting setting in Ads Manager.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 35,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 2.48,
+                "avgWatchedPct": 7.28
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Miro board split screen With Music on Dec 21, 2026 1:24 AM PT. Internal Status = Scheduled on Trial Reels for Dec 21, 2026 3:00 PM PT. Not yet published.",
           "frameIoFolder": "Carina > Miro board split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status = Scheduled on Trial Reels (Dec 21, 2026 3:00 PM PT); not published yet",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null,
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOnHyYSKJB on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T23:02:20.000Z",
+          "views": 35,
+          "saves": 0,
+          "avgWatchTimeSec": 2.48,
           "scheduledAt": null,
           "frameIoScheduled": "Scheduled on Trial Reels, Dec 21, 2026 3:00 PM PT"
         }
       ],
       "variationCount": 4,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 3,
+        "Trial Reels": 1
       }
     },
     {
@@ -4069,42 +4158,64 @@
           "filePath": "/workspace/miro-19-23-v2/Miro board split screen - Reel 23 One Ad - V2 - Night Strategy 1.15x.mp4",
           "durationSec": 35.57,
           "overlayHook": null,
-          "caption": null,
+          "caption": "High-ticket buyers rarely see one ad and book right away, which is why I pair cold ads with content and retargeting that builds real trust before they ever reach out.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-21T23:30:34.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOqWsJNkkh/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-23-v2-night-strategy.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 52,
+            "reach": null,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 2.88,
+            "avgWatchedPct": 8.23
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhOqWsJNkkh",
+              "instagramUrl": "https://www.instagram.com/reel/DhOqWsJNkkh/",
+              "postedAt": "2026-12-21T23:30:34.000Z",
+              "caption": "High-ticket buyers rarely see one ad and book right away, which is why I pair cold ads with content and retargeting that builds real trust before they ever reach out.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 52,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 2.88,
+                "avgWatchedPct": 8.23
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Miro board split screen With Music on Dec 21, 2026 1:24 AM PT. Internal Status = Scheduled on Trial Reels for Dec 21, 2026 3:30 PM PT. Not yet published.",
           "frameIoFolder": "Carina > Miro board split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status = Scheduled on Trial Reels (Dec 21, 2026 3:30 PM PT); not published yet",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null,
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOqWsJNkkh on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T23:30:34.000Z",
+          "views": 52,
+          "saves": 0,
+          "avgWatchTimeSec": 2.88,
           "scheduledAt": null,
           "frameIoScheduled": "Scheduled on Trial Reels, Dec 21, 2026 3:30 PM PT"
         }
       ],
       "variationCount": 4,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 3,
+        "Trial Reels": 1
       }
     },
     {
@@ -4141,7 +4252,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 1.43,
-            "avgWatchedPct": 4.0
+            "avgWatchedPct": 3.97
           },
           "posts": [
             {
@@ -4160,7 +4271,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 1.43,
-                "avgWatchedPct": 4.0
+                "avgWatchedPct": 3.97
               }
             }
           ],
@@ -4349,7 +4460,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.37,
-            "avgWatchedPct": 8.6
+            "avgWatchedPct": 8.64
           },
           "posts": [
             {
@@ -4368,7 +4479,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.37,
-                "avgWatchedPct": 8.6
+                "avgWatchedPct": 8.64
               }
             }
           ],
@@ -4590,7 +4701,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 1.12,
-            "avgWatchedPct": 2.2
+            "avgWatchedPct": 2.23
           },
           "posts": [
             {
@@ -4609,7 +4720,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 1.12,
-                "avgWatchedPct": 2.2
+                "avgWatchedPct": 2.23
               }
             }
           ],
@@ -4813,14 +4924,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-27-v2.jpg",
           "metrics": {
-            "views": 145,
+            "views": 150,
             "reach": 119,
             "likes": 0,
             "comments": 0,
             "shares": 0,
             "saves": 4,
-            "avgWatchTimeSec": 5.39,
-            "avgWatchedPct": 16.3
+            "avgWatchTimeSec": 5.24,
+            "avgWatchedPct": 15.86
           },
           "posts": [
             {
@@ -4832,14 +4943,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 145,
+                "views": 150,
                 "reach": 119,
                 "likes": 0,
                 "comments": 0,
                 "shares": 0,
                 "saves": 4,
-                "avgWatchTimeSec": 5.39,
-                "avgWatchedPct": 16.3
+                "avgWatchTimeSec": 5.24,
+                "avgWatchedPct": 15.86
               }
             }
           ],
@@ -4848,9 +4959,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-19T17:04:46Z",
-          "views": 145,
+          "views": 150,
           "saves": 4,
-          "avgWatchTimeSec": 5.39
+          "avgWatchTimeSec": 5.24
         },
         {
           "label": "V2 brand",
@@ -5029,14 +5140,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-28-v2.jpg",
           "metrics": {
-            "views": 116,
+            "views": 117,
             "reach": 94,
             "likes": 1,
             "comments": 0,
             "shares": 1,
             "saves": 2,
-            "avgWatchTimeSec": 4.45,
-            "avgWatchedPct": 8.1
+            "avgWatchTimeSec": 4.41,
+            "avgWatchedPct": 8.02
           },
           "posts": [
             {
@@ -5048,14 +5159,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 116,
+                "views": 117,
                 "reach": 94,
                 "likes": 1,
                 "comments": 0,
                 "shares": 1,
                 "saves": 2,
-                "avgWatchTimeSec": 4.45,
-                "avgWatchedPct": 8.1
+                "avgWatchTimeSec": 4.41,
+                "avgWatchedPct": 8.02
               }
             }
           ],
@@ -5064,9 +5175,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T14:01:30Z",
-          "views": 116,
+          "views": 117,
           "saves": 2,
-          "avgWatchTimeSec": 4.45
+          "avgWatchTimeSec": 4.41
         },
         {
           "label": "V2 brand",
@@ -5125,7 +5236,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 3.24,
-            "avgWatchedPct": 5.9
+            "avgWatchedPct": 5.89
           },
           "posts": [
             {
@@ -5144,7 +5255,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 3.24,
-                "avgWatchedPct": 5.9
+                "avgWatchedPct": 5.89
               }
             }
           ],
@@ -5694,14 +5805,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-33-original.jpg",
           "metrics": {
-            "views": 244,
+            "views": 249,
             "reach": 176,
             "likes": 1,
             "comments": 1,
             "shares": 0,
             "saves": 3,
-            "avgWatchTimeSec": 6.97,
-            "avgWatchedPct": 13.7
+            "avgWatchTimeSec": 6.91,
+            "avgWatchedPct": 13.54
           },
           "posts": [
             {
@@ -5713,14 +5824,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 244,
+                "views": 249,
                 "reach": 176,
                 "likes": 1,
                 "comments": 1,
                 "shares": 0,
                 "saves": 3,
-                "avgWatchTimeSec": 6.97,
-                "avgWatchedPct": 13.7
+                "avgWatchTimeSec": 6.91,
+                "avgWatchedPct": 13.54
               }
             }
           ],
@@ -5737,9 +5848,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-16T22:25:28Z",
-          "views": 244,
+          "views": 249,
           "saves": 3,
-          "avgWatchTimeSec": 6.97
+          "avgWatchTimeSec": 6.91
         },
         {
           "label": "V2",
@@ -5982,7 +6093,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 11.87,
-            "avgWatchedPct": 36.0
+            "avgWatchedPct": 35.98
           },
           "posts": [
             {
@@ -6001,7 +6112,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 11.87,
-                "avgWatchedPct": 36.0
+                "avgWatchedPct": 35.98
               }
             }
           ],
@@ -6231,7 +6342,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 4.4,
-            "avgWatchedPct": 7.6
+            "avgWatchedPct": 7.58
           },
           "posts": [
             {
@@ -6250,7 +6361,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 4.4,
-                "avgWatchedPct": 7.6
+                "avgWatchedPct": 7.58
               }
             }
           ],
@@ -6447,7 +6558,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 5.04,
-            "avgWatchedPct": 13.6
+            "avgWatchedPct": 13.62
           },
           "posts": [
             {
@@ -6466,7 +6577,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 5.04,
-                "avgWatchedPct": 13.6
+                "avgWatchedPct": 13.62
               }
             }
           ],
@@ -6663,7 +6774,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.89,
-            "avgWatchedPct": 6.7
+            "avgWatchedPct": 6.71
           },
           "posts": [
             {
@@ -6682,7 +6793,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.89,
-                "avgWatchedPct": 6.7
+                "avgWatchedPct": 6.71
               }
             }
           ],
@@ -7004,14 +7115,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-40-original.jpg",
           "metrics": {
-            "views": 136,
+            "views": 270,
             "reach": 122,
-            "likes": 3,
+            "likes": 9,
             "comments": 0,
             "shares": 0,
-            "saves": 2,
-            "avgWatchTimeSec": 5.65,
-            "avgWatchedPct": 17.1
+            "saves": 3,
+            "avgWatchTimeSec": 6.54,
+            "avgWatchedPct": 19.83
           },
           "posts": [
             {
@@ -7023,14 +7134,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 136,
+                "views": 270,
                 "reach": 122,
-                "likes": 3,
+                "likes": 9,
                 "comments": 0,
                 "shares": 0,
-                "saves": 2,
-                "avgWatchTimeSec": 5.65,
-                "avgWatchedPct": 17.1
+                "saves": 3,
+                "avgWatchTimeSec": 6.54,
+                "avgWatchedPct": 19.83
               }
             }
           ],
@@ -7039,9 +7150,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-19T22:50:28Z",
-          "views": 136,
-          "saves": 2,
-          "avgWatchTimeSec": 5.65
+          "views": 270,
+          "saves": 3,
+          "avgWatchTimeSec": 6.54
         },
         {
           "label": "V2",
@@ -7132,7 +7243,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.16,
-            "avgWatchedPct": 12.6
+            "avgWatchedPct": 12.62
           },
           "posts": [
             {
@@ -7151,7 +7262,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.16,
-                "avgWatchedPct": 12.6
+                "avgWatchedPct": 12.62
               }
             }
           ],
@@ -7241,7 +7352,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 1.12,
-            "avgWatchedPct": 3.5
+            "avgWatchedPct": 3.49
           },
           "posts": [
             {
@@ -7260,7 +7371,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 1.12,
-                "avgWatchedPct": 3.5
+                "avgWatchedPct": 3.49
               }
             }
           ],
@@ -7329,7 +7440,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 4.86,
-            "avgWatchedPct": 14.7
+            "avgWatchedPct": 14.72
           },
           "posts": [
             {
@@ -7348,7 +7459,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 4.86,
-                "avgWatchedPct": 14.7
+                "avgWatchedPct": 14.72
               }
             }
           ],
@@ -7418,7 +7529,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 2.24,
-            "avgWatchedPct": 6.8
+            "avgWatchedPct": 6.79
           },
           "posts": [
             {
@@ -7437,7 +7548,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 2.24,
-                "avgWatchedPct": 6.8
+                "avgWatchedPct": 6.79
               }
             }
           ],
@@ -7527,7 +7638,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 2.67,
-            "avgWatchedPct": 3.9
+            "avgWatchedPct": 3.93
           },
           "posts": [
             {
@@ -7546,7 +7657,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 2.67,
-                "avgWatchedPct": 3.9
+                "avgWatchedPct": 3.93
               }
             }
           ],
@@ -7609,13 +7720,13 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-42-v3-b-roll.jpg",
           "metrics": {
-            "views": 74,
+            "views": 78,
             "reach": 6,
             "likes": 0,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 2.21,
+            "avgWatchTimeSec": 2.17,
             "avgWatchedPct": 3.2
           },
           "posts": [
@@ -7628,13 +7739,13 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 74,
+                "views": 78,
                 "reach": 6,
                 "likes": 0,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 2.21,
+                "avgWatchTimeSec": 2.17,
                 "avgWatchedPct": 3.2
               }
             }
@@ -7644,9 +7755,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T21:30:57Z",
-          "views": 74,
+          "views": 78,
           "saves": 0,
-          "avgWatchTimeSec": 2.21
+          "avgWatchTimeSec": 2.17
         },
         {
           "label": "V4 (B-roll)",
@@ -7751,14 +7862,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-43-v2.jpg",
           "metrics": {
-            "views": 42,
+            "views": 47,
             "reach": null,
             "likes": 0,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 2.35,
-            "avgWatchedPct": 3.6
+            "avgWatchTimeSec": 2.37,
+            "avgWatchedPct": 3.59
           },
           "posts": [
             {
@@ -7770,14 +7881,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 42,
+                "views": 47,
                 "reach": null,
                 "likes": 0,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 2.35,
-                "avgWatchedPct": 3.6
+                "avgWatchTimeSec": 2.37,
+                "avgWatchedPct": 3.59
               }
             }
           ],
@@ -7793,9 +7904,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ Dec 21, 2026); previously unmatched post attached from Dec 20 audio/frame match",
           "postingDate": "2026-12-20T23:30:54Z",
-          "views": 42,
+          "views": 47,
           "saves": 0,
-          "avgWatchTimeSec": 2.35
+          "avgWatchTimeSec": 2.37
         },
         {
           "label": "V3 (B-roll)",
@@ -7846,14 +7957,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-43-v4-b-roll.jpg",
           "metrics": {
-            "views": 110,
+            "views": 112,
             "reach": 4,
             "likes": 0,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.73,
-            "avgWatchedPct": 8.7
+            "avgWatchTimeSec": 5.69,
+            "avgWatchedPct": 8.62
           },
           "posts": [
             {
@@ -7865,14 +7976,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 110,
+                "views": 112,
                 "reach": 4,
                 "likes": 0,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.73,
-                "avgWatchedPct": 8.7
+                "avgWatchTimeSec": 5.69,
+                "avgWatchedPct": 8.62
               }
             }
           ],
@@ -7880,9 +7991,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T22:02:18Z",
-          "views": 110,
+          "views": 112,
           "saves": 0,
-          "avgWatchTimeSec": 5.73
+          "avgWatchTimeSec": 5.69
         },
         {
           "label": "V5 Final Copy",
@@ -7901,14 +8012,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-43-v5-final-copy.jpg",
           "metrics": {
-            "views": 254,
+            "views": 266,
             "reach": 168,
-            "likes": 11,
+            "likes": 12,
             "comments": 2,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.82,
-            "avgWatchedPct": 10.2
+            "avgWatchTimeSec": 6.03,
+            "avgWatchedPct": 10.58
           },
           "posts": [
             {
@@ -7920,14 +8031,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 254,
+                "views": 266,
                 "reach": 168,
-                "likes": 11,
+                "likes": 12,
                 "comments": 2,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.82,
-                "avgWatchedPct": 10.2
+                "avgWatchTimeSec": 6.03,
+                "avgWatchedPct": 10.58
               }
             }
           ],
@@ -7935,9 +8046,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-19T19:04:15Z",
-          "views": 254,
+          "views": 266,
           "saves": 0,
-          "avgWatchTimeSec": 5.82
+          "avgWatchTimeSec": 6.03
         }
       ],
       "sourceClipName": "IMG_9066",
@@ -8009,14 +8120,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-44-v2.jpg",
           "metrics": {
-            "views": 63,
+            "views": 64,
             "reach": 0,
             "likes": 0,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 4.05,
-            "avgWatchedPct": 4.8
+            "avgWatchTimeSec": 4.29,
+            "avgWatchedPct": 5.1
           },
           "posts": [
             {
@@ -8028,14 +8139,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 63,
+                "views": 64,
                 "reach": 0,
                 "likes": 0,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 4.05,
-                "avgWatchedPct": 4.8
+                "avgWatchTimeSec": 4.29,
+                "avgWatchedPct": 5.1
               }
             }
           ],
@@ -8043,9 +8154,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T23:02:54Z",
-          "views": 63,
+          "views": 64,
           "saves": 0,
-          "avgWatchTimeSec": 4.05
+          "avgWatchTimeSec": 4.29
         },
         {
           "label": "V3 (B-roll)",
@@ -8130,14 +8241,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-44-v5-final-copy.jpg",
           "metrics": {
-            "views": 240,
+            "views": 271,
             "reach": 163,
-            "likes": 7,
+            "likes": 8,
             "comments": 1,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 6.34,
-            "avgWatchedPct": 8.7
+            "avgWatchTimeSec": 7.79,
+            "avgWatchedPct": 10.67
           },
           "posts": [
             {
@@ -8149,14 +8260,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 240,
+                "views": 271,
                 "reach": 163,
-                "likes": 7,
+                "likes": 8,
                 "comments": 1,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 6.34,
-                "avgWatchedPct": 8.7
+                "avgWatchTimeSec": 7.79,
+                "avgWatchedPct": 10.67
               }
             }
           ],
@@ -8164,9 +8275,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-19T22:03:33Z",
-          "views": 240,
+          "views": 271,
           "saves": 0,
-          "avgWatchTimeSec": 6.34
+          "avgWatchTimeSec": 7.79
         }
       ],
       "sourceClipName": "M.MOV",
@@ -8337,14 +8448,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-45-v5-final-copy.jpg",
           "metrics": {
-            "views": 135,
+            "views": 196,
             "reach": 22,
-            "likes": 3,
+            "likes": 6,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.35,
-            "avgWatchedPct": 7.4
+            "avgWatchTimeSec": 5.04,
+            "avgWatchedPct": 7.0
           },
           "posts": [
             {
@@ -8356,14 +8467,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 135,
+                "views": 196,
                 "reach": 22,
-                "likes": 3,
+                "likes": 6,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.35,
-                "avgWatchedPct": 7.4
+                "avgWatchTimeSec": 5.04,
+                "avgWatchedPct": 7.0
               }
             }
           ],
@@ -8371,9 +8482,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T20:03:24Z",
-          "views": 135,
+          "views": 196,
           "saves": 0,
-          "avgWatchTimeSec": 5.35
+          "avgWatchTimeSec": 5.04
         },
         {
           "label": "V5 Sit-Down Walk Value (earlier cut)",
@@ -8452,7 +8563,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.39,
-            "avgWatchedPct": 7.8
+            "avgWatchedPct": 7.84
           },
           "posts": [
             {
@@ -8471,7 +8582,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.39,
-                "avgWatchedPct": 7.8
+                "avgWatchedPct": 7.84
               }
             }
           ],
@@ -8499,14 +8610,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-46-v2.jpg",
           "metrics": {
-            "views": 114,
+            "views": 115,
             "reach": 1,
             "likes": 0,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.53,
-            "avgWatchedPct": 9.9
+            "avgWatchTimeSec": 5.83,
+            "avgWatchedPct": 10.42
           },
           "posts": [
             {
@@ -8518,14 +8629,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 114,
+                "views": 115,
                 "reach": 1,
                 "likes": 0,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.53,
-                "avgWatchedPct": 9.9
+                "avgWatchTimeSec": 5.83,
+                "avgWatchedPct": 10.42
               }
             }
           ],
@@ -8533,9 +8644,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T22:31:17Z",
-          "views": 114,
+          "views": 115,
           "saves": 0,
-          "avgWatchTimeSec": 5.53
+          "avgWatchTimeSec": 5.83
         },
         {
           "label": "V3 (B-roll)",
@@ -8646,7 +8757,7 @@
             "shares": 1,
             "saves": 1,
             "avgWatchTimeSec": 3.6,
-            "avgWatchedPct": 4.2
+            "avgWatchedPct": 4.19
           },
           "posts": [
             {
@@ -8665,7 +8776,7 @@
                 "shares": 1,
                 "saves": 1,
                 "avgWatchTimeSec": 3.6,
-                "avgWatchedPct": 4.2
+                "avgWatchedPct": 4.19
               }
             }
           ],
@@ -8819,7 +8930,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.85,
-            "avgWatchedPct": 4.1
+            "avgWatchedPct": 4.12
           },
           "posts": [
             {
@@ -8838,7 +8949,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.85,
-                "avgWatchedPct": 4.1
+                "avgWatchedPct": 4.12
               }
             }
           ],
@@ -8899,14 +9010,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-48-v3-b-roll.jpg",
           "metrics": {
-            "views": 120,
+            "views": 126,
             "reach": 12,
             "likes": 1,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 10.52,
-            "avgWatchedPct": 15.2
+            "avgWatchTimeSec": 10.12,
+            "avgWatchedPct": 14.67
           },
           "posts": [
             {
@@ -8918,14 +9029,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 120,
+                "views": 126,
                 "reach": 12,
                 "likes": 1,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 10.52,
-                "avgWatchedPct": 15.2
+                "avgWatchTimeSec": 10.12,
+                "avgWatchedPct": 14.67
               }
             }
           ],
@@ -8933,9 +9044,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T19:03:45Z",
-          "views": 120,
+          "views": 126,
           "saves": 0,
-          "avgWatchTimeSec": 10.52
+          "avgWatchTimeSec": 10.12
         },
         {
           "label": "V4 (B-roll)",
@@ -8960,7 +9071,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.05,
-            "avgWatchedPct": 4.4
+            "avgWatchedPct": 4.42
           },
           "posts": [
             {
@@ -8979,7 +9090,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.05,
-                "avgWatchedPct": 4.4
+                "avgWatchedPct": 4.42
               }
             }
           ],
@@ -9034,7 +9145,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.64,
-            "avgWatchedPct": 8.5
+            "avgWatchedPct": 8.47
           },
           "posts": [
             {
@@ -9053,7 +9164,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.64,
-                "avgWatchedPct": 8.5
+                "avgWatchedPct": 8.47
               }
             }
           ],
@@ -9181,14 +9292,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-49-v3-final-copy.jpg",
           "metrics": {
-            "views": 260,
+            "views": 284,
             "reach": 139,
             "likes": 7,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 4.92,
-            "avgWatchedPct": 12.9
+            "avgWatchTimeSec": 4.89,
+            "avgWatchedPct": 12.87
           },
           "posts": [
             {
@@ -9200,14 +9311,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 260,
+                "views": 284,
                 "reach": 139,
                 "likes": 7,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 4.92,
-                "avgWatchedPct": 12.9
+                "avgWatchTimeSec": 4.89,
+                "avgWatchedPct": 12.87
               }
             }
           ],
@@ -9215,9 +9326,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-20T19:03:43Z",
-          "views": 260,
+          "views": 284,
           "saves": 0,
-          "avgWatchTimeSec": 4.92
+          "avgWatchTimeSec": 4.89
         }
       ],
       "sourceClipName": "DJI 0049",
@@ -9263,7 +9374,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.09,
-            "avgWatchedPct": 8.1
+            "avgWatchedPct": 8.14
           },
           "posts": [
             {
@@ -9282,7 +9393,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.09,
-                "avgWatchedPct": 8.1
+                "avgWatchedPct": 8.14
               }
             }
           ],
@@ -9406,7 +9517,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 2.96,
-            "avgWatchedPct": 3.6
+            "avgWatchedPct": 3.57
           },
           "posts": [
             {
@@ -9425,7 +9536,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 2.96,
-                "avgWatchedPct": 3.6
+                "avgWatchedPct": 3.57
               }
             }
           ],
@@ -9493,7 +9604,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 4.44,
-            "avgWatchedPct": 5.3
+            "avgWatchedPct": 5.34
           },
           "posts": [
             {
@@ -9512,7 +9623,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 4.44,
-                "avgWatchedPct": 5.3
+                "avgWatchedPct": 5.34
               }
             }
           ],
@@ -9547,7 +9658,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.79,
-            "avgWatchedPct": 3.4
+            "avgWatchedPct": 3.36
           },
           "posts": [
             {
@@ -9566,7 +9677,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.79,
-                "avgWatchedPct": 3.4
+                "avgWatchedPct": 3.36
               }
             }
           ],
@@ -9621,7 +9732,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.23,
-            "avgWatchedPct": 4.3
+            "avgWatchedPct": 4.29
           },
           "posts": [
             {
@@ -9640,7 +9751,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.23,
-                "avgWatchedPct": 4.3
+                "avgWatchedPct": 4.29
               }
             }
           ],
@@ -9727,7 +9838,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.01,
-            "avgWatchedPct": 14.3
+            "avgWatchedPct": 14.33
           },
           "posts": [
             {
@@ -9746,7 +9857,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.01,
-                "avgWatchedPct": 14.3
+                "avgWatchedPct": 14.33
               }
             }
           ],
@@ -9910,14 +10021,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-26-with-music.jpg",
           "metrics": {
-            "views": 203,
+            "views": 220,
             "reach": 130,
             "likes": 2,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 4.55,
-            "avgWatchedPct": 13.8
+            "avgWatchTimeSec": 4.64,
+            "avgWatchedPct": 14.05
           },
           "posts": [
             {
@@ -9929,14 +10040,14 @@
                 "Main Grid"
               ],
               "metrics": {
-                "views": 203,
+                "views": 220,
                 "reach": 130,
                 "likes": 2,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 4.55,
-                "avgWatchedPct": 13.8
+                "avgWatchTimeSec": 4.64,
+                "avgWatchedPct": 14.05
               }
             }
           ],
@@ -9944,9 +10055,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-19T21:25:19Z",
-          "views": 203,
+          "views": 220,
           "saves": 0,
-          "avgWatchTimeSec": 4.55
+          "avgWatchTimeSec": 4.64
         },
         {
           "label": "Voice Only",
@@ -10129,7 +10240,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 6.33,
-            "avgWatchedPct": 16.2
+            "avgWatchedPct": 16.22
           },
           "posts": [
             {
@@ -10148,7 +10259,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 6.33,
-                "avgWatchedPct": 16.2
+                "avgWatchedPct": 16.22
               }
             }
           ],
@@ -10235,7 +10346,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.73,
-            "avgWatchedPct": 13.8
+            "avgWatchedPct": 13.82
           },
           "posts": [
             {
@@ -10254,7 +10365,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.73,
-                "avgWatchedPct": 13.8
+                "avgWatchedPct": 13.82
               }
             }
           ],
@@ -10425,7 +10536,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.76,
-            "avgWatchedPct": 14.9
+            "avgWatchedPct": 14.88
           },
           "posts": [
             {
@@ -10444,7 +10555,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.76,
-                "avgWatchedPct": 14.9
+                "avgWatchedPct": 14.88
               }
             }
           ],
@@ -13063,41 +13174,63 @@
           "filePath": "/workspace/fathom-v2-115x/Live call (Fathom) 36 - V2 - 11 Night Strategy MUSIC - 1.15x.mp4",
           "durationSec": 48.38,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I don't use AI setters, because this kind of funnel is built on a personal brand and I've never seen an AI hold a conversation the way a real person can.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-21T19:31:31.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOO9F4Bw-Q/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-36-v2-night-strategy.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 106,
+            "reach": null,
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 5.17,
+            "avgWatchedPct": 10.78
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhOO9F4Bw-Q",
+              "instagramUrl": "https://www.instagram.com/reel/DhOO9F4Bw-Q/",
+              "postedAt": "2026-12-21T19:31:31.000Z",
+              "caption": "I don't use AI setters, because this kind of funnel is built on a personal brand and I've never seen an AI hold a conversation the way a real person can.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 106,
+                "reach": null,
+                "likes": 1,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 5.17,
+                "avgWatchedPct": 10.78
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "V2 uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 12:43 AM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Live call (Fathom) > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank or not a published status (read Dec 21, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOO9F4Bw-Q on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T19:31:31.000Z",
+          "views": 106,
+          "saves": 0,
+          "avgWatchTimeSec": 5.17
         }
       ],
       "frameIoFolder": "Carina > Live call (Fathom)",
       "variationCount": 4,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 3,
+        "Trial Reels": 1
       }
     },
     {
@@ -13222,41 +13355,63 @@
           "filePath": "/workspace/fathom-v2-115x/Live call (Fathom) 37 - V2 - 11 Night Strategy MUSIC - 1.15x.mp4",
           "durationSec": 18.64,
           "overlayHook": null,
-          "caption": null,
+          "caption": "In retargeting I always build different test groups and keep refreshing creatives, because I don't want the same ad following people around until it goes stale.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-21T19:03:16.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOLxEthioZ/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-37-v2-night-strategy.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 74,
+            "reach": null,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 3.91,
+            "avgWatchedPct": 21.72
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhOLxEthioZ",
+              "instagramUrl": "https://www.instagram.com/reel/DhOLxEthioZ/",
+              "postedAt": "2026-12-21T19:03:16.000Z",
+              "caption": "In retargeting I always build different test groups and keep refreshing creatives, because I don't want the same ad following people around until it goes stale.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 74,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 3.91,
+                "avgWatchedPct": 21.72
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "V2 uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 12:43 AM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Live call (Fathom) > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank or not a published status (read Dec 21, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOLxEthioZ on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T19:03:16.000Z",
+          "views": 74,
+          "saves": 0,
+          "avgWatchTimeSec": 3.91
         }
       ],
       "frameIoFolder": "Carina > Live call (Fathom)",
       "variationCount": 4,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 3,
+        "Trial Reels": 1
       }
     },
     {
@@ -13381,41 +13536,63 @@
           "filePath": "/workspace/fathom-v2-115x/Live call (Fathom) 38 - V2 - 11 Night Strategy MUSIC - 1.15x.mp4",
           "durationSec": 20.62,
           "overlayHook": null,
-          "caption": null,
+          "caption": "When a client asks about running two offers on one profile, I tell them to maximize what's working now, because mixing two audiences on one page can push buyers away.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-21T20:02:40.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOSj6UNz41/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-38-v2-night-strategy.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 32,
+            "reach": null,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 2.63,
+            "avgWatchedPct": 13.14
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhOSj6UNz41",
+              "instagramUrl": "https://www.instagram.com/reel/DhOSj6UNz41/",
+              "postedAt": "2026-12-21T20:02:40.000Z",
+              "caption": "When a client asks about running two offers on one profile, I tell them to maximize what's working now, because mixing two audiences on one page can push buyers away.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 32,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 2.63,
+                "avgWatchedPct": 13.14
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "V2 uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 12:43 AM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Live call (Fathom) > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank or not a published status (read Dec 21, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOSj6UNz41 on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T20:02:40.000Z",
+          "views": 32,
+          "saves": 0,
+          "avgWatchTimeSec": 2.63
         }
       ],
       "frameIoFolder": "Carina > Live call (Fathom)",
       "variationCount": 4,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 3,
+        "Trial Reels": 1
       }
     },
     {
@@ -13540,41 +13717,63 @@
           "filePath": "/workspace/fathom-v2-115x/Live call (Fathom) 39 - V2 - 11 Night Strategy MUSIC - 1.15x.mp4",
           "durationSec": 21.91,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I keep talking about the same things over and over, because repetition is how your audience starts to see you as the go-to for what you do.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-21T20:30:34.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOVwXdAgUD/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-39-v2-night-strategy.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 40,
+            "reach": null,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 2.59,
+            "avgWatchedPct": 12.32
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhOVwXdAgUD",
+              "instagramUrl": "https://www.instagram.com/reel/DhOVwXdAgUD/",
+              "postedAt": "2026-12-21T20:30:34.000Z",
+              "caption": "I keep talking about the same things over and over, because repetition is how your audience starts to see you as the go-to for what you do.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 40,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 2.59,
+                "avgWatchedPct": 12.32
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "V2 uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 12:43 AM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Live call (Fathom) > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank or not a published status (read Dec 21, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOVwXdAgUD on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T20:30:34.000Z",
+          "views": 40,
+          "saves": 0,
+          "avgWatchTimeSec": 2.59
         }
       ],
       "frameIoFolder": "Carina > Live call (Fathom)",
       "variationCount": 4,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 3,
+        "Trial Reels": 1
       }
     },
     {
@@ -13699,7 +13898,84 @@
           "filePath": "/workspace/fathom-v2-115x/Live call (Fathom) 40 - V2 - 11 Night Strategy MUSIC - 1.15x.mp4",
           "durationSec": 43.38,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I never push a DM lead onto a call, because when you lead with value the conversation gets there naturally.",
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Trial Reel"
+          ],
+          "postedAt": "2026-12-21T21:02:20.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhOZYzXBVta/",
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-40-v2-night-strategy.jpg",
+          "metrics": {
+            "views": 117,
+            "reach": null,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 6.38,
+            "avgWatchedPct": 14.84
+          },
+          "posts": [
+            {
+              "shortcode": "DhOZYzXBVta",
+              "instagramUrl": "https://www.instagram.com/reel/DhOZYzXBVta/",
+              "postedAt": "2026-12-21T21:02:20.000Z",
+              "caption": "I never push a DM lead onto a call, because when you lead with value the conversation gets there naturally.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 117,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 6.38,
+                "avgWatchedPct": 14.84
+              }
+            }
+          ],
+          "vidiqUnpublished": [],
+          "notes": "V2 uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 12:43 AM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhOZYzXBVta on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
+          "postingDate": "2026-12-21T21:02:20.000Z",
+          "views": 117,
+          "saves": 0,
+          "avgWatchTimeSec": 6.38
+        }
+      ],
+      "frameIoFolder": "Carina > Live call (Fathom)",
+      "variationCount": 4,
+      "postedVariationCount": 1,
+      "postingStatusCounts": {
+        "Not Posted": 3,
+        "Trial Reels": 1
+      }
+    },
+    {
+      "id": "Fathom 41",
+      "reelNumber": 41,
+      "title": "Fathom 41 - Your reels can't give buyers 7 hours",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-backlog/renders/Live call (Fathom) 41 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+      "coreIdea": "Your reels can't give buyers 7 hours",
+      "defaultCaption": "Buyers need hours with you before they buy, and reels alone can't give them that.",
+      "thumbnailFile": "thumbs/fathom-41-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 41 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "filePath": "/workspace/fathom-backlog/renders/Live call (Fathom) 41 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "durationSec": 53.23,
+          "overlayHook": "Your reels can't give buyers 7 hours",
+          "caption": "Buyers need hours with you before they buy, and reels alone can't give them that.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
             "Queue"
@@ -13707,7 +13983,7 @@
           "postedAt": null,
           "instagramUrl": null,
           "frameIoUrl": null,
-          "thumbnailFile": "thumbs/fathom-40-v2-night-strategy.jpg",
+          "thumbnailFile": "thumbs/fathom-41-v1.jpg",
           "metrics": {
             "views": null,
             "likes": null,
@@ -13719,21 +13995,2072 @@
           },
           "posts": [],
           "vidiqUnpublished": [],
-          "notes": "V2 uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 12:43 AM PT. Internal Status blank.",
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 4:36 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Live call (Fathom) > With Music",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank or not a published status (read Dec 21, 2026 morning)",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
           "postingDate": null,
           "views": null,
           "saves": null,
           "avgWatchTimeSec": null
         }
       ],
-      "frameIoFolder": "Carina > Live call (Fathom)",
-      "variationCount": 4,
+      "variationCount": 1,
       "postedVariationCount": 0,
       "postingStatusCounts": {
-        "Not Posted": 4
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 42",
+      "reelNumber": 42,
+      "title": "Fathom 42 - Stop posting the same type of content",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-backlog/renders/Live call (Fathom) 42 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+      "coreIdea": "Stop posting the same type of content",
+      "defaultCaption": "When someone clicks your page, every post should feel different from the last.",
+      "thumbnailFile": "thumbs/fathom-42-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 42 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "filePath": "/workspace/fathom-backlog/renders/Live call (Fathom) 42 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "durationSec": 35.27,
+          "overlayHook": "Stop posting the same type of content",
+          "caption": "When someone clicks your page, every post should feel different from the last.",
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-42-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 4:36 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 43",
+      "reelNumber": 43,
+      "title": "Fathom 43 - Let your past clients do the selling",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-backlog/renders/Live call (Fathom) 43 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+      "coreIdea": "Let your past clients do the selling",
+      "defaultCaption": "Pick one buyer and keep showing the different people you've helped get the same result.",
+      "thumbnailFile": "thumbs/fathom-43-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 43 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "filePath": "/workspace/fathom-backlog/renders/Live call (Fathom) 43 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "durationSec": 45.7,
+          "overlayHook": "Let your past clients do the selling",
+          "caption": "Pick one buyer and keep showing the different people you've helped get the same result.",
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-43-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 4:36 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 44",
+      "reelNumber": 44,
+      "title": "Fathom 44 - Your content is your office",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-backlog/renders/Live call (Fathom) 44 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+      "coreIdea": "Your content is your office",
+      "defaultCaption": "If you say you're the best at what you do, your content has to look like it.",
+      "thumbnailFile": "thumbs/fathom-44-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 44 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "filePath": "/workspace/fathom-backlog/renders/Live call (Fathom) 44 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "durationSec": 44.87,
+          "overlayHook": "Your content is your office",
+          "caption": "If you say you're the best at what you do, your content has to look like it.",
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-44-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 4:36 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 45",
+      "reelNumber": 45,
+      "title": "Fathom 45 - Turn your client calls into content",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-backlog/renders/Live call (Fathom) 45 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+      "coreIdea": "Turn your client calls into content",
+      "defaultCaption": "Your best teaching is already happening on your calls, so clip it.",
+      "thumbnailFile": "thumbs/fathom-45-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 45 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "filePath": "/workspace/fathom-backlog/renders/Live call (Fathom) 45 - V1 - 11 Night Strategy MUSIC - 1.15x.mp4",
+          "durationSec": 54.61,
+          "overlayHook": "Turn your client calls into content",
+          "caption": "Your best teaching is already happening on your calls, so clip it.",
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-45-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 4:36 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 46",
+      "reelNumber": 46,
+      "title": "Fathom 46 - Stop Fighting Instagram Restrictions",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 46 - V1 - Stop Fighting Instagram Restrictions.mp4",
+      "coreIdea": "Stop Fighting Instagram Restrictions",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-46-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 46 - V1 - Stop Fighting Instagram Restrictions.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 46 - V1 - Stop Fighting Instagram Restrictions.mp4",
+          "durationSec": 35.53,
+          "overlayHook": "Stop Fighting Instagram Restrictions",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-46-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 47",
+      "reelNumber": 47,
+      "title": "Fathom 47 - Build Credibility Before Your Launch",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 47 - V1 - Build Credibility Before Your Launch.mp4",
+      "coreIdea": "Build Credibility Before Your Launch",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-47-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 47 - V1 - Build Credibility Before Your Launch.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 47 - V1 - Build Credibility Before Your Launch.mp4",
+          "durationSec": 27.67,
+          "overlayHook": "Build Credibility Before Your Launch",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-47-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 48",
+      "reelNumber": 48,
+      "title": "Fathom 48 - People Look For Credibility In Reels",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 48 - V1 - People Look For Credibility In Reels.mp4",
+      "coreIdea": "People Look For Credibility In Reels",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-48-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 48 - V1 - People Look For Credibility In Reels.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 48 - V1 - People Look For Credibility In Reels.mp4",
+          "durationSec": 26.87,
+          "overlayHook": "People Look For Credibility In Reels",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-48-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 49",
+      "reelNumber": 49,
+      "title": "Fathom 49 - Posting Day Matters Less Than Retargeting",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 49 - V1 - Posting Day Matters Less Than Retargeting.mp4",
+      "coreIdea": "Posting Day Matters Less Than Retargeting",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-49-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 49 - V1 - Posting Day Matters Less Than Retargeting.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 49 - V1 - Posting Day Matters Less Than Retargeting.mp4",
+          "durationSec": 55.53,
+          "overlayHook": "Posting Day Matters Less Than Retargeting",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-49-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 50",
+      "reelNumber": 50,
+      "title": "Fathom 50 - Test It As A Trial Reel First",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 50 - V1 - Test It As A Trial Reel First.mp4",
+      "coreIdea": "Test It As A Trial Reel First",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-50-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 50 - V1 - Test It As A Trial Reel First.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 50 - V1 - Test It As A Trial Reel First.mp4",
+          "durationSec": 61.3,
+          "overlayHook": "Test It As A Trial Reel First",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-50-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 51",
+      "reelNumber": 51,
+      "title": "Fathom 51 - Low Views Dont Mean A Bad Reel",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 51 - V1 - Low Views Dont Mean A Bad Reel.mp4",
+      "coreIdea": "Low Views Dont Mean A Bad Reel",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-51-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 51 - V1 - Low Views Dont Mean A Bad Reel.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 51 - V1 - Low Views Dont Mean A Bad Reel.mp4",
+          "durationSec": 37.23,
+          "overlayHook": "Low Views Dont Mean A Bad Reel",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-51-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 52",
+      "reelNumber": 52,
+      "title": "Fathom 52 - Cheap Profile Visits Dont Mean Good Ads",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 52 - V1 - Cheap Profile Visits Dont Mean Good Ads.mp4",
+      "coreIdea": "Cheap Profile Visits Dont Mean Good Ads",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-52-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 52 - V1 - Cheap Profile Visits Dont Mean Good Ads.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 52 - V1 - Cheap Profile Visits Dont Mean Good Ads.mp4",
+          "durationSec": 32.13,
+          "overlayHook": "Cheap Profile Visits Dont Mean Good Ads",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-52-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 53",
+      "reelNumber": 53,
+      "title": "Fathom 53 - Instagram Gets Attention YouTube Converts It",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 53 - V1 - Instagram Gets Attention YouTube Converts It.mp4",
+      "coreIdea": "Instagram Gets Attention YouTube Converts It",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-53-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 53 - V1 - Instagram Gets Attention YouTube Converts It.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 53 - V1 - Instagram Gets Attention YouTube Converts It.mp4",
+          "durationSec": 27.27,
+          "overlayHook": "Instagram Gets Attention YouTube Converts It",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-53-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 54",
+      "reelNumber": 54,
+      "title": "Fathom 54 - Follower Ads Alone Dont Work Anymore",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 54 - V1 - Follower Ads Alone Dont Work Anymore.mp4",
+      "coreIdea": "Follower Ads Alone Dont Work Anymore",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-54-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 54 - V1 - Follower Ads Alone Dont Work Anymore.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 54 - V1 - Follower Ads Alone Dont Work Anymore.mp4",
+          "durationSec": 26.97,
+          "overlayHook": "Follower Ads Alone Dont Work Anymore",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-54-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 55",
+      "reelNumber": 55,
+      "title": "Fathom 55 - Show Up When The Launch Hiccups",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 55 - V1 - Show Up When The Launch Hiccups.mp4",
+      "coreIdea": "Show Up When The Launch Hiccups",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-55-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 55 - V1 - Show Up When The Launch Hiccups.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 55 - V1 - Show Up When The Launch Hiccups.mp4",
+          "durationSec": 33.83,
+          "overlayHook": "Show Up When The Launch Hiccups",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-55-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 56",
+      "reelNumber": 56,
+      "title": "Fathom 56 - Nurture People Before The VSL",
+      "format": "Fathom",
+      "sourceFile": "/workspace/fathom-batch2-renders/Live call (Fathom) 56 - V1 - Nurture People Before The VSL.mp4",
+      "coreIdea": "Nurture People Before The VSL",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-56-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Live call (Fathom) 56 - V1 - Nurture People Before The VSL.mp4",
+          "filePath": "/workspace/fathom-batch2-renders/Live call (Fathom) 56 - V1 - Nurture People Before The VSL.mp4",
+          "durationSec": 39.91,
+          "overlayHook": "Nurture People Before The VSL",
+          "caption": null,
+          "musicTrack": null,
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-56-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Live call (Fathom) With Music on Dec 21, 2026 around 7:58 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 6 v2",
+      "reelNumber": 6,
+      "title": "Fathom 6 v2 - Patrick 200M Founder - Night Strategy",
+      "format": "Fathom",
+      "sourceFile": "/workspace/patrick-fathom-clips/final/Fathom 6 v2 - Patrick 200M Founder - Night Strategy.mp4",
+      "coreIdea": "Patrick 200M Founder - Night Strategy",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-6-v2-patrick.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Fathom 6 v2 - Patrick 200M Founder - Night Strategy.mp4",
+          "filePath": "/workspace/patrick-fathom-clips/final/Fathom 6 v2 - Patrick 200M Founder - Night Strategy.mp4",
+          "durationSec": 22.16,
+          "overlayHook": "Patrick 200M Founder - Night Strategy",
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-6-v2-patrick.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Patrick clip uploaded to Frame.io Carina > Live call (Fathom) > With Music on Dec 21, 2026 3:49 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 7",
+      "reelNumber": 7,
+      "title": "Fathom 7 - Patrick 200M Founder - Proof on Wrong Page",
+      "format": "Fathom",
+      "sourceFile": "/workspace/patrick-fathom-clips/final/Fathom 7 - Patrick 200M Founder - Proof on Wrong Page.mp4",
+      "coreIdea": "Patrick 200M Founder - Proof on Wrong Page",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-7-patrick.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Fathom 7 - Patrick 200M Founder - Proof on Wrong Page.mp4",
+          "filePath": "/workspace/patrick-fathom-clips/final/Fathom 7 - Patrick 200M Founder - Proof on Wrong Page.mp4",
+          "durationSec": 32.36,
+          "overlayHook": "Patrick 200M Founder - Proof on Wrong Page",
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-7-patrick.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Patrick clip uploaded to Frame.io Carina > Live call (Fathom) > With Music on Dec 21, 2026 3:49 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Fathom 9",
+      "reelNumber": 9,
+      "title": "Fathom 9 - Patrick 200M Founder - Night Strategy",
+      "format": "Fathom",
+      "sourceFile": "/workspace/patrick-fathom-clips/final/Fathom 9 - Patrick 200M Founder - Night Strategy.mp4",
+      "coreIdea": "Patrick 200M Founder - Night Strategy",
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/fathom-9-patrick.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Fathom 9 - Patrick 200M Founder - Night Strategy.mp4",
+          "filePath": "/workspace/patrick-fathom-clips/final/Fathom 9 - Patrick 200M Founder - Night Strategy.mp4",
+          "durationSec": 21.2,
+          "overlayHook": "Patrick 200M Founder - Night Strategy",
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/fathom-9-patrick.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Patrick clip uploaded to Frame.io Carina > Live call (Fathom) > With Music on Dec 21, 2026 3:49 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Live call (Fathom) > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 59",
+      "reelNumber": 59,
+      "title": "Reel 59 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 59 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-59-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 59 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 59 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 44.33,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-59-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 60",
+      "reelNumber": 60,
+      "title": "Reel 60 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 60 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-60-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 60 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 60 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 53.4,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-60-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 61",
+      "reelNumber": 61,
+      "title": "Reel 61 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 61 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-61-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 61 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 61 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 33.25,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-61-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 62",
+      "reelNumber": 62,
+      "title": "Reel 62 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 62 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-62-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 62 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 62 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 39.23,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-62-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 63",
+      "reelNumber": 63,
+      "title": "Reel 63 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 63 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-63-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 63 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 63 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 48.55,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-63-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 64",
+      "reelNumber": 64,
+      "title": "Reel 64 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 64 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-64-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 64 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 64 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 40.21,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-64-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 65",
+      "reelNumber": 65,
+      "title": "Reel 65 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 65 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-65-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 65 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 65 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 39.42,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-65-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 66",
+      "reelNumber": 66,
+      "title": "Reel 66 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 66 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-66-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 66 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 66 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 42.12,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-66-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 67",
+      "reelNumber": 67,
+      "title": "Reel 67 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 67 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-67-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 67 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 67 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 52.18,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-67-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 68",
+      "reelNumber": 68,
+      "title": "Reel 68 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 68 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-68-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 68 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 68 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 45.57,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-68-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 69",
+      "reelNumber": 69,
+      "title": "Reel 69 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 69 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-69-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 69 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 69 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 46.84,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-69-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 70",
+      "reelNumber": 70,
+      "title": "Reel 70 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 70 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-70-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 70 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 70 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 49.73,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-70-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 71",
+      "reelNumber": 71,
+      "title": "Reel 71 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 71 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-71-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 71 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 71 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 49.37,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-71-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 72",
+      "reelNumber": 72,
+      "title": "Reel 72 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 72 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-72-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 72 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 72 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 43.06,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-72-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 73",
+      "reelNumber": 73,
+      "title": "Reel 73 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 73 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-73-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 73 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 73 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 48.09,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-73-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 74",
+      "reelNumber": 74,
+      "title": "Reel 74 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 74 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-74-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 74 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 74 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 44.22,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-74-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 75",
+      "reelNumber": 75,
+      "title": "Reel 75 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 75 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-75-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 75 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 75 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 31.11,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-75-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 76",
+      "reelNumber": 76,
+      "title": "Reel 76 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 76 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-76-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 76 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 76 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 49.07,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-76-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 77",
+      "reelNumber": 77,
+      "title": "Reel 77 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 77 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-77-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 77 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 77 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 42.09,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-77-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
+      }
+    },
+    {
+      "id": "Reel 78",
+      "reelNumber": 78,
+      "title": "Reel 78 - Split screen",
+      "format": "Zach Format",
+      "sourceFile": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 78 - V1 - Night Strategy - 1.15x.mp4",
+      "coreIdea": null,
+      "defaultCaption": null,
+      "thumbnailFile": "thumbs/reel-78-v1.jpg",
+      "frameIoFolderUrl": "https://next.frame.io/project/ebed5d94-b179-40df-8228-86f0eebf3233",
+      "frameIoFolder": "Carina > Split screen > With Music",
+      "variations": [
+        {
+          "label": "V1",
+          "filename": "Split screen - Reel 78 - V1 - Night Strategy - 1.15x.mp4",
+          "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 78 - V1 - Night Strategy - 1.15x.mp4",
+          "durationSec": 50.85,
+          "overlayHook": null,
+          "caption": null,
+          "musicTrack": "11 Night Strategy",
+          "statuses": [
+            "Queue"
+          ],
+          "postedAt": null,
+          "instagramUrl": null,
+          "frameIoUrl": null,
+          "thumbnailFile": "thumbs/reel-78-v1.jpg",
+          "metrics": {
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "shares": null,
+            "saves": null,
+            "avgWatchTimeSec": null,
+            "avgWatchedPct": null
+          },
+          "posts": [],
+          "vidiqUnpublished": [],
+          "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
+          "frameIoFolder": "Carina > Split screen > With Music",
+          "postingStatus": "Not Posted",
+          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
+          "postingDate": null,
+          "views": null,
+          "saves": null,
+          "avgWatchTimeSec": null
+        }
+      ],
+      "variationCount": 1,
+      "postedVariationCount": 0,
+      "postingStatusCounts": {
+        "Not Posted": 1
       }
     }
   ],
