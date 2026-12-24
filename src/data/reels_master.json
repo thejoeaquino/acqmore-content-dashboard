@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 PT (daily sync ~9:15 AM PT)",
+  "generatedAt": "2026-12-24 PT (daily sync ~9:20 AM PT)",
   "account": "@thejoeaquino",
   "platformAccountId": "29386880224302718",
   "notes": [
@@ -17,7 +17,8 @@
     "Metrics refreshed from vidIQ Dec 20 ~3:25 PM PT; avgWatchTimeSec is vidIQ avg watch time.",
     "Daily sync Dec 21, 2026 morning: vidIQ metrics refreshed; added Frame.io uploads Reel 52-58, Fathom 36-40 (MUSIC, VOICE, and two V2s each), and Miro Reel 19-23 V2 Night Strategy 1.15x; attached previously unmatched posts Dg95FO6Bqpe, Dg-iyb-PTND, and DhMFkA0heue; set Main Grid from live Frame.io Internal Status for Reel 43 V5 Final Copy, Reel 44 V5 Final Copy, Reel 49 V3 Final Copy, and Fathom 26 With Music.",
     "Daily sync Dec 22, 2026 morning: vidIQ metrics refreshed; added Frame.io uploads Fathom 41-56, Patrick Fathom 6 v2 / 7 / 9, and Split screen Reels 59-78; marked the 10 Monday Dec 21 Trial Reels (Fathom 36-40 V2 Night Strategy and Miro Reels 19-23 V2 Night Strategy) as Trial Reels from the published Instagram posts.",
-    "Daily sync Dec 23, 2026 morning: vidIQ metrics refreshed; no new Frame.io uploads since Dec 21, 7:59 PM PT. Marked Split screen Reel 59 V1 as Trial Reels (DhTH9yMhJ60, Dec 23 9:06 AM PT). Added posted Patrick hook variations Fathom 9 V2 Stop Fearing Unqualified Leads and Fathom 6 v2 V2 Stop Asking Cold Leads for 35K (Trial Reels DhRKoKABqgz and DhROG3Mge8h, Dec 22 afternoon); those two files are not in Frame.io. One-screen Fathom 52-56 V2 cuts are also not in Frame.io, so they were not added."
+    "Daily sync Dec 23, 2026 morning: vidIQ metrics refreshed; no new Frame.io uploads since Dec 21, 7:59 PM PT. Marked Split screen Reel 59 V1 as Trial Reels (DhTH9yMhJ60, Dec 23 9:06 AM PT). Added posted Patrick hook variations Fathom 9 V2 Stop Fearing Unqualified Leads and Fathom 6 v2 V2 Stop Asking Cold Leads for 35K (Trial Reels DhRKoKABqgz and DhROG3Mge8h, Dec 22 afternoon); those two files are not in Frame.io. One-screen Fathom 52-56 V2 cuts are also not in Frame.io, so they were not added.",
+    "Daily sync Dec 24, 2026 morning: vidIQ metrics refreshed. Live Frame.io check of Carina folders: no uploads after Dec 21, 7:59 PM PT; Main Grid still 4 (Fathom 26, Reel 43 V5, Reel 44 V5, Reel 49 V3). Marked the 9 remaining Wednesday Dec 23 Trial Reels (Split screen Reels 71, 60, 72, 61, 73, 62, 75, 76, 77, all V1) as Trial Reels from the published Instagram posts. Split screen Reels 65, 67, 68, 74, 78 are marked Posted on Trial Reels in Frame.io but are scheduled for Fri Dec 25, so they stay Not Posted until they publish. 16 Fathom Gospel V3 files uploaded Dec 24 2:20 AM PT sit in Short-Form Pipeline > Fathom Gospel V3, outside Carina, and were not added."
   ],
   "reels": [
     {
@@ -413,7 +414,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.13,
-            "avgWatchedPct": 5.58
+            "avgWatchedPct": 5.581081081081081
           },
           "posts": [
             {
@@ -432,7 +433,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.13,
-                "avgWatchedPct": 5.58
+                "avgWatchedPct": 5.581081081081081
               }
             }
           ],
@@ -1564,7 +1565,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.08,
-            "avgWatchedPct": 4.94
+            "avgWatchedPct": 4.942857142857142
           },
           "posts": [
             {
@@ -1583,7 +1584,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.08,
-                "avgWatchedPct": 4.94
+                "avgWatchedPct": 4.942857142857142
               }
             }
           ],
@@ -1644,14 +1645,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-7-v3.jpg",
           "metrics": {
-            "views": 199,
+            "views": 200,
             "reach": null,
             "likes": 3,
             "comments": 2,
             "shares": 0,
             "saves": 1,
-            "avgWatchTimeSec": 7.74,
-            "avgWatchedPct": 18.42
+            "avgWatchTimeSec": 7.69,
+            "avgWatchedPct": 18.311904761904763
           },
           "posts": [
             {
@@ -1663,14 +1664,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 199,
+                "views": 200,
                 "reach": null,
                 "likes": 3,
                 "comments": 2,
                 "shares": 0,
                 "saves": 1,
-                "avgWatchTimeSec": 7.74,
-                "avgWatchedPct": 18.42
+                "avgWatchTimeSec": 7.69,
+                "avgWatchedPct": 18.311904761904763
               }
             }
           ],
@@ -1678,9 +1679,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ Dec 21, 2026); previously unmatched post attached from Dec 20 audio/frame match",
           "postingDate": "2026-12-15T17:16:40Z",
-          "views": 199,
+          "views": 200,
           "saves": 1,
-          "avgWatchTimeSec": 7.74
+          "avgWatchTimeSec": 7.69
         },
         {
           "label": "V4",
@@ -2228,7 +2229,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.01,
-            "avgWatchedPct": 6.27
+            "avgWatchedPct": 6.268749999999999
           },
           "posts": [
             {
@@ -2247,7 +2248,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.01,
-                "avgWatchedPct": 6.27
+                "avgWatchedPct": 6.268749999999999
               }
             }
           ],
@@ -2485,7 +2486,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 2.4,
-            "avgWatchedPct": 4.52
+            "avgWatchedPct": 4.5207547169811315
           },
           "posts": [
             {
@@ -2504,7 +2505,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 2.4,
-                "avgWatchedPct": 4.52
+                "avgWatchedPct": 4.5207547169811315
               }
             }
           ],
@@ -3093,7 +3094,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.14,
-            "avgWatchedPct": 5.1
+            "avgWatchedPct": 5.097619047619047
           },
           "posts": [
             {
@@ -3112,7 +3113,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.14,
-                "avgWatchedPct": 5.1
+                "avgWatchedPct": 5.097619047619047
               }
             }
           ],
@@ -3233,7 +3234,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 1.45,
-            "avgWatchedPct": 3.09
+            "avgWatchedPct": 3.08936170212766
           },
           "posts": [
             {
@@ -3252,7 +3253,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 1.45,
-                "avgWatchedPct": 3.09
+                "avgWatchedPct": 3.08936170212766
               }
             }
           ],
@@ -3472,7 +3473,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.87,
-            "avgWatchedPct": 7.35
+            "avgWatchedPct": 7.348717948717949
           },
           "posts": [
             {
@@ -3491,7 +3492,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.87,
-                "avgWatchedPct": 7.35
+                "avgWatchedPct": 7.348717948717949
               }
             }
           ],
@@ -3648,7 +3649,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.61,
-            "avgWatchedPct": 4.2
+            "avgWatchedPct": 4.20483870967742
           },
           "posts": [
             {
@@ -3667,7 +3668,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.61,
-                "avgWatchedPct": 4.2
+                "avgWatchedPct": 4.20483870967742
               }
             }
           ],
@@ -3824,7 +3825,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 5.81,
-            "avgWatchedPct": 12.62
+            "avgWatchedPct": 12.621739130434785
           },
           "posts": [
             {
@@ -3843,7 +3844,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 5.81,
-                "avgWatchedPct": 12.62
+                "avgWatchedPct": 12.621739130434785
               }
             }
           ],
@@ -4000,7 +4001,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.29,
-            "avgWatchedPct": 6.73
+            "avgWatchedPct": 6.726470588235293
           },
           "posts": [
             {
@@ -4019,7 +4020,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.29,
-                "avgWatchedPct": 6.73
+                "avgWatchedPct": 6.726470588235293
               }
             }
           ],
@@ -4176,7 +4177,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.83,
-            "avgWatchedPct": 8.09
+            "avgWatchedPct": 8.085714285714287
           },
           "posts": [
             {
@@ -4195,7 +4196,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.83,
-                "avgWatchedPct": 8.09
+                "avgWatchedPct": 8.085714285714287
               }
             }
           ],
@@ -4253,7 +4254,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 1.43,
-            "avgWatchedPct": 3.97
+            "avgWatchedPct": 3.969444444444444
           },
           "posts": [
             {
@@ -4272,7 +4273,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 1.43,
-                "avgWatchedPct": 3.97
+                "avgWatchedPct": 3.969444444444444
               }
             }
           ],
@@ -4461,7 +4462,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.37,
-            "avgWatchedPct": 8.64
+            "avgWatchedPct": 8.643589743589745
           },
           "posts": [
             {
@@ -4480,7 +4481,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.37,
-                "avgWatchedPct": 8.64
+                "avgWatchedPct": 8.643589743589745
               }
             }
           ],
@@ -4702,7 +4703,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 1.12,
-            "avgWatchedPct": 2.23
+            "avgWatchedPct": 2.234
           },
           "posts": [
             {
@@ -4721,7 +4722,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 1.12,
-                "avgWatchedPct": 2.23
+                "avgWatchedPct": 2.234
               }
             }
           ],
@@ -4791,7 +4792,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 1.9,
-            "avgWatchedPct": 3.8
+            "avgWatchedPct": 3.802
           },
           "posts": [
             {
@@ -4810,7 +4811,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 1.9,
-                "avgWatchedPct": 3.8
+                "avgWatchedPct": 3.802
               }
             }
           ],
@@ -4932,7 +4933,7 @@
             "shares": 0,
             "saves": 4,
             "avgWatchTimeSec": 5.24,
-            "avgWatchedPct": 15.86
+            "avgWatchedPct": 15.863636363636363
           },
           "posts": [
             {
@@ -4951,7 +4952,7 @@
                 "shares": 0,
                 "saves": 4,
                 "avgWatchTimeSec": 5.24,
-                "avgWatchedPct": 15.86
+                "avgWatchedPct": 15.863636363636363
               }
             }
           ],
@@ -5148,7 +5149,7 @@
             "shares": 1,
             "saves": 2,
             "avgWatchTimeSec": 4.41,
-            "avgWatchedPct": 8.02
+            "avgWatchedPct": 8.01818181818182
           },
           "posts": [
             {
@@ -5167,7 +5168,7 @@
                 "shares": 1,
                 "saves": 2,
                 "avgWatchTimeSec": 4.41,
-                "avgWatchedPct": 8.02
+                "avgWatchedPct": 8.01818181818182
               }
             }
           ],
@@ -5237,7 +5238,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 3.24,
-            "avgWatchedPct": 5.89
+            "avgWatchedPct": 5.887272727272727
           },
           "posts": [
             {
@@ -5256,7 +5257,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 3.24,
-                "avgWatchedPct": 5.89
+                "avgWatchedPct": 5.887272727272727
               }
             }
           ],
@@ -5806,14 +5807,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-33-original.jpg",
           "metrics": {
-            "views": 250,
+            "views": 253,
             "reach": 176,
             "likes": 0,
             "comments": 1,
             "shares": 0,
             "saves": 3,
-            "avgWatchTimeSec": 6.88,
-            "avgWatchedPct": 13.48
+            "avgWatchTimeSec": 6.82,
+            "avgWatchedPct": 13.374509803921567
           },
           "posts": [
             {
@@ -5825,14 +5826,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 250,
+                "views": 253,
                 "reach": 176,
                 "likes": 0,
                 "comments": 1,
                 "shares": 0,
                 "saves": 3,
-                "avgWatchTimeSec": 6.88,
-                "avgWatchedPct": 13.48
+                "avgWatchTimeSec": 6.82,
+                "avgWatchedPct": 13.374509803921567
               }
             }
           ],
@@ -5849,9 +5850,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-16T22:25:28Z",
-          "views": 250,
+          "views": 253,
           "saves": 3,
-          "avgWatchTimeSec": 6.88
+          "avgWatchTimeSec": 6.82
         },
         {
           "label": "V2",
@@ -6094,7 +6095,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 11.87,
-            "avgWatchedPct": 35.98
+            "avgWatchedPct": 35.981818181818184
           },
           "posts": [
             {
@@ -6113,7 +6114,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 11.87,
-                "avgWatchedPct": 35.98
+                "avgWatchedPct": 35.981818181818184
               }
             }
           ],
@@ -6169,7 +6170,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.24,
-            "avgWatchedPct": 8.3
+            "avgWatchedPct": 8.302564102564103
           },
           "posts": [
             {
@@ -6188,7 +6189,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.24,
-                "avgWatchedPct": 8.3
+                "avgWatchedPct": 8.302564102564103
               }
             }
           ],
@@ -6343,7 +6344,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 4.4,
-            "avgWatchedPct": 7.58
+            "avgWatchedPct": 7.582758620689656
           },
           "posts": [
             {
@@ -6362,7 +6363,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 4.4,
-                "avgWatchedPct": 7.58
+                "avgWatchedPct": 7.582758620689656
               }
             }
           ],
@@ -6552,14 +6553,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-37-original.jpg",
           "metrics": {
-            "views": 125,
+            "views": 173,
             "reach": 108,
-            "likes": 0,
+            "likes": 2,
             "comments": 0,
             "shares": 0,
             "saves": 1,
-            "avgWatchTimeSec": 5.04,
-            "avgWatchedPct": 13.62
+            "avgWatchTimeSec": 4.98,
+            "avgWatchedPct": 13.45135135135135
           },
           "posts": [
             {
@@ -6571,14 +6572,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 125,
+                "views": 173,
                 "reach": 108,
-                "likes": 0,
+                "likes": 2,
                 "comments": 0,
                 "shares": 0,
                 "saves": 1,
-                "avgWatchTimeSec": 5.04,
-                "avgWatchedPct": 13.62
+                "avgWatchTimeSec": 4.98,
+                "avgWatchedPct": 13.45135135135135
               }
             }
           ],
@@ -6587,9 +6588,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-19T22:40:38Z",
-          "views": 125,
+          "views": 173,
           "saves": 1,
-          "avgWatchTimeSec": 5.04
+          "avgWatchTimeSec": 4.98
         },
         {
           "label": "V2",
@@ -6775,7 +6776,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.89,
-            "avgWatchedPct": 6.71
+            "avgWatchedPct": 6.713953488372093
           },
           "posts": [
             {
@@ -6794,7 +6795,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.89,
-                "avgWatchedPct": 6.71
+                "avgWatchedPct": 6.713953488372093
               }
             }
           ],
@@ -7116,14 +7117,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-40-original.jpg",
           "metrics": {
-            "views": 301,
+            "views": 321,
             "reach": 122,
             "likes": 9,
             "comments": 0,
             "shares": 0,
             "saves": 3,
-            "avgWatchTimeSec": 6.43,
-            "avgWatchedPct": 19.48
+            "avgWatchTimeSec": 6.71,
+            "avgWatchedPct": 20.32121212121212
           },
           "posts": [
             {
@@ -7135,14 +7136,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 301,
+                "views": 321,
                 "reach": 122,
                 "likes": 9,
                 "comments": 0,
                 "shares": 0,
                 "saves": 3,
-                "avgWatchTimeSec": 6.43,
-                "avgWatchedPct": 19.48
+                "avgWatchTimeSec": 6.71,
+                "avgWatchedPct": 20.32121212121212
               }
             }
           ],
@@ -7151,9 +7152,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-19T22:50:28Z",
-          "views": 301,
+          "views": 321,
           "saves": 3,
-          "avgWatchTimeSec": 6.43
+          "avgWatchTimeSec": 6.71
         },
         {
           "label": "V2",
@@ -7244,7 +7245,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.16,
-            "avgWatchedPct": 12.62
+            "avgWatchedPct": 12.615151515151515
           },
           "posts": [
             {
@@ -7263,7 +7264,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.16,
-                "avgWatchedPct": 12.62
+                "avgWatchedPct": 12.615151515151515
               }
             }
           ],
@@ -7353,7 +7354,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 1.12,
-            "avgWatchedPct": 3.49
+            "avgWatchedPct": 3.490625
           },
           "posts": [
             {
@@ -7372,7 +7373,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 1.12,
-                "avgWatchedPct": 3.49
+                "avgWatchedPct": 3.490625
               }
             }
           ],
@@ -7441,7 +7442,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 4.86,
-            "avgWatchedPct": 14.72
+            "avgWatchedPct": 14.72121212121212
           },
           "posts": [
             {
@@ -7460,7 +7461,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 4.86,
-                "avgWatchedPct": 14.72
+                "avgWatchedPct": 14.72121212121212
               }
             }
           ],
@@ -7530,7 +7531,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 2.24,
-            "avgWatchedPct": 6.79
+            "avgWatchedPct": 6.787878787878789
           },
           "posts": [
             {
@@ -7549,7 +7550,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 2.24,
-                "avgWatchedPct": 6.79
+                "avgWatchedPct": 6.787878787878789
               }
             }
           ],
@@ -7639,7 +7640,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 2.67,
-            "avgWatchedPct": 3.93
+            "avgWatchedPct": 3.9264705882352944
           },
           "posts": [
             {
@@ -7658,7 +7659,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 2.67,
-                "avgWatchedPct": 3.93
+                "avgWatchedPct": 3.9264705882352944
               }
             }
           ],
@@ -7728,7 +7729,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.17,
-            "avgWatchedPct": 3.2
+            "avgWatchedPct": 3.1955882352941174
           },
           "posts": [
             {
@@ -7747,7 +7748,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.17,
-                "avgWatchedPct": 3.2
+                "avgWatchedPct": 3.1955882352941174
               }
             }
           ],
@@ -7870,7 +7871,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.37,
-            "avgWatchedPct": 3.59
+            "avgWatchedPct": 3.5924242424242423
           },
           "posts": [
             {
@@ -7889,7 +7890,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.37,
-                "avgWatchedPct": 3.59
+                "avgWatchedPct": 3.5924242424242423
               }
             }
           ],
@@ -7965,7 +7966,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 5.69,
-            "avgWatchedPct": 8.62
+            "avgWatchedPct": 8.624242424242425
           },
           "posts": [
             {
@@ -7984,7 +7985,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 5.69,
-                "avgWatchedPct": 8.62
+                "avgWatchedPct": 8.624242424242425
               }
             }
           ],
@@ -8013,14 +8014,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-43-v5-final-copy.jpg",
           "metrics": {
-            "views": 268,
+            "views": 272,
             "reach": 168,
             "likes": 12,
             "comments": 2,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 6.02,
-            "avgWatchedPct": 10.55
+            "avgWatchTimeSec": 5.96,
+            "avgWatchedPct": 10.456140350877192
           },
           "posts": [
             {
@@ -8032,14 +8033,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 268,
+                "views": 272,
                 "reach": 168,
                 "likes": 12,
                 "comments": 2,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 6.02,
-                "avgWatchedPct": 10.55
+                "avgWatchTimeSec": 5.96,
+                "avgWatchedPct": 10.456140350877192
               }
             }
           ],
@@ -8047,9 +8048,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-19T19:04:15Z",
-          "views": 268,
+          "views": 272,
           "saves": 0,
-          "avgWatchTimeSec": 6.02
+          "avgWatchTimeSec": 5.96
         }
       ],
       "sourceClipName": "IMG_9066",
@@ -8128,7 +8129,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.29,
-            "avgWatchedPct": 5.1
+            "avgWatchedPct": 5.102380952380953
           },
           "posts": [
             {
@@ -8147,7 +8148,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.29,
-                "avgWatchedPct": 5.1
+                "avgWatchedPct": 5.102380952380953
               }
             }
           ],
@@ -8242,14 +8243,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-44-v5-final-copy.jpg",
           "metrics": {
-            "views": 275,
+            "views": 280,
             "reach": 163,
             "likes": 8,
             "comments": 1,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 7.68,
-            "avgWatchedPct": 10.52
+            "avgWatchTimeSec": 7.64,
+            "avgWatchedPct": 10.472602739726028
           },
           "posts": [
             {
@@ -8261,14 +8262,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 275,
+                "views": 280,
                 "reach": 163,
                 "likes": 8,
                 "comments": 1,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 7.68,
-                "avgWatchedPct": 10.52
+                "avgWatchTimeSec": 7.64,
+                "avgWatchedPct": 10.472602739726028
               }
             }
           ],
@@ -8276,9 +8277,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-19T22:03:33Z",
-          "views": 275,
+          "views": 280,
           "saves": 0,
-          "avgWatchTimeSec": 7.68
+          "avgWatchTimeSec": 7.64
         }
       ],
       "sourceClipName": "M.MOV",
@@ -8449,14 +8450,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-45-v5-final-copy.jpg",
           "metrics": {
-            "views": 205,
+            "views": 207,
             "reach": 22,
             "likes": 6,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.04,
-            "avgWatchedPct": 7.0
+            "avgWatchTimeSec": 5.06,
+            "avgWatchedPct": 7.023611111111111
           },
           "posts": [
             {
@@ -8468,14 +8469,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 205,
+                "views": 207,
                 "reach": 22,
                 "likes": 6,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.04,
-                "avgWatchedPct": 7.0
+                "avgWatchTimeSec": 5.06,
+                "avgWatchedPct": 7.023611111111111
               }
             }
           ],
@@ -8483,9 +8484,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T20:03:24Z",
-          "views": 205,
+          "views": 207,
           "saves": 0,
-          "avgWatchTimeSec": 5.04
+          "avgWatchTimeSec": 5.06
         },
         {
           "label": "V5 Sit-Down Walk Value (earlier cut)",
@@ -8564,7 +8565,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.39,
-            "avgWatchedPct": 7.84
+            "avgWatchedPct": 7.842857142857143
           },
           "posts": [
             {
@@ -8583,7 +8584,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.39,
-                "avgWatchedPct": 7.84
+                "avgWatchedPct": 7.842857142857143
               }
             }
           ],
@@ -8618,7 +8619,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 5.83,
-            "avgWatchedPct": 10.42
+            "avgWatchedPct": 10.419642857142856
           },
           "posts": [
             {
@@ -8637,7 +8638,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 5.83,
-                "avgWatchedPct": 10.42
+                "avgWatchedPct": 10.419642857142856
               }
             }
           ],
@@ -8758,7 +8759,7 @@
             "shares": 1,
             "saves": 1,
             "avgWatchTimeSec": 3.6,
-            "avgWatchedPct": 4.19
+            "avgWatchedPct": 4.186046511627907
           },
           "posts": [
             {
@@ -8777,7 +8778,7 @@
                 "shares": 1,
                 "saves": 1,
                 "avgWatchTimeSec": 3.6,
-                "avgWatchedPct": 4.19
+                "avgWatchedPct": 4.186046511627907
               }
             }
           ],
@@ -8931,7 +8932,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.85,
-            "avgWatchedPct": 4.12
+            "avgWatchedPct": 4.1231884057971016
           },
           "posts": [
             {
@@ -8950,7 +8951,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.85,
-                "avgWatchedPct": 4.12
+                "avgWatchedPct": 4.1231884057971016
               }
             }
           ],
@@ -9018,7 +9019,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 10.12,
-            "avgWatchedPct": 14.67
+            "avgWatchedPct": 14.668115942028988
           },
           "posts": [
             {
@@ -9037,7 +9038,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 10.12,
-                "avgWatchedPct": 14.67
+                "avgWatchedPct": 14.668115942028988
               }
             }
           ],
@@ -9072,7 +9073,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.05,
-            "avgWatchedPct": 4.42
+            "avgWatchedPct": 4.423188405797101
           },
           "posts": [
             {
@@ -9091,7 +9092,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.05,
-                "avgWatchedPct": 4.42
+                "avgWatchedPct": 4.423188405797101
               }
             }
           ],
@@ -9146,7 +9147,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.64,
-            "avgWatchedPct": 8.47
+            "avgWatchedPct": 8.474418604651163
           },
           "posts": [
             {
@@ -9165,7 +9166,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.64,
-                "avgWatchedPct": 8.47
+                "avgWatchedPct": 8.474418604651163
               }
             }
           ],
@@ -9293,14 +9294,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-49-v3-final-copy.jpg",
           "metrics": {
-            "views": 294,
+            "views": 298,
             "reach": 139,
             "likes": 7,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 4.86,
-            "avgWatchedPct": 12.78
+            "avgWatchTimeSec": 4.94,
+            "avgWatchedPct": 13.010526315789471
           },
           "posts": [
             {
@@ -9312,14 +9313,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 294,
+                "views": 298,
                 "reach": 139,
                 "likes": 7,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 4.86,
-                "avgWatchedPct": 12.78
+                "avgWatchTimeSec": 4.94,
+                "avgWatchedPct": 13.010526315789471
               }
             }
           ],
@@ -9327,9 +9328,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-20T19:03:43Z",
-          "views": 294,
+          "views": 298,
           "saves": 0,
-          "avgWatchTimeSec": 4.86
+          "avgWatchTimeSec": 4.94
         }
       ],
       "sourceClipName": "DJI 0049",
@@ -9375,7 +9376,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.09,
-            "avgWatchedPct": 8.14
+            "avgWatchedPct": 8.139473684210527
           },
           "posts": [
             {
@@ -9394,7 +9395,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.09,
-                "avgWatchedPct": 8.14
+                "avgWatchedPct": 8.139473684210527
               }
             }
           ],
@@ -9518,7 +9519,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 2.94,
-            "avgWatchedPct": 3.54
+            "avgWatchedPct": 3.537349397590362
           },
           "posts": [
             {
@@ -9537,7 +9538,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 2.94,
-                "avgWatchedPct": 3.54
+                "avgWatchedPct": 3.537349397590362
               }
             }
           ],
@@ -9605,7 +9606,7 @@
             "shares": 0,
             "saves": 1,
             "avgWatchTimeSec": 4.44,
-            "avgWatchedPct": 5.34
+            "avgWatchedPct": 5.344578313253012
           },
           "posts": [
             {
@@ -9624,7 +9625,7 @@
                 "shares": 0,
                 "saves": 1,
                 "avgWatchTimeSec": 4.44,
-                "avgWatchedPct": 5.34
+                "avgWatchedPct": 5.344578313253012
               }
             }
           ],
@@ -9652,14 +9653,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-51-v4-b-roll.jpg",
           "metrics": {
-            "views": 219,
+            "views": 239,
             "reach": 31,
-            "likes": 4,
+            "likes": 6,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.54,
-            "avgWatchedPct": 6.67
+            "avgWatchTimeSec": 5.45,
+            "avgWatchedPct": 6.569879518072288
           },
           "posts": [
             {
@@ -9671,14 +9672,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 219,
+                "views": 239,
                 "reach": 31,
-                "likes": 4,
+                "likes": 6,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.54,
-                "avgWatchedPct": 6.67
+                "avgWatchTimeSec": 5.45,
+                "avgWatchedPct": 6.569879518072288
               }
             }
           ],
@@ -9686,9 +9687,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T21:03:06Z",
-          "views": 219,
+          "views": 239,
           "saves": 0,
-          "avgWatchTimeSec": 5.54
+          "avgWatchTimeSec": 5.45
         }
       ],
       "sourceClipName": "DJI 0054",
@@ -9733,7 +9734,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.23,
-            "avgWatchedPct": 4.29
+            "avgWatchedPct": 4.290384615384616
           },
           "posts": [
             {
@@ -9752,7 +9753,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.23,
-                "avgWatchedPct": 4.29
+                "avgWatchedPct": 4.290384615384616
               }
             }
           ],
@@ -9839,7 +9840,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.01,
-            "avgWatchedPct": 14.33
+            "avgWatchedPct": 14.332142857142856
           },
           "posts": [
             {
@@ -9858,7 +9859,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.01,
-                "avgWatchedPct": 14.33
+                "avgWatchedPct": 14.332142857142856
               }
             }
           ],
@@ -10022,14 +10023,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-26-with-music.jpg",
           "metrics": {
-            "views": 237,
+            "views": 242,
             "reach": 130,
             "likes": 4,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 4.67,
-            "avgWatchedPct": 14.16
+            "avgWatchTimeSec": 4.7,
+            "avgWatchedPct": 14.251515151515152
           },
           "posts": [
             {
@@ -10041,14 +10042,14 @@
                 "Main Grid"
               ],
               "metrics": {
-                "views": 237,
+                "views": 242,
                 "reach": 130,
                 "likes": 4,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 4.67,
-                "avgWatchedPct": 14.16
+                "avgWatchTimeSec": 4.7,
+                "avgWatchedPct": 14.251515151515152
               }
             }
           ],
@@ -10056,9 +10057,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-19T21:25:19Z",
-          "views": 237,
+          "views": 242,
           "saves": 0,
-          "avgWatchTimeSec": 4.67
+          "avgWatchTimeSec": 4.7
         },
         {
           "label": "Voice Only",
@@ -10135,7 +10136,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.21,
-            "avgWatchedPct": 6.7
+            "avgWatchedPct": 6.696969696969697
           },
           "posts": [
             {
@@ -10154,7 +10155,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.21,
-                "avgWatchedPct": 6.7
+                "avgWatchedPct": 6.696969696969697
               }
             }
           ],
@@ -10241,7 +10242,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 6.33,
-            "avgWatchedPct": 16.22
+            "avgWatchedPct": 16.22051282051282
           },
           "posts": [
             {
@@ -10260,7 +10261,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 6.33,
-                "avgWatchedPct": 16.22
+                "avgWatchedPct": 16.22051282051282
               }
             }
           ],
@@ -10347,7 +10348,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 3.73,
-            "avgWatchedPct": 13.82
+            "avgWatchedPct": 13.81851851851852
           },
           "posts": [
             {
@@ -10366,7 +10367,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 3.73,
-                "avgWatchedPct": 13.82
+                "avgWatchedPct": 13.81851851851852
               }
             }
           ],
@@ -10537,7 +10538,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.76,
-            "avgWatchedPct": 14.88
+            "avgWatchedPct": 14.875
           },
           "posts": [
             {
@@ -10556,7 +10557,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.76,
-                "avgWatchedPct": 14.88
+                "avgWatchedPct": 14.875
               }
             }
           ],
@@ -13192,7 +13193,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 5.17,
-            "avgWatchedPct": 10.78
+            "avgWatchedPct": 10.775
           },
           "posts": [
             {
@@ -13211,7 +13212,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 5.17,
-                "avgWatchedPct": 10.78
+                "avgWatchedPct": 10.775
               }
             }
           ],
@@ -13366,14 +13367,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-37-v2-night-strategy.jpg",
           "metrics": {
-            "views": 150,
+            "views": 158,
             "reach": null,
             "likes": 1,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 4.53,
-            "avgWatchedPct": 25.17
+            "avgWatchTimeSec": 4.54,
+            "avgWatchedPct": 25.244444444444447
           },
           "posts": [
             {
@@ -13385,14 +13386,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 150,
+                "views": 158,
                 "reach": null,
                 "likes": 1,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 4.53,
-                "avgWatchedPct": 25.17
+                "avgWatchTimeSec": 4.54,
+                "avgWatchedPct": 25.244444444444447
               }
             }
           ],
@@ -13402,9 +13403,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel DhOLxEthioZ on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
           "postingDate": "2026-12-21T19:03:16.000Z",
-          "views": 150,
+          "views": 158,
           "saves": 0,
-          "avgWatchTimeSec": 4.53
+          "avgWatchTimeSec": 4.54
         }
       ],
       "frameIoFolder": "Carina > Live call (Fathom)",
@@ -13735,7 +13736,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 2.48,
-            "avgWatchedPct": 11.79
+            "avgWatchedPct": 11.785714285714285
           },
           "posts": [
             {
@@ -13754,7 +13755,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 2.48,
-                "avgWatchedPct": 11.79
+                "avgWatchedPct": 11.785714285714285
               }
             }
           ],
@@ -13916,7 +13917,7 @@
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 6.38,
-            "avgWatchedPct": 14.84
+            "avgWatchedPct": 14.839534883720932
           },
           "posts": [
             {
@@ -13935,7 +13936,7 @@
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 6.38,
-                "avgWatchedPct": 14.84
+                "avgWatchedPct": 14.839534883720932
               }
             }
           ],
@@ -14885,14 +14886,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-6-v2-stop-asking-cold-leads-35k.jpg",
           "metrics": {
-            "views": 138,
+            "views": 145,
             "reach": null,
             "likes": 2,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 6.08,
-            "avgWatchedPct": 27.64
+            "avgWatchTimeSec": 5.96,
+            "avgWatchedPct": 27.06818181818182
           },
           "posts": [
             {
@@ -14904,14 +14905,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 138,
+                "views": 145,
                 "reach": null,
                 "likes": 2,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 6.08,
-                "avgWatchedPct": 27.64
+                "avgWatchTimeSec": 5.96,
+                "avgWatchedPct": 27.06818181818182
               }
             }
           ],
@@ -14921,9 +14922,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel DhROG3Mge8h; matched by caption, hook overlay, and duration. File is not in Frame.io.",
           "postingDate": "2026-12-22T23:21:29.000Z",
-          "views": 138,
+          "views": 145,
           "saves": 0,
-          "avgWatchTimeSec": 6.08
+          "avgWatchTimeSec": 5.96
         }
       ],
       "variationCount": 2,
@@ -15050,14 +15051,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-9-v2-stop-fearing-unqualified-leads.jpg",
           "metrics": {
-            "views": 27,
+            "views": 32,
             "reach": null,
             "likes": 0,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 3.43,
-            "avgWatchedPct": 16.33
+            "avgWatchTimeSec": 3.24,
+            "avgWatchedPct": 15.433333333333332
           },
           "posts": [
             {
@@ -15069,14 +15070,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 27,
+                "views": 32,
                 "reach": null,
                 "likes": 0,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 3.43,
-                "avgWatchedPct": 16.33
+                "avgWatchTimeSec": 3.24,
+                "avgWatchedPct": 15.433333333333332
               }
             }
           ],
@@ -15086,9 +15087,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel DhRKoKABqgz; matched by caption, hook overlay, and duration. File is not in Frame.io.",
           "postingDate": "2026-12-22T22:51:04.000Z",
-          "views": 27,
+          "views": 32,
           "saves": 0,
-          "avgWatchTimeSec": 3.43
+          "avgWatchTimeSec": 3.24
         }
       ],
       "variationCount": 2,
@@ -15126,14 +15127,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-59-v1.jpg",
           "metrics": {
-            "views": 0,
+            "views": 38,
             "reach": null,
             "likes": 0,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 0.0,
-            "avgWatchedPct": 0
+            "avgWatchTimeSec": 3.48,
+            "avgWatchedPct": 7.915909090909092
           },
           "posts": [
             {
@@ -15145,14 +15146,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 0,
+                "views": 38,
                 "reach": null,
                 "likes": 0,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 0.0,
-                "avgWatchedPct": 0
+                "avgWatchTimeSec": 3.48,
+                "avgWatchedPct": 7.915909090909092
               }
             }
           ],
@@ -15162,9 +15163,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel DhTH9yMhJ60 on Dec 23, 2026 9:06 AM PT; matched by schedule (Reel 59 at 9:00 AM PT), duration 44s, and thumbnail frame. Frame.io Internal Status still blank.",
           "postingDate": "2026-12-23T17:06:18.000Z",
-          "views": 0,
+          "views": 38,
           "saves": 0,
-          "avgWatchTimeSec": 0.0
+          "avgWatchTimeSec": 3.48
         }
       ],
       "variationCount": 1,
@@ -15191,40 +15192,61 @@
           "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 60 - V1 - Night Strategy - 1.15x.mp4",
           "durationSec": 53.4,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I send people who visited the VSL back to my profile, because the content is what nurtures them.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-23T18:05:37.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhTOt4XyTas/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-60-v1.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 25,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 1,
+            "avgWatchTimeSec": 2.85,
+            "avgWatchedPct": 5.371698113207548,
+            "reach": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhTOt4XyTas",
+              "instagramUrl": "https://www.instagram.com/reel/DhTOt4XyTas/",
+              "postedAt": "2026-12-23T18:05:37.000Z",
+              "caption": "I send people who visited the VSL back to my profile, because the content is what nurtures them.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 25,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 1,
+                "avgWatchTimeSec": 2.85,
+                "avgWatchedPct": 5.371698113207548
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhTOt4XyTas on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 60 V1 at 10:00 AM PT), duration 53s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
+          "postingDate": "2026-12-23T18:05:37.000Z",
+          "views": 25,
+          "saves": 1,
+          "avgWatchTimeSec": 2.85
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
@@ -15245,40 +15267,61 @@
           "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 61 - V1 - Night Strategy - 1.15x.mp4",
           "durationSec": 33.25,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I train Meta on which leads to keep sending, and which ones to stop sending.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-23T19:03:24.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhTVYLMOBk4/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-61-v1.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 32,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 2.89,
+            "avgWatchedPct": 8.754545454545456,
+            "reach": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhTVYLMOBk4",
+              "instagramUrl": "https://www.instagram.com/reel/DhTVYLMOBk4/",
+              "postedAt": "2026-12-23T19:03:24.000Z",
+              "caption": "I train Meta on which leads to keep sending, and which ones to stop sending.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 32,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 2.89,
+                "avgWatchedPct": 8.754545454545456
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhTVYLMOBk4 on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 61 V1 at 11:00 AM PT), duration 33s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
+          "postingDate": "2026-12-23T19:03:24.000Z",
+          "views": 32,
+          "saves": 0,
+          "avgWatchTimeSec": 2.89
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
@@ -15299,40 +15342,61 @@
           "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 62 - V1 - Night Strategy - 1.15x.mp4",
           "durationSec": 39.23,
           "overlayHook": null,
-          "caption": null,
+          "caption": "Once someone has already seen my content, I stop nurturing and make the offer directly.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-23T20:02:54.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhTcLjpp74X/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-62-v1.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 57,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 3.67,
+            "avgWatchedPct": 9.402564102564105,
+            "reach": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhTcLjpp74X",
+              "instagramUrl": "https://www.instagram.com/reel/DhTcLjpp74X/",
+              "postedAt": "2026-12-23T20:02:54.000Z",
+              "caption": "Once someone has already seen my content, I stop nurturing and make the offer directly.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 57,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 3.67,
+                "avgWatchedPct": 9.402564102564105
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhTcLjpp74X on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 62 V1 at 12:00 PM PT), duration 39s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
+          "postingDate": "2026-12-23T20:02:54.000Z",
+          "views": 57,
+          "saves": 0,
+          "avgWatchTimeSec": 3.67
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
@@ -15785,40 +15849,61 @@
           "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 71 - V1 - Night Strategy - 1.15x.mp4",
           "durationSec": 49.37,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I keep seeing funnels that used to work bring in calls that aren't ready to buy, because the brand never nurtured them.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-23T17:33:17.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhTK7QzBewk/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-71-v1.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 49,
+            "likes": 0,
+            "comments": 0,
+            "shares": 3,
+            "saves": 0,
+            "avgWatchTimeSec": 3.4,
+            "avgWatchedPct": 6.9346938775510205,
+            "reach": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhTK7QzBewk",
+              "instagramUrl": "https://www.instagram.com/reel/DhTK7QzBewk/",
+              "postedAt": "2026-12-23T17:33:17.000Z",
+              "caption": "I keep seeing funnels that used to work bring in calls that aren't ready to buy, because the brand never nurtured them.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 49,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 3,
+                "saves": 0,
+                "avgWatchTimeSec": 3.4,
+                "avgWatchedPct": 6.9346938775510205
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhTK7QzBewk on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 71 V1 at 9:30 AM PT), duration 49s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
+          "postingDate": "2026-12-23T17:33:17.000Z",
+          "views": 49,
+          "saves": 0,
+          "avgWatchTimeSec": 3.4
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
@@ -15839,40 +15924,61 @@
           "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 72 - V1 - Night Strategy - 1.15x.mp4",
           "durationSec": 43.06,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I don't stop at follower ads. The middle of the funnel and retargeting are what turn those people into clients.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-23T18:31:32.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhTRr-oBe9d/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-72-v1.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 30,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 1.65,
+            "avgWatchedPct": 3.844186046511628,
+            "reach": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhTRr-oBe9d",
+              "instagramUrl": "https://www.instagram.com/reel/DhTRr-oBe9d/",
+              "postedAt": "2026-12-23T18:31:32.000Z",
+              "caption": "I don't stop at follower ads. The middle of the funnel and retargeting are what turn those people into clients.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 30,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 1.65,
+                "avgWatchedPct": 3.844186046511628
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhTRr-oBe9d on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 72 V1 at 10:30 AM PT), duration 43s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
+          "postingDate": "2026-12-23T18:31:32.000Z",
+          "views": 30,
+          "saves": 0,
+          "avgWatchTimeSec": 1.65
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
@@ -15893,40 +15999,61 @@
           "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 73 - V1 - Night Strategy - 1.15x.mp4",
           "durationSec": 48.09,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I target people who already know they need ads, not people who have never heard of them, because nobody likes being convinced.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-23T19:32:42.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhTYoDuMPp6/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-73-v1.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 20,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 2.79,
+            "avgWatchedPct": 5.8187500000000005,
+            "reach": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhTYoDuMPp6",
+              "instagramUrl": "https://www.instagram.com/reel/DhTYoDuMPp6/",
+              "postedAt": "2026-12-23T19:32:42.000Z",
+              "caption": "I target people who already know they need ads, not people who have never heard of them, because nobody likes being convinced.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 20,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 2.79,
+                "avgWatchedPct": 5.8187500000000005
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhTYoDuMPp6 on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 73 V1 at 11:30 AM PT), duration 48s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
+          "postingDate": "2026-12-23T19:32:42.000Z",
+          "views": 20,
+          "saves": 0,
+          "avgWatchTimeSec": 2.79
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
@@ -16001,40 +16128,61 @@
           "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 75 - V1 - Night Strategy - 1.15x.mp4",
           "durationSec": 31.11,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I use value, education, and credibility so people can relate, see the system, and trust it.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-23T20:30:36.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhTfWKrvCgy/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-75-v1.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 54,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 2.18,
+            "avgWatchedPct": 7.019354838709678,
+            "reach": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhTfWKrvCgy",
+              "instagramUrl": "https://www.instagram.com/reel/DhTfWKrvCgy/",
+              "postedAt": "2026-12-23T20:30:36.000Z",
+              "caption": "I use value, education, and credibility so people can relate, see the system, and trust it.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 54,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 2.18,
+                "avgWatchedPct": 7.019354838709678
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhTfWKrvCgy on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 75 V1 at 12:30 PM PT), duration 31s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
+          "postingDate": "2026-12-23T20:30:36.000Z",
+          "views": 54,
+          "saves": 0,
+          "avgWatchTimeSec": 2.18
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
@@ -16055,40 +16203,61 @@
           "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 76 - V1 - Night Strategy - 1.15x.mp4",
           "durationSec": 49.07,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I exclude people who already engaged with my profile from follower ads, so the spend goes to new cold traffic.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-23T21:03:09.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhTi-15vY1y/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-76-v1.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 20,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 1,
+            "avgWatchTimeSec": 5.14,
+            "avgWatchedPct": 10.491836734693878,
+            "reach": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhTi-15vY1y",
+              "instagramUrl": "https://www.instagram.com/reel/DhTi-15vY1y/",
+              "postedAt": "2026-12-23T21:03:09.000Z",
+              "caption": "I exclude people who already engaged with my profile from follower ads, so the spend goes to new cold traffic.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 20,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 1,
+                "avgWatchTimeSec": 5.14,
+                "avgWatchedPct": 10.491836734693878
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhTi-15vY1y on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 76 V1 at 1:00 PM PT), duration 49s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
+          "postingDate": "2026-12-23T21:03:09.000Z",
+          "views": 20,
+          "saves": 1,
+          "avgWatchTimeSec": 5.14
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
@@ -16109,40 +16278,61 @@
           "filePath": "/workspace/tella-zach-format/frameio-upload/Split screen - Reel 77 - V1 - Night Strategy - 1.15x.mp4",
           "durationSec": 42.09,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I look at where the funnel breaks, because a weak middle or a weak pre-call sequence shows up before the call ever happens.",
           "musicTrack": "11 Night Strategy",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-23T21:30:32.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhTmNQvMSB2/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-77-v1.jpg",
           "metrics": {
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "views": 40,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 3.0,
+            "avgWatchedPct": 7.14047619047619,
+            "reach": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhTmNQvMSB2",
+              "instagramUrl": "https://www.instagram.com/reel/DhTmNQvMSB2/",
+              "postedAt": "2026-12-23T21:30:32.000Z",
+              "caption": "I look at where the funnel breaks, because a weak middle or a weak pre-call sequence shows up before the call ever happens.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 40,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 3.0,
+                "avgWatchedPct": 7.14047619047619
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > Split screen > With Music on Dec 21, 2026 7:35 PM PT. Internal Status blank.",
           "frameIoFolder": "Carina > Split screen > With Music",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "Frame.io Internal Status blank (read Dec 22, 2026 morning)",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhTmNQvMSB2 on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 77 V1 at 1:30 PM PT), duration 42s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
+          "postingDate": "2026-12-23T21:30:32.000Z",
+          "views": 40,
+          "saves": 0,
+          "avgWatchTimeSec": 3.0
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
