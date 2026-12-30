@@ -3,9 +3,9 @@ import { sql } from "./db";
 import { flagsFromPostingStatus, postingStatusFromCatalog } from "./status";
 import { classifyTopic } from "./topics";
 
-const CATALOG_VERSION = "2026-12-29-catalog-v9";
-const TOPICS_VERSION = "2026-12-29-topics-v9";
-const POSTING_STATUS_VERSION = "2026-12-29-posting-status-v8";
+const CATALOG_VERSION = "2026-12-30-catalog-v10";
+const TOPICS_VERSION = "2026-12-30-topics-v10";
+const POSTING_STATUS_VERSION = "2026-12-30-posting-status-v9";
 
 type CatalogMetrics = {
   views?: number | null;
