@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 PT (daily sync ~9:37 AM PT)",
+  "generatedAt": "2027-01-01 PT (daily sync ~9:20 AM PT)",
   "account": "@thejoeaquino",
   "platformAccountId": "29386880224302718",
   "notes": [
@@ -24,7 +24,8 @@
     "Daily sync Dec 29, 2026 morning: vidIQ metrics refreshed through all available pages. Added 12 separate Post Ready Split screen parents (Reels 62-69 and 71-74, 33 variations) uploaded to Carina > 1 - POST- READY on Dec 28, confirmed by a live Frame.io check of Carina > 1 - POST- READY; all 33 exact filenames recorded. Marked 9 newly published Instagram Trial Reels as Trial Reels, including 2 from the new batch. Main Grid still 4. Instagram post DhJZ5NJBn43 (Reel 36 Original) is now unavailable in vidIQ; previous metrics retained.",
     "Frame.io Dec 29, 2026: the Carina folders Miro board split screen > Without Music (previously 46 assets), Sit down > Walk Talk > Without Music, and Sit down > Walk Talk > Walk and talk > Without Music are no longer in place. Three folders named Without Music were seen in Recently Deleted, one containing 46 items. Existing catalog entries were preserved.",
     "Daily sync Dec 30, 2026 morning: vidIQ metrics refreshed through all 7 available pages (327 reels). Live Frame.io check of Carina video folders found no new uploads since Dec 29 morning and no additional status changes beyond those recorded from Instagram. Marked 8 previously scheduled Instagram Trial Reels published on Dec 29 as Trial Reels. Main Grid still 4. Instagram posts DhJZ5NJBn43 (Reel 36 Original) and DhYfNDtK68Z (Reel 65 V1) remain absent from vidIQ; previous metrics retained. The dashboard Main Grid Queue could not be checked because the dashboard requires login.",
-    "Daily sync Dec 31, 2026 morning: live Frame.io check completed for all Carina video folders. Added 70 videos uploaded Dec 30 as 20 separate parents: Fathom 72-86 Post Ready (45 variations) and Podcast Clip 1-5 Post Ready (25 variations). The Podcast Clips 1-5 - Voice only.zip archive was not added. All new videos are Not Posted, including 20 Podcast videos already marked Scheduled in Frame.io. Fathom 72 and later remain held off the posting schedule. vidIQ saved data covered 111 of 113 dashboard catalog posts; fetch stopped after 5 pages (250 reels) because credits ran out. Previous metrics retained for missing posts and null or invalid returned values. No new Instagram posts or Instagram publishing status changes were found. Main Grid still 4. The 13 loose Carina root Zayan Style files are now in Frame.io Recently Deleted; their catalog entries were preserved and nothing was restored. The dashboard Main Grid Queue could not be checked because the dashboard requires login."
+    "Daily sync Dec 31, 2026 morning: live Frame.io check completed for all Carina video folders. Added 70 videos uploaded Dec 30 as 20 separate parents: Fathom 72-86 Post Ready (45 variations) and Podcast Clip 1-5 Post Ready (25 variations). The Podcast Clips 1-5 - Voice only.zip archive was not added. All new videos are Not Posted, including 20 Podcast videos already marked Scheduled in Frame.io. Fathom 72 and later remain held off the posting schedule. vidIQ saved data covered 111 of 113 dashboard catalog posts; fetch stopped after 5 pages (250 reels) because credits ran out. Previous metrics retained for missing posts and null or invalid returned values. No new Instagram posts or Instagram publishing status changes were found. Main Grid still 4. The 13 loose Carina root Zayan Style files are now in Frame.io Recently Deleted; their catalog entries were preserved and nothing was restored. The dashboard Main Grid Queue could not be checked because the dashboard requires login.",
+    "Daily sync Jan 1, 2027 morning: no live Frame.io check was available; used saved Frame.io browser records through Dec 31, 2026 11:44 PM PT. Those records show no newly uploaded Carina reels since the Dec 31 morning dashboard sync. Marked 10 existing Post Ready variations as Trial Reels after publication on Dec 31, 2026, and recorded 24 additional existing scheduled Trial Reels, which remain Not Posted until published. Main Grid still 4. vidIQ saved data covered 111 of 113 previous dashboard catalog posts across all 7 pages (335 reels). Previous metrics retained for missing posts and null or invalid returned values. Instagram analytics did not return the new posts DhoEbzRp6bo (Fathom 62 Post Ready V2) and DhogWs_Oem9 (Fathom 46 Post Ready V2); both have completed vidIQ publication records and verified Frame.io status, and their metrics remain unknown. Previously deleted Frame.io folders and files remain represented by preserved catalog entries. The dashboard Main Grid Queue could not be checked because the dashboard requires login."
   ],
   "reels": [
     {
@@ -1651,14 +1652,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-7-v3.jpg",
           "metrics": {
-            "views": 207,
+            "views": 208,
             "reach": null,
             "likes": 3,
             "comments": 2,
             "shares": 0,
             "saves": 1,
-            "avgWatchTimeSec": 7.48,
-            "avgWatchedPct": 17.814285714285713
+            "avgWatchTimeSec": 7.44,
+            "avgWatchedPct": 17.70952380952381
           },
           "posts": [
             {
@@ -1670,14 +1671,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 207,
+                "views": 208,
                 "reach": null,
                 "likes": 3,
                 "comments": 2,
                 "shares": 0,
                 "saves": 1,
-                "avgWatchTimeSec": 7.48,
-                "avgWatchedPct": 17.814285714285713
+                "avgWatchTimeSec": 7.44,
+                "avgWatchedPct": 17.70952380952381
               }
             }
           ],
@@ -1685,9 +1686,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ Dec 21, 2026); previously unmatched post attached from Dec 20 audio/frame match",
           "postingDate": "2026-12-15T17:16:40Z",
-          "views": 207,
+          "views": 208,
           "saves": 1,
-          "avgWatchTimeSec": 7.48
+          "avgWatchTimeSec": 7.44
         },
         {
           "label": "V4",
@@ -5148,14 +5149,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-28-v2.jpg",
           "metrics": {
-            "views": 117,
+            "views": 118,
             "reach": null,
             "likes": 1,
             "comments": 0,
             "shares": 1,
             "saves": 2,
-            "avgWatchTimeSec": 4.41,
-            "avgWatchedPct": 8.01818181818182
+            "avgWatchTimeSec": 4.38,
+            "avgWatchedPct": 7.956363636363636
           },
           "posts": [
             {
@@ -5167,14 +5168,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 117,
+                "views": 118,
                 "reach": null,
                 "likes": 1,
                 "comments": 0,
                 "shares": 1,
                 "saves": 2,
-                "avgWatchTimeSec": 4.41,
-                "avgWatchedPct": 8.01818181818182
+                "avgWatchTimeSec": 4.38,
+                "avgWatchedPct": 7.956363636363636
               }
             }
           ],
@@ -5183,9 +5184,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T14:01:30Z",
-          "views": 117,
+          "views": 118,
           "saves": 2,
-          "avgWatchTimeSec": 4.41
+          "avgWatchTimeSec": 4.38
         },
         {
           "label": "V2 brand",
@@ -5813,14 +5814,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-33-original.jpg",
           "metrics": {
-            "views": 258,
+            "views": 259,
             "reach": null,
             "likes": 0,
             "comments": 1,
             "shares": 0,
             "saves": 3,
-            "avgWatchTimeSec": 6.69,
-            "avgWatchedPct": 13.119607843137254
+            "avgWatchTimeSec": 6.66,
+            "avgWatchedPct": 13.064705882352944
           },
           "posts": [
             {
@@ -5832,14 +5833,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 258,
+                "views": 259,
                 "reach": null,
                 "likes": 0,
                 "comments": 1,
                 "shares": 0,
                 "saves": 3,
-                "avgWatchTimeSec": 6.69,
-                "avgWatchedPct": 13.119607843137254
+                "avgWatchTimeSec": 6.66,
+                "avgWatchedPct": 13.064705882352944
               }
             }
           ],
@@ -5856,9 +5857,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-16T22:25:28Z",
-          "views": 258,
+          "views": 259,
           "saves": 3,
-          "avgWatchTimeSec": 6.69
+          "avgWatchTimeSec": 6.66
         },
         {
           "label": "V2",
@@ -6560,14 +6561,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-37-original.jpg",
           "metrics": {
-            "views": 204,
+            "views": 206,
             "reach": null,
             "likes": 2,
             "comments": 0,
             "shares": 0,
             "saves": 1,
-            "avgWatchTimeSec": 4.86,
-            "avgWatchedPct": 13.12972972972973
+            "avgWatchTimeSec": 4.95,
+            "avgWatchedPct": 13.367567567567567
           },
           "posts": [
             {
@@ -6579,14 +6580,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 204,
+                "views": 206,
                 "reach": null,
                 "likes": 2,
                 "comments": 0,
                 "shares": 0,
                 "saves": 1,
-                "avgWatchTimeSec": 4.86,
-                "avgWatchedPct": 13.12972972972973
+                "avgWatchTimeSec": 4.95,
+                "avgWatchedPct": 13.367567567567567
               }
             }
           ],
@@ -6595,9 +6596,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-19T22:40:38Z",
-          "views": 204,
+          "views": 206,
           "saves": 1,
-          "avgWatchTimeSec": 4.86
+          "avgWatchTimeSec": 4.95
         },
         {
           "label": "V2",
@@ -7124,14 +7125,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-40-original.jpg",
           "metrics": {
-            "views": 344,
+            "views": 355,
             "reach": null,
-            "likes": 9,
+            "likes": 10,
             "comments": 0,
             "shares": 0,
             "saves": 3,
-            "avgWatchTimeSec": 6.5,
-            "avgWatchedPct": 19.703030303030303
+            "avgWatchTimeSec": 6.45,
+            "avgWatchedPct": 19.554545454545455
           },
           "posts": [
             {
@@ -7143,14 +7144,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 344,
+                "views": 355,
                 "reach": null,
-                "likes": 9,
+                "likes": 10,
                 "comments": 0,
                 "shares": 0,
                 "saves": 3,
-                "avgWatchTimeSec": 6.5,
-                "avgWatchedPct": 19.703030303030303
+                "avgWatchTimeSec": 6.45,
+                "avgWatchedPct": 19.554545454545455
               }
             }
           ],
@@ -7159,9 +7160,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-19T22:50:28Z",
-          "views": 344,
+          "views": 355,
           "saves": 3,
-          "avgWatchTimeSec": 6.5
+          "avgWatchTimeSec": 6.45
         },
         {
           "label": "V2",
@@ -8021,14 +8022,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-43-v5-final-copy.jpg",
           "metrics": {
-            "views": 284,
+            "views": 287,
             "reach": null,
             "likes": 12,
             "comments": 2,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.79,
-            "avgWatchedPct": 10.149122807017545
+            "avgWatchTimeSec": 5.72,
+            "avgWatchedPct": 10.043859649122808
           },
           "posts": [
             {
@@ -8040,14 +8041,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 284,
+                "views": 287,
                 "reach": null,
                 "likes": 12,
                 "comments": 2,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.79,
-                "avgWatchedPct": 10.149122807017545
+                "avgWatchTimeSec": 5.72,
+                "avgWatchedPct": 10.043859649122808
               }
             }
           ],
@@ -8055,9 +8056,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-19T19:04:15Z",
-          "views": 284,
+          "views": 287,
           "saves": 0,
-          "avgWatchTimeSec": 5.79
+          "avgWatchTimeSec": 5.72
         }
       ],
       "sourceClipName": "IMG_9066",
@@ -8250,14 +8251,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-44-v5-final-copy.jpg",
           "metrics": {
-            "views": 301,
+            "views": 302,
             "reach": null,
             "likes": 8,
             "comments": 1,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 7.41,
-            "avgWatchedPct": 10.156164383561643
+            "avgWatchTimeSec": 7.38,
+            "avgWatchedPct": 10.112328767123287
           },
           "posts": [
             {
@@ -8269,14 +8270,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 301,
+                "views": 302,
                 "reach": null,
                 "likes": 8,
                 "comments": 1,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 7.41,
-                "avgWatchedPct": 10.156164383561643
+                "avgWatchTimeSec": 7.38,
+                "avgWatchedPct": 10.112328767123287
               }
             }
           ],
@@ -8284,9 +8285,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-19T22:03:33Z",
-          "views": 301,
+          "views": 302,
           "saves": 0,
-          "avgWatchTimeSec": 7.41
+          "avgWatchTimeSec": 7.38
         }
       ],
       "sourceClipName": "M.MOV",
@@ -8457,14 +8458,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-45-v5-final-copy.jpg",
           "metrics": {
-            "views": 218,
+            "views": 219,
             "reach": null,
             "likes": 6,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.31,
-            "avgWatchedPct": 7.3805555555555555
+            "avgWatchTimeSec": 5.29,
+            "avgWatchedPct": 7.35
           },
           "posts": [
             {
@@ -8476,14 +8477,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 218,
+                "views": 219,
                 "reach": null,
                 "likes": 6,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.31,
-                "avgWatchedPct": 7.3805555555555555
+                "avgWatchTimeSec": 5.29,
+                "avgWatchedPct": 7.35
               }
             }
           ],
@@ -8491,9 +8492,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T20:03:24Z",
-          "views": 218,
+          "views": 219,
           "saves": 0,
-          "avgWatchTimeSec": 5.31
+          "avgWatchTimeSec": 5.29
         },
         {
           "label": "V5 Sit-Down Walk Value (earlier cut)",
@@ -8619,14 +8620,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-46-v2.jpg",
           "metrics": {
-            "views": 277,
+            "views": 280,
             "reach": null,
             "likes": 8,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 8.29,
-            "avgWatchedPct": 14.80892857142857
+            "avgWatchTimeSec": 8.24,
+            "avgWatchedPct": 14.714285714285714
           },
           "posts": [
             {
@@ -8638,14 +8639,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 277,
+                "views": 280,
                 "reach": null,
                 "likes": 8,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 8.29,
-                "avgWatchedPct": 14.80892857142857
+                "avgWatchTimeSec": 8.24,
+                "avgWatchedPct": 14.714285714285714
               }
             }
           ],
@@ -8653,9 +8654,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T22:31:17Z",
-          "views": 277,
+          "views": 280,
           "saves": 0,
-          "avgWatchTimeSec": 8.29
+          "avgWatchTimeSec": 8.24
         },
         {
           "label": "V3 (B-roll)",
@@ -9019,14 +9020,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-48-v3-b-roll.jpg",
           "metrics": {
-            "views": 259,
+            "views": 267,
             "reach": null,
             "likes": 6,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 9.33,
-            "avgWatchedPct": 13.518840579710146
+            "avgWatchTimeSec": 9.11,
+            "avgWatchedPct": 13.208695652173914
           },
           "posts": [
             {
@@ -9038,14 +9039,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 259,
+                "views": 267,
                 "reach": null,
                 "likes": 6,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 9.33,
-                "avgWatchedPct": 13.518840579710146
+                "avgWatchTimeSec": 9.11,
+                "avgWatchedPct": 13.208695652173914
               }
             }
           ],
@@ -9053,9 +9054,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T19:03:45Z",
-          "views": 259,
+          "views": 267,
           "saves": 0,
-          "avgWatchTimeSec": 9.33
+          "avgWatchTimeSec": 9.11
         },
         {
           "label": "V4 (B-roll)",
@@ -9301,14 +9302,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-49-v3-final-copy.jpg",
           "metrics": {
-            "views": 317,
+            "views": 320,
             "reach": null,
             "likes": 7,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 4.98,
-            "avgWatchedPct": 13.113157894736844
+            "avgWatchTimeSec": 4.93,
+            "avgWatchedPct": 12.98421052631579
           },
           "posts": [
             {
@@ -9320,14 +9321,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 317,
+                "views": 320,
                 "reach": null,
                 "likes": 7,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 4.98,
-                "avgWatchedPct": 13.113157894736844
+                "avgWatchTimeSec": 4.93,
+                "avgWatchedPct": 12.98421052631579
               }
             }
           ],
@@ -9335,9 +9336,9 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-20T19:03:43Z",
-          "views": 317,
+          "views": 320,
           "saves": 0,
-          "avgWatchTimeSec": 4.98
+          "avgWatchTimeSec": 4.93
         }
       ],
       "sourceClipName": "DJI 0049",
@@ -9660,14 +9661,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-51-v4-b-roll.jpg",
           "metrics": {
-            "views": 265,
+            "views": 268,
             "reach": null,
             "likes": 6,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.35,
-            "avgWatchedPct": 6.440963855421687
+            "avgWatchTimeSec": 5.3,
+            "avgWatchedPct": 6.385542168674699
           },
           "posts": [
             {
@@ -9679,14 +9680,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 265,
+                "views": 268,
                 "reach": null,
                 "likes": 6,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.35,
-                "avgWatchedPct": 6.440963855421687
+                "avgWatchTimeSec": 5.3,
+                "avgWatchedPct": 6.385542168674699
               }
             }
           ],
@@ -9694,9 +9695,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Instagram post record (vidIQ); Frame.io Internal Status not re-read live",
           "postingDate": "2026-12-20T21:03:06Z",
-          "views": 265,
+          "views": 268,
           "saves": 0,
-          "avgWatchTimeSec": 5.35
+          "avgWatchTimeSec": 5.3
         }
       ],
       "sourceClipName": "DJI 0054",
@@ -10030,14 +10031,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-26-with-music.jpg",
           "metrics": {
-            "views": 252,
+            "views": 255,
             "reach": null,
             "likes": 4,
             "comments": 0,
             "shares": 0,
             "saves": 0,
             "avgWatchTimeSec": 4.91,
-            "avgWatchedPct": 14.866666666666667
+            "avgWatchedPct": 14.878787878787875
           },
           "posts": [
             {
@@ -10049,14 +10050,14 @@
                 "Main Grid"
               ],
               "metrics": {
-                "views": 252,
+                "views": 255,
                 "reach": null,
                 "likes": 4,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
                 "avgWatchTimeSec": 4.91,
-                "avgWatchedPct": 14.866666666666667
+                "avgWatchedPct": 14.878787878787875
               }
             }
           ],
@@ -10064,7 +10065,7 @@
           "postingStatus": "Main Grid",
           "postingStatusBasis": "Frame.io Internal Status = Posted on Main Grid (read Dec 21, 2026 morning)",
           "postingDate": "2026-12-19T21:25:19Z",
-          "views": 252,
+          "views": 255,
           "saves": 0,
           "avgWatchTimeSec": 4.91
         },
@@ -13374,14 +13375,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-37-v2-night-strategy.jpg",
           "metrics": {
-            "views": 187,
+            "views": 191,
             "reach": null,
             "likes": 1,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 4.5,
-            "avgWatchedPct": 24.988888888888887
+            "avgWatchTimeSec": 4.49,
+            "avgWatchedPct": 24.93888888888889
           },
           "posts": [
             {
@@ -13393,14 +13394,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 187,
+                "views": 191,
                 "reach": null,
                 "likes": 1,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 4.5,
-                "avgWatchedPct": 24.988888888888887
+                "avgWatchTimeSec": 4.49,
+                "avgWatchedPct": 24.93888888888889
               }
             }
           ],
@@ -13410,9 +13411,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel DhOLxEthioZ on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
           "postingDate": "2026-12-21T19:03:16.000Z",
-          "views": 187,
+          "views": 191,
           "saves": 0,
-          "avgWatchTimeSec": 4.5
+          "avgWatchTimeSec": 4.49
         }
       ],
       "frameIoFolder": "Carina > Live call (Fathom)",
@@ -13917,14 +13918,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-40-v2-night-strategy.jpg",
           "metrics": {
-            "views": 233,
+            "views": 236,
             "reach": null,
             "likes": 2,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 6.78,
-            "avgWatchedPct": 15.755813953488374
+            "avgWatchTimeSec": 6.7,
+            "avgWatchedPct": 15.579069767441862
           },
           "posts": [
             {
@@ -13936,14 +13937,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 233,
+                "views": 236,
                 "reach": null,
                 "likes": 2,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 6.78,
-                "avgWatchedPct": 15.755813953488374
+                "avgWatchTimeSec": 6.7,
+                "avgWatchedPct": 15.579069767441862
               }
             }
           ],
@@ -13953,9 +13954,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel DhOZYzXBVta on Dec 21, 2026; matched by Monday schedule, caption, and duration. Frame.io Internal Status still not updated to Posted on Trial Reels.",
           "postingDate": "2026-12-21T21:02:20.000Z",
-          "views": 233,
+          "views": 236,
           "saves": 0,
-          "avgWatchTimeSec": 6.78
+          "avgWatchTimeSec": 6.7
         }
       ],
       "frameIoFolder": "Carina > Live call (Fathom)",
@@ -14893,14 +14894,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-6-v2-stop-asking-cold-leads-35k.jpg",
           "metrics": {
-            "views": 305,
+            "views": 307,
             "reach": null,
             "likes": 8,
             "comments": 0,
             "shares": 0,
             "saves": 2,
-            "avgWatchTimeSec": 8.02,
-            "avgWatchedPct": 36.44090909090909
+            "avgWatchTimeSec": 7.95,
+            "avgWatchedPct": 36.127272727272725
           },
           "posts": [
             {
@@ -14912,14 +14913,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 305,
+                "views": 307,
                 "reach": null,
                 "likes": 8,
                 "comments": 0,
                 "shares": 0,
                 "saves": 2,
-                "avgWatchTimeSec": 8.02,
-                "avgWatchedPct": 36.44090909090909
+                "avgWatchTimeSec": 7.95,
+                "avgWatchedPct": 36.127272727272725
               }
             }
           ],
@@ -14929,9 +14930,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel DhROG3Mge8h; matched by caption, hook overlay, and duration. File is not in Frame.io.",
           "postingDate": "2026-12-22T23:21:29.000Z",
-          "views": 305,
+          "views": 307,
           "saves": 2,
-          "avgWatchTimeSec": 8.02
+          "avgWatchTimeSec": 7.95
         }
       ],
       "variationCount": 2,
@@ -15284,14 +15285,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-61-v1.jpg",
           "metrics": {
-            "views": 142,
+            "views": 144,
             "reach": null,
             "likes": 0,
             "comments": 0,
             "shares": 2,
             "saves": 3,
-            "avgWatchTimeSec": 6.5,
-            "avgWatchedPct": 19.687878787878788
+            "avgWatchTimeSec": 6.39,
+            "avgWatchedPct": 19.363636363636363
           },
           "posts": [
             {
@@ -15303,14 +15304,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 142,
+                "views": 144,
                 "reach": null,
                 "likes": 0,
                 "comments": 0,
                 "shares": 2,
                 "saves": 3,
-                "avgWatchTimeSec": 6.5,
-                "avgWatchedPct": 19.687878787878788
+                "avgWatchTimeSec": 6.39,
+                "avgWatchedPct": 19.363636363636363
               }
             }
           ],
@@ -15320,9 +15321,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel DhTVYLMOBk4 on Dec 23, 2026; matched by the Wednesday schedule (Split screen Reel 61 V1 at 11:00 AM PT), duration 33s, and thumbnail frame. Frame.io Internal Status blank as of Dec 24 morning.",
           "postingDate": "2026-12-23T19:03:24.000Z",
-          "views": 142,
+          "views": 144,
           "saves": 3,
-          "avgWatchTimeSec": 6.5
+          "avgWatchTimeSec": 6.39
         }
       ],
       "variationCount": 1,
@@ -17607,14 +17608,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-51-v2-stop-hitting-the-boost-button-music-11-night-strategy.jpg",
           "metrics": {
-            "views": 248,
+            "views": 264,
             "reach": null,
             "likes": 4,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 7.69,
-            "avgWatchedPct": 16.353191489361702
+            "avgWatchTimeSec": 7.65,
+            "avgWatchedPct": 16.28510638297872
           },
           "posts": [
             {
@@ -17626,14 +17627,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 248,
+                "views": 264,
                 "reach": null,
                 "likes": 4,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 7.69,
-                "avgWatchedPct": 16.353191489361702
+                "avgWatchTimeSec": 7.65,
+                "avgWatchedPct": 16.28510638297872
               }
             }
           ],
@@ -17643,9 +17644,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Saturday Dec 26 4:31 PM PT Trial Reel. Frame.io Post Ready Internal Status Posted on Trial Reels; duration and thumbnail match Fathom 51 V2.",
           "postingDate": "2026-12-27T00:31:07.000Z",
-          "views": 248,
+          "views": 264,
           "saves": 0,
-          "avgWatchTimeSec": 7.69
+          "avgWatchTimeSec": 7.65
         }
       ],
       "variationCount": 2,
@@ -19091,14 +19092,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-66-v1-organic-only-is-a-never-ending-cycle-music-night-strategy.jpg",
           "metrics": {
-            "views": 138,
+            "views": 158,
             "reach": null,
             "likes": 2,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 5.26,
-            "avgWatchedPct": 14.229729729729728
+            "avgWatchTimeSec": 5.23,
+            "avgWatchedPct": 14.124324324324323
           },
           "posts": [
             {
@@ -19110,14 +19111,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 138,
+                "views": 158,
                 "reach": null,
                 "likes": 2,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 5.26,
-                "avgWatchedPct": 14.229729729729728
+                "avgWatchTimeSec": 5.23,
+                "avgWatchedPct": 14.124324324324323
               }
             }
           ],
@@ -19127,9 +19128,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Sunday Dec 27 4:30 PM PT Trial Reel. Audio match 0.991 to Fathom 66 V1.",
           "postingDate": "2026-12-28T00:30:33.000Z",
-          "views": 138,
+          "views": 158,
           "saves": 0,
-          "avgWatchTimeSec": 5.26
+          "avgWatchTimeSec": 5.23
         },
         {
           "label": "V2",
@@ -19890,14 +19891,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-2-tof-v2.jpg",
           "metrics": {
-            "views": 246,
+            "views": 256,
             "reach": null,
             "likes": 7,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 6.26,
-            "avgWatchedPct": 9.7890625
+            "avgWatchTimeSec": 6.19,
+            "avgWatchedPct": 9.6671875
           },
           "posts": [
             {
@@ -19909,14 +19910,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 246,
+                "views": 256,
                 "reach": null,
                 "likes": 7,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 6.26,
-                "avgWatchedPct": 9.7890625
+                "avgWatchTimeSec": 6.19,
+                "avgWatchedPct": 9.6671875
               }
             }
           ],
@@ -19926,9 +19927,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Saturday Dec 26 2:30 PM PT Trial Reel. Matched by the scheduled slot (Reel 2 TOF V2), duration 64s, and thumbnail overlay.",
           "postingDate": "2026-12-26T22:30:48.000Z",
-          "views": 246,
+          "views": 256,
           "saves": 0,
-          "avgWatchTimeSec": 6.26
+          "avgWatchTimeSec": 6.19
         },
         {
           "label": "V3",
@@ -20395,14 +20396,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-5-tof-v2.jpg",
           "metrics": {
-            "views": 192,
+            "views": 205,
             "reach": null,
-            "likes": 1,
+            "likes": 2,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 3.67,
-            "avgWatchedPct": 5.170422535211268
+            "avgWatchTimeSec": 3.85,
+            "avgWatchedPct": 5.418309859154929
           },
           "posts": [
             {
@@ -20414,14 +20415,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 192,
+                "views": 205,
                 "reach": null,
-                "likes": 1,
+                "likes": 2,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 3.67,
-                "avgWatchedPct": 5.170422535211268
+                "avgWatchTimeSec": 3.85,
+                "avgWatchedPct": 5.418309859154929
               }
             }
           ],
@@ -20431,9 +20432,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Sunday Dec 27 2:30 PM PT Trial Reel. Audio match 0.988 to Reel 5 - TOF - V2.",
           "postingDate": "2026-12-27T22:30:49.000Z",
-          "views": 192,
+          "views": 205,
           "saves": 0,
-          "avgWatchTimeSec": 3.67
+          "avgWatchTimeSec": 3.85
         },
         {
           "label": "V3",
@@ -20572,15 +20573,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "37c102ff-af68-488a-b682-677633539d1a",
+              "state": "scheduled",
+              "plannedFor": "2027-01-01T20:55:00Z",
+              "caption": "I keep seeing viral content that won't convert the buyers I actually want.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Reel 6 - TOF - V3.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 12:55 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 12:55 PM (2027) PT",
+          "plannedCaption": "I keep seeing viral content that won't convert the buyers I actually want."
         }
       ],
       "variationCount": 2,
@@ -20663,15 +20674,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "062e2518-5d12-4996-b145-c29bd0d2fee4",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T23:43:00Z",
+              "caption": "God created us to build and multiply, and I don't believe we're meant to settle.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Reel 7 - TOF - V3.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 3:43 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 3:43 PM (2027) PT",
+          "plannedCaption": "God created us to build and multiply, and I don't believe we're meant to settle."
         }
       ],
       "variationCount": 2,
@@ -20830,15 +20851,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "4594f7ca-2cf1-4dbd-b149-eff97bd62ea4",
+              "state": "scheduled",
+              "plannedFor": "2027-01-03T01:15:00Z",
+              "caption": "I never chase the money in my business.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Reel 9 - TOF - V3.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 5:15 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 5:15 PM (2027) PT",
+          "plannedCaption": "I never chase the money in my business."
         }
       ],
       "variationCount": 3,
@@ -20932,14 +20963,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-10-tof-v2.jpg",
           "metrics": {
-            "views": 405,
+            "views": 424,
             "reach": null,
             "likes": 8,
             "comments": 0,
             "shares": 2,
             "saves": 1,
-            "avgWatchTimeSec": 8.59,
-            "avgWatchedPct": 12.091549295774648
+            "avgWatchTimeSec": 8.41,
+            "avgWatchedPct": 11.847887323943665
           },
           "posts": [
             {
@@ -20951,14 +20982,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 405,
+                "views": 424,
                 "reach": null,
                 "likes": 8,
                 "comments": 0,
                 "shares": 2,
                 "saves": 1,
-                "avgWatchTimeSec": 8.59,
-                "avgWatchedPct": 12.091549295774648
+                "avgWatchTimeSec": 8.41,
+                "avgWatchedPct": 11.847887323943665
               }
             }
           ],
@@ -20968,9 +20999,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Sunday Dec 27 3:05 PM PT Trial Reel. Audio match 0.977 to Reel 10 - TOF - V2.",
           "postingDate": "2026-12-27T23:05:21.000Z",
-          "views": 405,
+          "views": 424,
           "saves": 1,
-          "avgWatchTimeSec": 8.59
+          "avgWatchTimeSec": 8.41
         },
         {
           "label": "V3",
@@ -20998,15 +21029,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "e19e7934-313d-4b4d-a4ec-3034d9d3c86b",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T20:21:00Z",
+              "caption": "I stopped rebuilding the offer, because the positioning was what needed fixing.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Reel 10 - TOF - V3.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 12:21 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 12:21 PM (2027) PT",
+          "plannedCaption": "I stopped rebuilding the offer, because the positioning was what needed fixing."
         },
         {
           "label": "V4",
@@ -21034,15 +21075,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "398ccfe9-ae0a-402a-adbd-b2b9d2ce6374",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T22:45:00Z",
+              "caption": "I stopped rebuilding the offer, because the positioning was what needed fixing.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Reel 10 - TOF - V4.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 2:45 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 2:45 PM (2027) PT",
+          "plannedCaption": "I stopped rebuilding the offer, because the positioning was what needed fixing."
         }
       ],
       "variationCount": 4,
@@ -21126,15 +21177,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "57841750-dcab-474a-a406-c6e3a44e8038",
+              "state": "scheduled",
+              "plannedFor": "2027-01-01T19:13:00Z",
+              "caption": "My content closed this deal for me, with no pitch and no objections.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 41 - V3.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 11:13 AM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 11:13 AM (2027) PT",
+          "plannedCaption": "My content closed this deal for me, with no pitch and no objections."
         }
       ],
       "variationCount": 2,
@@ -21217,15 +21278,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "71a839f5-4501-409b-b918-385418765d48",
+              "state": "scheduled",
+              "plannedFor": "2027-01-05T19:57:00Z",
+              "caption": "I won't get on a call with a cold lead, because they've already watched me.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 42 - V2.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 5 11:57 AM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 5 11:57 AM (2027) PT",
+          "plannedCaption": "I won't get on a call with a cold lead, because they've already watched me."
         },
         {
           "label": "V3",
@@ -21308,15 +21379,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "0ebe770a-8ff6-4a8a-821b-e68747375f98",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T19:17:00Z",
+              "caption": "I want people to come onto a call already feeling helped by the value I share.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 43 - V1.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 11:17 AM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 11:17 AM (2027) PT",
+          "plannedCaption": "I want people to come onto a call already feeling helped by the value I share."
         },
         {
           "label": "V1 (1)",
@@ -21435,35 +21516,55 @@
           "filePath": null,
           "durationSec": null,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I'll never teach clients to out-close leads, because the funnel does the selling.",
           "musicTrack": null,
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-31T19:09:04.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/Dhn8TOMSe7-/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-44-v2.jpg",
           "metrics": {
-            "views": null,
+            "views": 3,
             "reach": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 1.17,
+            "avgWatchedPct": 4.160714285714286
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "Dhn8TOMSe7-",
+              "instagramUrl": "https://www.instagram.com/reel/Dhn8TOMSe7-/",
+              "postedAt": "2026-12-31T19:09:04.000Z",
+              "caption": "I'll never teach clients to out-close leads, because the funnel does the selling.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 3,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 1.17,
+                "avgWatchedPct": 4.160714285714286
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel Dhn8TOMSe7- on Dec 31, 2026 11:09 AM PT. Matched to Fathom 44 - V2.mp4 in Carina > 1 - POST- READY by vidIQ post ID 35b5ffea-b45a-4803-988f-047377455dde and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels.",
+          "postingDate": "2026-12-31T19:09:04.000Z",
+          "views": 3,
+          "saves": 0,
+          "avgWatchTimeSec": 1.17
         },
         {
           "label": "V3",
@@ -21491,22 +21592,32 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "951acc34-3f8d-471b-a5a8-f121ed4f7bb3",
+              "state": "scheduled",
+              "plannedFor": "2027-01-04T00:19:00Z",
+              "caption": "I'll never teach clients to out-close leads, because the funnel does the selling.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 44 - V3.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 3 4:19 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 3 4:19 PM (2027) PT",
+          "plannedCaption": "I'll never teach clients to out-close leads, because the funnel does the selling."
         }
       ],
       "variationCount": 3,
-      "postedVariationCount": 1,
+      "postedVariationCount": 2,
       "postingStatusCounts": {
-        "Trial Reels": 1,
-        "Not Posted": 2
+        "Trial Reels": 2,
+        "Not Posted": 1
       }
     },
     {
@@ -21603,15 +21714,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "cd382578-eac0-4e9b-9fb4-0ffcecc2dba4",
+              "state": "scheduled",
+              "plannedFor": "2027-01-01T19:47:00Z",
+              "caption": "On a call with Gabriel, we found that only about 10 to 12 percent of the people who visit a profile from a follower ad actually follow.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 45 - V2.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 11:47 AM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 11:47 AM (2027) PT",
+          "plannedCaption": "On a call with Gabriel, we found that only about 10 to 12 percent of the people who visit a profile from a follower ad actually follow."
         },
         {
           "label": "V3",
@@ -21639,15 +21760,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "a9852371-6808-4089-93a7-76f02a5dfc3f",
+              "state": "scheduled",
+              "plannedFor": "2027-01-05T00:15:00Z",
+              "caption": "On a call with Gabriel, we found that only about 10 to 12 percent of the people who visit a profile from a follower ad actually follow.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 45 - V3.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 4 4:15 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 4 4:15 PM (2027) PT",
+          "plannedCaption": "On a call with Gabriel, we found that only about 10 to 12 percent of the people who visit a profile from a follower ad actually follow."
         }
       ],
       "variationCount": 3,
@@ -21731,13 +21862,13 @@
           "filePath": null,
           "durationSec": null,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I'd rather someone watch about 15 pieces of my content before I ever send them to a VSL, because by then they already trust me.",
           "musicTrack": null,
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2027-01-01T00:23:35.931869Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhogWs_Oem9/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-46-v2.jpg",
           "metrics": {
@@ -21750,13 +21881,33 @@
             "avgWatchTimeSec": null,
             "avgWatchedPct": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhogWs_Oem9",
+              "instagramUrl": "https://www.instagram.com/reel/DhogWs_Oem9/",
+              "postedAt": "2027-01-01T00:23:35.931869Z",
+              "caption": "I'd rather someone watch about 15 pieces of my content before I ever send them to a VSL, because by then they already trust me.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": null,
+                "reach": null,
+                "likes": null,
+                "comments": null,
+                "shares": null,
+                "saves": null,
+                "avgWatchTimeSec": null,
+                "avgWatchedPct": null
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhogWs_Oem9 on Dec 31, 2026 4:23 PM PT. Matched to Fathom 46 - V2.mp4 in Carina > 1 - POST- READY by vidIQ post ID 3570962e-ad4b-4ade-beda-030eab5cb076 and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels. Instagram analytics did not return this post; posting time is the vidIQ publication completion time, and metrics are unknown.",
+          "postingDate": "2027-01-01T00:23:35.931869Z",
           "views": null,
           "saves": null,
           "avgWatchTimeSec": null
@@ -21787,22 +21938,32 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "e077a253-8591-4cba-83a6-5cadb73a34d8",
+              "state": "scheduled",
+              "plannedFor": "2027-01-06T00:23:00Z",
+              "caption": "I'd rather someone watch about 15 pieces of my content before I ever send them to a VSL, because by then they already trust me.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 46 - V3.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 5 4:23 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 5 4:23 PM (2027) PT",
+          "plannedCaption": "I'd rather someone watch about 15 pieces of my content before I ever send them to a VSL, because by then they already trust me."
         }
       ],
       "variationCount": 3,
-      "postedVariationCount": 1,
+      "postedVariationCount": 2,
       "postingStatusCounts": {
-        "Trial Reels": 1,
-        "Not Posted": 2
+        "Trial Reels": 2,
+        "Not Posted": 1
       }
     },
     {
@@ -21843,15 +22004,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "681f81d6-dce7-4f23-8f27-ceeb429e2e98",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T20:53:00Z",
+              "caption": "Praying with Gabriel reminded me that every partner is more than a client to me.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 48 - V1.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 12:53 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 12:53 PM (2027) PT",
+          "plannedCaption": "Praying with Gabriel reminded me that every partner is more than a client to me."
         },
         {
           "label": "V2",
@@ -21879,15 +22050,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "430d6576-4d72-4eb0-9680-a165c809d48e",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T23:15:00Z",
+              "caption": "Praying with Gabriel reminded me that every partner is more than a client to me.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 48 - V2.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 3:15 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 3:15 PM (2027) PT",
+          "plannedCaption": "Praying with Gabriel reminded me that every partner is more than a client to me."
         }
       ],
       "variationCount": 2,
@@ -21970,13 +22151,13 @@
           "filePath": "/home/box/Downloads/Fathom 62 - V2.mp4",
           "durationSec": 25.8,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I still doubt every decision I make, unless I keep moving forward.",
           "musicTrack": null,
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-31T20:19:46.787386Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhoEbzRp6bo/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/fathom-62-v2.jpg",
           "metrics": {
@@ -21989,23 +22170,42 @@
             "avgWatchTimeSec": null,
             "avgWatchedPct": null
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhoEbzRp6bo",
+              "instagramUrl": "https://www.instagram.com/reel/DhoEbzRp6bo/",
+              "postedAt": "2026-12-31T20:19:46.787386Z",
+              "caption": "I still doubt every decision I make, unless I keep moving forward.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": null,
+                "reach": null,
+                "likes": null,
+                "comments": null,
+                "shares": null,
+                "saves": null,
+                "avgWatchTimeSec": null,
+                "avgWatchedPct": null
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhoEbzRp6bo on Dec 31, 2026 12:19 PM PT. Matched to Fathom 62 - V2.mp4 in Carina > 1 - POST- READY by vidIQ post ID f6e1b81d-21e7-4334-8e75-b56884474a1c and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels. Instagram analytics did not return this post; posting time is the vidIQ publication completion time, and metrics are unknown.",
+          "postingDate": "2026-12-31T20:19:46.787386Z",
           "views": null,
           "saves": null,
           "avgWatchTimeSec": null
         }
       ],
       "variationCount": 2,
-      "postedVariationCount": 1,
+      "postedVariationCount": 2,
       "postingStatusCounts": {
-        "Trial Reels": 1,
-        "Not Posted": 1
+        "Trial Reels": 2
       }
     },
     {
@@ -22046,15 +22246,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "b8628b43-88b1-403e-8f58-9e505b731623",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T01:13:00Z",
+              "caption": "I'd rather get the right pieces in place quickly than spend months figuring it out alone.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Fathom 63 - V2.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on Dec 26, 2026. Added in the Dec 28 dashboard sync. Post Ready cut, separate from the earlier Night Strategy file with the same number.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io status does not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 5:13 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 5:13 PM (2027) PT",
+          "plannedCaption": "I'd rather get the right pieces in place quickly than spend months figuring it out alone."
         },
         {
           "label": "V3",
@@ -22867,15 +23077,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "de40428c-d54f-4900-aef1-395e33038781",
+              "state": "scheduled",
+              "plannedFor": "2027-01-01T20:23:00Z",
+              "caption": "I keep seeing clients send cold traffic to a long VSL and then wonder why their leads show up cold on the call.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Split screen - Reel 62 - V3 - Radiohead - 1.15x.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 62. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 12:23 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 12:23 PM (2027) PT",
+          "plannedCaption": "I keep seeing clients send cold traffic to a long VSL and then wonder why their leads show up cold on the call."
         }
       ],
       "variationCount": 3,
@@ -23035,15 +23255,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "71cc9b11-e7ea-4a1d-9256-c324d37d7e37",
+              "state": "scheduled",
+              "plannedFor": "2027-01-03T00:25:00Z",
+              "caption": "Nobody pays you high ticket because of one reel, they pay because they've already spent hours watching you before they ever reach out.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Split screen - Reel 63 - V3 - Clench - 1.15x.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 63. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 4:25 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 4:25 PM (2027) PT",
+          "plannedCaption": "Nobody pays you high ticket because of one reel, they pay because they've already spent hours watching you before they ever reach out."
         }
       ],
       "variationCount": 3,
@@ -23071,41 +23301,61 @@
           "filePath": "/home/box/Downloads/Split screen - Reel 64 - V3 - Bliss - 1.15x.mp4",
           "durationSec": 27.18,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I keep posting because the content I put out keeps compounding into an asset for me.",
           "musicTrack": "Bliss",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2027-01-01T01:11:53.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/Dhol4O4CbKS/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-64-post-ready-v3-bliss.jpg",
           "metrics": {
-            "views": null,
+            "views": 129,
             "reach": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "likes": 1,
+            "comments": 0,
+            "shares": 0,
+            "saves": 3,
+            "avgWatchTimeSec": 3.68,
+            "avgWatchedPct": 13.61851851851852
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "Dhol4O4CbKS",
+              "instagramUrl": "https://www.instagram.com/reel/Dhol4O4CbKS/",
+              "postedAt": "2027-01-01T01:11:53.000Z",
+              "caption": "I keep posting because the content I put out keeps compounding into an asset for me.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 129,
+                "reach": null,
+                "likes": 1,
+                "comments": 0,
+                "shares": 0,
+                "saves": 3,
+                "avgWatchTimeSec": 3.68,
+                "avgWatchedPct": 13.61851851851852
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 64. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel Dhol4O4CbKS on Dec 31, 2026 5:11 PM PT. Matched to Split screen - Reel 64 - V3 - Bliss - 1.15x.mp4 in Carina > 1 - POST- READY by vidIQ post ID fa1cc2d7-6a89-4a94-a92f-2534b4a26467 and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels.",
+          "postingDate": "2027-01-01T01:11:53.000Z",
+          "views": 129,
+          "saves": 3,
+          "avgWatchTimeSec": 3.68
         }
       ],
       "variationCount": 1,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 1
+        "Trial Reels": 1
       }
     },
     {
@@ -23182,35 +23432,55 @@
           "filePath": "/home/box/Downloads/Split screen - Reel 65 - V2 - Bliss - 1.15x.mp4",
           "durationSec": 53.86,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I still post organically, but I don't rely on it, because some months it just dips and you can't predict the algorithm.",
           "musicTrack": "Bliss",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-31T23:09:48.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhoX48xqsH1/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-65-post-ready-v2-bliss.jpg",
           "metrics": {
-            "views": null,
+            "views": 128,
             "reach": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "likes": 4,
+            "comments": 0,
+            "shares": 0,
+            "saves": 2,
+            "avgWatchTimeSec": 4.94,
+            "avgWatchedPct": 9.316981132075473
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhoX48xqsH1",
+              "instagramUrl": "https://www.instagram.com/reel/DhoX48xqsH1/",
+              "postedAt": "2026-12-31T23:09:48.000Z",
+              "caption": "I still post organically, but I don't rely on it, because some months it just dips and you can't predict the algorithm.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 128,
+                "reach": null,
+                "likes": 4,
+                "comments": 0,
+                "shares": 0,
+                "saves": 2,
+                "avgWatchTimeSec": 4.94,
+                "avgWatchedPct": 9.316981132075473
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 65. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhoX48xqsH1 on Dec 31, 2026 3:09 PM PT. Matched to Split screen - Reel 65 - V2 - Bliss - 1.15x.mp4 in Carina > 1 - POST- READY by vidIQ post ID b2f08495-b2d9-4b14-a2dd-95c31c5633d6 and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels.",
+          "postingDate": "2026-12-31T23:09:48.000Z",
+          "views": 128,
+          "saves": 2,
+          "avgWatchTimeSec": 4.94
         },
         {
           "label": "V3",
@@ -23238,22 +23508,32 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "597ae328-a5fc-4222-ad73-3b7fb7a154b4",
+              "state": "scheduled",
+              "plannedFor": "2027-01-01T23:11:00Z",
+              "caption": "I still post organically, but I don't rely on it, because some months it just dips and you can't predict the algorithm.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Split screen - Reel 65 - V3 - Radiohead - 1.15x.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 65. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 3:11 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 3:11 PM (2027) PT",
+          "plannedCaption": "I still post organically, but I don't rely on it, because some months it just dips and you can't predict the algorithm."
         }
       ],
       "variationCount": 3,
-      "postedVariationCount": 1,
+      "postedVariationCount": 2,
       "postingStatusCounts": {
-        "Trial Reels": 1,
-        "Not Posted": 2
+        "Trial Reels": 2,
+        "Not Posted": 1
       }
     },
     {
@@ -23284,14 +23564,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-66-post-ready-v1-bliss.jpg",
           "metrics": {
-            "views": 176,
+            "views": 195,
             "reach": null,
             "likes": 3,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 3.52,
-            "avgWatchedPct": 9.772222222222222
+            "avgWatchTimeSec": 3.63,
+            "avgWatchedPct": 10.083333333333332
           },
           "posts": [
             {
@@ -23303,14 +23583,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 176,
+                "views": 195,
                 "reach": null,
                 "likes": 3,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 3.52,
-                "avgWatchedPct": 9.772222222222222
+                "avgWatchTimeSec": 3.63,
+                "avgWatchedPct": 10.083333333333332
               }
             }
           ],
@@ -23320,9 +23600,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel Dhi_FGTzb2N on Dec 29, 2026 12:56 PM PT. Matched to Split screen - Reel 66 - V1 - Bliss - 1.15x.mp4 in Carina > 1 - POST- READY by vidIQ post ID and the Dec 29 evening Frame.io sync records, which list Published / Posted on Trial Reels.",
           "postingDate": "2026-12-29T20:56:47.000Z",
-          "views": 176,
+          "views": 195,
           "saves": 0,
-          "avgWatchTimeSec": 3.52
+          "avgWatchTimeSec": 3.63
         },
         {
           "label": "V2",
@@ -23330,35 +23610,55 @@
           "filePath": "/home/box/Downloads/Split screen - Reel 66 - V2 - Radiohead - 1.15x.mp4",
           "durationSec": 25.41,
           "overlayHook": null,
-          "caption": null,
+          "caption": "A cheap VSL call is still a cold call when people show up not knowing who you are or what you do.",
           "musicTrack": "Radiohead",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-31T22:14:59.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhoReoJOvsV/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-66-post-ready-v2-radiohead.jpg",
           "metrics": {
-            "views": null,
+            "views": 114,
             "reach": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 2,
+            "avgWatchTimeSec": 3.29,
+            "avgWatchedPct": 13.152
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhoReoJOvsV",
+              "instagramUrl": "https://www.instagram.com/reel/DhoReoJOvsV/",
+              "postedAt": "2026-12-31T22:14:59.000Z",
+              "caption": "A cheap VSL call is still a cold call when people show up not knowing who you are or what you do.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 114,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 2,
+                "avgWatchTimeSec": 3.29,
+                "avgWatchedPct": 13.152
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 66. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhoReoJOvsV on Dec 31, 2026 2:14 PM PT. Matched to Split screen - Reel 66 - V2 - Radiohead - 1.15x.mp4 in Carina > 1 - POST- READY by vidIQ post ID e9aea8eb-f5f2-4c11-a7c8-d6898d465b3b and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels.",
+          "postingDate": "2026-12-31T22:14:59.000Z",
+          "views": 114,
+          "saves": 2,
+          "avgWatchTimeSec": 3.29
         },
         {
           "label": "V3",
@@ -23386,22 +23686,32 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "adf95d2e-5086-4fed-a125-771d73884bea",
+              "state": "scheduled",
+              "plannedFor": "2027-01-01T22:17:00Z",
+              "caption": "A cheap VSL call is still a cold call when people show up not knowing who you are or what you do.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Split screen - Reel 66 - V3 - Clench - 1.15x.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 66. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 2:17 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 2:17 PM (2027) PT",
+          "plannedCaption": "A cheap VSL call is still a cold call when people show up not knowing who you are or what you do."
         }
       ],
       "variationCount": 3,
-      "postedVariationCount": 1,
+      "postedVariationCount": 2,
       "postingStatusCounts": {
-        "Trial Reels": 1,
-        "Not Posted": 2
+        "Trial Reels": 2,
+        "Not Posted": 1
       }
     },
     {
@@ -23432,14 +23742,14 @@
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-67-post-ready-v1-radiohead.jpg",
           "metrics": {
-            "views": 85,
+            "views": 157,
             "reach": null,
-            "likes": 0,
+            "likes": 3,
             "comments": 0,
             "shares": 0,
             "saves": 0,
-            "avgWatchTimeSec": 2.07,
-            "avgWatchedPct": 4.608888888888889
+            "avgWatchTimeSec": 3.99,
+            "avgWatchedPct": 8.86
           },
           "posts": [
             {
@@ -23451,14 +23761,14 @@
                 "Trial Reel"
               ],
               "metrics": {
-                "views": 85,
+                "views": 157,
                 "reach": null,
-                "likes": 0,
+                "likes": 3,
                 "comments": 0,
                 "shares": 0,
                 "saves": 0,
-                "avgWatchTimeSec": 2.07,
-                "avgWatchedPct": 4.608888888888889
+                "avgWatchTimeSec": 3.99,
+                "avgWatchedPct": 8.86
               }
             }
           ],
@@ -23468,9 +23778,9 @@
           "postingStatus": "Trial Reels",
           "postingStatusBasis": "Published as Instagram Trial Reel DhjIzqwBg-K on Dec 29, 2026 2:23 PM PT. Matched to Split screen - Reel 67 - V1 - Radiohead - 1.15x.mp4 in Carina > 1 - POST- READY by vidIQ post ID and the Dec 29 evening Frame.io sync records, which list Published / Posted on Trial Reels.",
           "postingDate": "2026-12-29T22:23:28.000Z",
-          "views": 85,
+          "views": 157,
           "saves": 0,
-          "avgWatchTimeSec": 2.07
+          "avgWatchTimeSec": 3.99
         },
         {
           "label": "V2",
@@ -23478,35 +23788,55 @@
           "filePath": "/home/box/Downloads/Split screen - Reel 67 - V2 - Clench - 1.15x.mp4",
           "durationSec": 29.05,
           "overlayHook": null,
-          "caption": null,
+          "caption": "Instagram stories are the most personal thing I post, and copying another founder's stories just builds their brand instead of yours.",
           "musicTrack": "Clench",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-31T22:41:38.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhoUr76BztW/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-67-post-ready-v2-clench.jpg",
           "metrics": {
-            "views": null,
+            "views": 31,
             "reach": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 2.38,
+            "avgWatchedPct": 8.224137931034482
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhoUr76BztW",
+              "instagramUrl": "https://www.instagram.com/reel/DhoUr76BztW/",
+              "postedAt": "2026-12-31T22:41:38.000Z",
+              "caption": "Instagram stories are the most personal thing I post, and copying another founder's stories just builds their brand instead of yours.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 31,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 2.38,
+                "avgWatchedPct": 8.224137931034482
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 67. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhoUr76BztW on Dec 31, 2026 2:41 PM PT. Matched to Split screen - Reel 67 - V2 - Clench - 1.15x.mp4 in Carina > 1 - POST- READY by vidIQ post ID a747f9c0-4dc8-46ea-8938-6b6f73b3db7d and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels.",
+          "postingDate": "2026-12-31T22:41:38.000Z",
+          "views": 31,
+          "saves": 0,
+          "avgWatchTimeSec": 2.38
         },
         {
           "label": "V3",
@@ -23534,22 +23864,32 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "cdaeb48a-384c-42c2-aceb-9238c75a504e",
+              "state": "scheduled",
+              "plannedFor": "2027-01-01T22:43:00Z",
+              "caption": "Instagram stories are the most personal thing I post, and copying another founder's stories just builds their brand instead of yours.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Split screen - Reel 67 - V3 - Bliss - 1.15x.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 67. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 2:43 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 2:43 PM (2027) PT",
+          "plannedCaption": "Instagram stories are the most personal thing I post, and copying another founder's stories just builds their brand instead of yours."
         }
       ],
       "variationCount": 3,
-      "postedVariationCount": 1,
+      "postedVariationCount": 2,
       "postingStatusCounts": {
-        "Trial Reels": 1,
-        "Not Posted": 2
+        "Trial Reels": 2,
+        "Not Posted": 1
       }
     },
     {
@@ -23626,35 +23966,55 @@
           "filePath": "/home/box/Downloads/Split screen - Reel 68 - V2 - Bliss - 1.15x.mp4",
           "durationSec": 45.16,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I don't chase viral content, because marketing to people who just want the lifestyle attracts buyers who can't buy.",
           "musicTrack": "Bliss",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-31T23:37:38.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhobGqLHgo9/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-68-post-ready-v2-bliss.jpg",
           "metrics": {
-            "views": null,
+            "views": 42,
             "reach": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 3.02,
+            "avgWatchedPct": 6.722222222222222
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhobGqLHgo9",
+              "instagramUrl": "https://www.instagram.com/reel/DhobGqLHgo9/",
+              "postedAt": "2026-12-31T23:37:38.000Z",
+              "caption": "I don't chase viral content, because marketing to people who just want the lifestyle attracts buyers who can't buy.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 42,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 3.02,
+                "avgWatchedPct": 6.722222222222222
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 68. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhobGqLHgo9 on Dec 31, 2026 3:37 PM PT. Matched to Split screen - Reel 68 - V2 - Bliss - 1.15x.mp4 in Carina > 1 - POST- READY by vidIQ post ID 34c0c50d-020a-4209-b8d5-82ed7fe2b343 and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels.",
+          "postingDate": "2026-12-31T23:37:38.000Z",
+          "views": 42,
+          "saves": 0,
+          "avgWatchTimeSec": 3.02
         },
         {
           "label": "V3",
@@ -23682,22 +24042,32 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "ccf383ee-a520-47a7-af59-ce75b23a3139",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T22:15:00Z",
+              "caption": "I don't chase viral content, because marketing to people who just want the lifestyle attracts buyers who can't buy.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Split screen - Reel 68 - V3 - Radiohead - 1.15x.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 68. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 2:15 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 2:15 PM (2027) PT",
+          "plannedCaption": "I don't chase viral content, because marketing to people who just want the lifestyle attracts buyers who can't buy."
         }
       ],
       "variationCount": 3,
-      "postedVariationCount": 1,
+      "postedVariationCount": 2,
       "postingStatusCounts": {
-        "Trial Reels": 1,
-        "Not Posted": 2
+        "Trial Reels": 2,
+        "Not Posted": 1
       }
     },
     {
@@ -23718,35 +24088,55 @@
           "filePath": "/home/box/Downloads/Split screen - Reel 69 - V1 - Bliss - 1.15x.mp4",
           "durationSec": 31.74,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I don't want follower ads bringing me people who aren't interested in taking action.",
           "musicTrack": "Bliss",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-31T20:52:58.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhoIPHAPUE5/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-69-post-ready-v1-bliss.jpg",
           "metrics": {
-            "views": null,
+            "views": 118,
             "reach": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "likes": 0,
+            "comments": 0,
+            "shares": 1,
+            "saves": 0,
+            "avgWatchTimeSec": 3.92,
+            "avgWatchedPct": 12.651612903225807
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhoIPHAPUE5",
+              "instagramUrl": "https://www.instagram.com/reel/DhoIPHAPUE5/",
+              "postedAt": "2026-12-31T20:52:58.000Z",
+              "caption": "I don't want follower ads bringing me people who aren't interested in taking action.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 118,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 1,
+                "saves": 0,
+                "avgWatchTimeSec": 3.92,
+                "avgWatchedPct": 12.651612903225807
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 69. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhoIPHAPUE5 on Dec 31, 2026 12:52 PM PT. Matched to Split screen - Reel 69 - V1 - Bliss - 1.15x.mp4 in Carina > 1 - POST- READY by vidIQ post ID b21f4aa7-fad8-415b-8c93-49ae8e9ed2c1 and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels.",
+          "postingDate": "2026-12-31T20:52:58.000Z",
+          "views": 118,
+          "saves": 0,
+          "avgWatchTimeSec": 3.92
         },
         {
           "label": "V2",
@@ -23774,15 +24164,25 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "31e6ca66-6afe-4d2f-b1c0-c593930b9846",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T00:27:00Z",
+              "caption": "I don't want follower ads bringing me people who aren't interested in taking action.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Split screen - Reel 69 - V2 - Radiohead - 1.15x.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 69. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 4:27 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 4:27 PM (2027) PT",
+          "plannedCaption": "I don't want follower ads bringing me people who aren't interested in taking action."
         },
         {
           "label": "V3",
@@ -23810,21 +24210,32 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "7e195e59-071b-44a0-8956-4229e6a2ba8a",
+              "state": "scheduled",
+              "plannedFor": "2027-01-02T19:49:00Z",
+              "caption": "I don't want follower ads bringing me people who aren't interested in taking action.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Split screen - Reel 69 - V3 - Clench - 1.15x.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 69. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 2 11:49 AM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 2 11:49 AM (2027) PT",
+          "plannedCaption": "I don't want follower ads bringing me people who aren't interested in taking action."
         }
       ],
       "variationCount": 3,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 3
+        "Trial Reels": 1,
+        "Not Posted": 2
       }
     },
     {
@@ -23845,35 +24256,55 @@
           "filePath": "/home/box/Downloads/Split screen - Reel 71 - V2 - Bliss - 1.15x.mp4",
           "durationSec": 30.74,
           "overlayHook": null,
-          "caption": null,
+          "caption": "I'd rather move on to more value the next day than leave people stuck on an offer.",
           "musicTrack": "Bliss",
           "statuses": [
-            "Queue"
+            "Trial Reel"
           ],
-          "postedAt": null,
-          "instagramUrl": null,
+          "postedAt": "2026-12-31T19:46:55.000Z",
+          "instagramUrl": "https://www.instagram.com/reel/DhoAZC7yLsU/",
           "frameIoUrl": null,
           "thumbnailFile": "thumbs/reel-71-post-ready-v2-bliss.jpg",
           "metrics": {
-            "views": null,
+            "views": 18,
             "reach": null,
-            "likes": null,
-            "comments": null,
-            "shares": null,
-            "saves": null,
-            "avgWatchTimeSec": null,
-            "avgWatchedPct": null
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "avgWatchTimeSec": 1.59,
+            "avgWatchedPct": 5.3
           },
-          "posts": [],
+          "posts": [
+            {
+              "shortcode": "DhoAZC7yLsU",
+              "instagramUrl": "https://www.instagram.com/reel/DhoAZC7yLsU/",
+              "postedAt": "2026-12-31T19:46:55.000Z",
+              "caption": "I'd rather move on to more value the next day than leave people stuck on an offer.",
+              "statuses": [
+                "Trial Reel"
+              ],
+              "metrics": {
+                "views": 18,
+                "reach": null,
+                "likes": 0,
+                "comments": 0,
+                "shares": 0,
+                "saves": 0,
+                "avgWatchTimeSec": 1.59,
+                "avgWatchedPct": 5.3
+              }
+            }
+          ],
           "vidiqUnpublished": [],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 71. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
-          "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
-          "postingDate": null,
-          "views": null,
-          "saves": null,
-          "avgWatchTimeSec": null
+          "postingStatus": "Trial Reels",
+          "postingStatusBasis": "Published as Instagram Trial Reel DhoAZC7yLsU on Dec 31, 2026 11:46 AM PT. Matched to Split screen - Reel 71 - V2 - Bliss - 1.15x.mp4 in Carina > 1 - POST- READY by vidIQ post ID 4bb8df08-be48-4a28-baa7-12a9e4018ae2 and the Dec 31, 2026 11 PM PT Frame.io sync records, which list Published / Posted on Trial Reels.",
+          "postingDate": "2026-12-31T19:46:55.000Z",
+          "views": 18,
+          "saves": 0,
+          "avgWatchTimeSec": 1.59
         },
         {
           "label": "V3",
@@ -23901,21 +24332,32 @@
             "avgWatchedPct": null
           },
           "posts": [],
-          "vidiqUnpublished": [],
+          "vidiqUnpublished": [
+            {
+              "postId": "eb013a19-d01c-4491-ac9f-bd11d6a0a7ab",
+              "state": "scheduled",
+              "plannedFor": "2027-01-01T23:39:00Z",
+              "caption": "I'd rather move on to more value the next day than leave people stuck on an offer.",
+              "mappingBasis": "Previously saved Dec 31, 2026 11 PM PT records: Carina > 1 - POST- READY, Split screen - Reel 71 - V3 - Radiohead - 1.15x.mp4. Read-only record; this catalog update did not schedule anything."
+            }
+          ],
           "notes": "Uploaded to Frame.io Carina > 1 - POST- READY on the afternoon of Dec 28, 2026. Separate Post Ready edit; does not replace the earlier Split screen Reel 71. Added in the Dec 29 dashboard sync. Existence and version confirmed by the Dec 28 inventory report; exact full filename and music track were not recorded in the available inventory.",
           "frameIoFolder": "Carina > 1 - POST- READY",
           "postingStatus": "Not Posted",
-          "postingStatusBasis": "No Instagram post found; Frame.io records do not show it published on Trial Reels or Main Grid.",
+          "postingStatusBasis": "Already marked Scheduled in Frame.io (Trial Reels Jan 1 3:39 PM (2027) PT); remains Not Posted in the dashboard until published. This catalog update did not schedule anything.",
           "postingDate": null,
           "views": null,
           "saves": null,
-          "avgWatchTimeSec": null
+          "avgWatchTimeSec": null,
+          "frameIoScheduled": "Scheduled on Trial Reels, Jan 1 3:39 PM (2027) PT",
+          "plannedCaption": "I'd rather move on to more value the next day than leave people stuck on an offer."
         }
       ],
       "variationCount": 2,
-      "postedVariationCount": 0,
+      "postedVariationCount": 1,
       "postingStatusCounts": {
-        "Not Posted": 2
+        "Trial Reels": 1,
+        "Not Posted": 1
       }
     },
     {
